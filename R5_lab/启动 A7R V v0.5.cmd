@@ -1,0 +1,24 @@
+@echo off
+setlocal
+cd /d "%~dp0"
+set "R5_PY=C:\ProgramData\anaconda3"
+set "PATH=%R5_PY%;%R5_PY%\Library\bin;%R5_PY%\Scripts;%PATH%"
+set "PYTHONUTF8=1"
+if not exist "%R5_PY%\pythonw.exe" goto :missing
+if not exist "phase4\peer\viewer5.py" goto :missing
+if not exist "phase4\peer\build\v5.cpio" goto :missing
+if not exist "phase4\peer\out\qemu-r5-v5" goto :missing
+if /i "%~1"=="--check" (
+    "%R5_PY%\python.exe" -B -X utf8 "phase4\peer\check-v5.py"
+    exit /b
+)
+if /i "%~1"=="--menu-cn" (
+    start "" "%R5_PY%\pythonw.exe" -B -X utf8 "%~dp0phase4\peer\viewer5.py" --menu-cn
+    exit /b
+)
+start "" "%R5_PY%\pythonw.exe" -B -X utf8 "%~dp0phase4\peer\viewer5.py"
+exit /b
+:missing
+echo Missing A7R V v0.5 files. See R5_lab\README.md
+pause
+exit /b 1

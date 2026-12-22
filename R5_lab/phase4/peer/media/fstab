@@ -1,0 +1,10 @@
+/nmnt/ram/setting	/setting	none	bind	0	0
+/dev/nflasha3	/system	vfat	ro,nodiratime,noatime,sync,posix_attr	0	0
+/dev/nflasha8	/cp	vfat	ro,nodiratime,noatime,sync,posix_attr	0	0
+/nmnt/ram/log	/log	none	bind	0	0
+/nmnt/ram/cert	/cert	none	bind	0	0
+/nmnt/ram/lens	/lens	none	bind	0	0
+/nmnt/ram/tmp	/tmp	none	bind	0	0
+/dev/nflasha15	/usr	ext2	ro,nodiratime,noatime,sync	0	0
+devpts	/dev/pts	devpts	defaults	0	0
+tmpfs	/tmp_bt	tmpfs	defaults	0	0

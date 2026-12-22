@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>α7R V · v0.5 实测画面</title>
+<style>
+*{box-sizing:border-box}body{background:#121417;color:#f3f4f7;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;margin:0 auto;padding:3vw 4vw 6vw;max-width:1420px}
+h1{font-size:clamp(27px,4vw,48px);margin:0}h2{font-size:24px;margin:0}header{padding-bottom:18px}
+p{color:#bbc3cf;margin:.5em 0 1.25em}a{color:#faa16b;text-underline-offset:.25em}nav{display:flex;gap:24px;flex-wrap:wrap}
+section{border-top:1px solid #414851;margin-top:38px;padding-top:24px}
+div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:22px}
+figure{margin:0}img{display:block;width:100%;object-fit:contain;background:#090b0d}
+div img{aspect-ratio:4/3}figcaption{color:#d6dbe1;font-size:15px;margin:8px 0}
+</style>
+<header><h1>α7R V <span style="color:#faa16b">/</span> 虚拟相机 v0.5</h1>
+<p>ILCE-7RM5 原厂固件 4.00　·　Windows 与 QEMU 本机离线实测　·　点击图片打开原图</p>
+<nav><a href="checks.json">原始验收数据</a><a href="../../v0.5.md">操作说明</a><a href="#s1">连续开关机</a><a href="#s2">重启验证</a><a href="#s3">交互</a></nav></header>
+<figure><a href="window.png"><img loading="lazy" src="window.png" alt="实际窗口 · 原厂菜单与虚拟机身控件"></a><figcaption>实际窗口 · 原厂菜单与虚拟机身控件</figcaption></figure>
+<section id="s0"><h2>机身与首设</h2><p>首设时点击简体中文会按原厂提示完成语言和日期设置。</p><div>
+<figure><a href="factory.png"><img loading="lazy" src="factory.png" alt="新机身的语言选择"></a><figcaption>新机身的语言选择</figcaption></figure>
+<figure><a href="cn-home.png"><img loading="lazy" src="cn-home.png" alt="简体中文菜单"></a><figcaption>简体中文菜单</figcaption></figure>
+<figure><a href="cold-1.png"><img loading="lazy" src="cold-1.png" alt="冷启动后直接进入拍摄状态"></a><figcaption>冷启动后直接进入拍摄状态</figcaption></figure>
+</div></section>
+<section id="s1"><h2>三次完整开关机</h2><p>将 APS-C S35 拍摄改为开。后三次开机都未发送首设按键，按一次 MENU 后返回同一页。</p><div>
+<figure><a href="60M.png"><img loading="lazy" src="60M.png" alt="首设完成 · 60M"></a><figcaption>首设完成 · 60M</figcaption></figure>
+<figure><a href="26M.png"><img loading="lazy" src="26M.png" alt="关机前 · 26M"></a><figcaption>关机前 · 26M</figcaption></figure>
+<figure><a href="retained-1.png"><img loading="lazy" src="retained-1.png" alt="第一次开机 · 26M"></a><figcaption>第一次开机 · 26M</figcaption></figure>
+<figure><a href="cold-2.png"><img loading="lazy" src="cold-2.png" alt="第二次开机 · 拍摄状态"></a><figcaption>第二次开机 · 拍摄状态</figcaption></figure>
+<figure><a href="retained-2.png"><img loading="lazy" src="retained-2.png" alt="第二次开机 · 26M"></a><figcaption>第二次开机 · 26M</figcaption></figure>
+<figure><a href="cold-3.png"><img loading="lazy" src="cold-3.png" alt="第三次开机 · 拍摄状态"></a><figcaption>第三次开机 · 拍摄状态</figcaption></figure>
+<figure><a href="retained-3.png"><img loading="lazy" src="retained-3.png" alt="第三次开机 · 26M"></a><figcaption>第三次开机 · 26M</figcaption></figure>
+<figure><a href="reset.png"><img loading="lazy" src="reset.png" alt="归档并恢复出厂 · 重新首设"></a><figcaption>归档并恢复出厂 · 重新首设</figcaption></figure>
+<figure><a href="reset-60M.png"><img loading="lazy" src="reset-60M.png" alt="恢复后 · 60M"></a><figcaption>恢复后 · 60M</figcaption></figure>
+</div></section>
+<section id="s2"><h2>拨轮设置与视频制式</h2><p>先完成一次正常开关机，再选择 PAL，确认并等待处理，手动关机后重新开机。对照两次提示中要切换到的制式。</p><div>
+<figure><a href="rotation-default.png"><img loading="lazy" src="rotation-default.png" alt="Av/Tv 旋转 · 标准"></a><figcaption>Av/Tv 旋转 · 标准</figcaption></figure>
+<figure><a href="rotation-reversed.png"><img loading="lazy" src="rotation-reversed.png" alt="改为翻转"></a><figcaption>改为翻转</figcaption></figure>
+<figure><a href="reversed-cold.png"><img loading="lazy" src="reversed-cold.png" alt="冷启动后 · 翻转"></a><figcaption>冷启动后 · 翻转</figcaption></figure>
+<figure><a href="ntsc-before.png"><img loading="lazy" src="ntsc-before.png" alt="切换前 · 询问是否改为 PAL"></a><figcaption>切换前 · 询问是否改为 PAL</figcaption></figure>
+<figure><a href="regional-menu.png"><img loading="lazy" src="regional-menu.png" alt="再次启动 · 原厂区域设置"></a><figcaption>再次启动 · 原厂区域设置</figcaption></figure>
+<figure><a href="pal-after.png"><img loading="lazy" src="pal-after.png" alt="切换后 · 询问是否改为 NTSC"></a><figcaption>切换后 · 询问是否改为 NTSC</figcaption></figure>
+<figure><a href="rotation-after.png"><img loading="lazy" src="rotation-after.png" alt="重新进入旋转选项"></a><figcaption>重新进入旋转选项</figcaption></figure>
+<figure><a href="reversed-after.png"><img loading="lazy" src="reversed-after.png" alt="制式变更后 · 仍为翻转"></a><figcaption>制式变更后 · 仍为翻转</figcaption></figure>
+</div></section>
+<section><h2>在窗口中切回 NTSC</h2><p>从上述 PAL 存档复制独立机身。用鼠标选中确定，按确认，等待后手动 OFF / ON。最后一次提示回到了切换前的原始画面。</p><div>
+<figure><a href="return-start.png"><img loading="lazy" src="return-start.png" alt="副本启动时的拨轮设置"></a><figcaption>副本启动 · 仍为翻转</figcaption></figure>
+<figure><a href="return-pal.png"><img loading="lazy" src="return-pal.png" alt="询问是否改为 NTSC"></a><figcaption>当前为 PAL</figcaption></figure>
+<figure><a href="return-selected.png"><img loading="lazy" src="return-selected.png" alt="高亮确定"></a><figcaption>选中确定</figcaption></figure>
+<figure><a href="return-ntsc.png"><img loading="lazy" src="return-ntsc.png" alt="询问是否改为 PAL"></a><figcaption>重开后 · 已回到 NTSC</figcaption></figure>
+</div></section>
+<section id="s3"><h2>拨轮与快门</h2><p>M 档有曝光补偿数值反馈。快门已验证半按、全按与释放顺序，当前没有成像输出。</p><div>
+<figure><a href="ev-up.png"><img loading="lazy" src="ev-up.png" alt="右后拨轮正向一格 · +0.3 EV"></a><figcaption>右后拨轮正向一格 · +0.3 EV</figcaption></figure>
+<figure><a href="ev-back.png"><img loading="lazy" src="ev-back.png" alt="反向一格 · 回到 0 EV"></a><figcaption>反向一格 · 回到 0 EV</figcaption></figure>
+<figure><a href="shutter.png"><img loading="lazy" src="shutter.png" alt="半按保持、拨轮、全按"></a><figcaption>半按保持、拨轮、全按</figcaption></figure>
+</div></section>
+<section id="s4"><h2>屏幕点按与拖动</h2><p>用鼠标在原厂菜单中操作。按下、移动和释放共 16 个事件，列表上移 216 像素。</p><div>
+<figure><a href="touch-home.png"><img loading="lazy" src="touch-home.png" alt="第 2 页 · 操作前"></a><figcaption>第 2 页 · 操作前</figcaption></figure>
+<figure><a href="touch-tap.png"><img loading="lazy" src="touch-tap.png" alt="点按后 · 第 3 页"></a><figcaption>点按后 · 第 3 页</figcaption></figure>
+<figure><a href="touch-drag.png"><img loading="lazy" src="touch-drag.png" alt="原厂列表上移后"></a><figcaption>原厂列表上移后</figcaption></figure>
+</div></section>
+</html>

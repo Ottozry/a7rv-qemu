@@ -2,7 +2,7 @@
 
 本项目在 Windows 和 WSL 中用定制 QEMU 运行 ILCE-7RM5 4.00 的原厂内核与相机应用，用于离线测试菜单、设置和机身交互。v0.5 是虚拟机版本。
 
-[下载源码和图册](a7rv-qemu-v0.5.zip) · [SHA-256 校验](SHA256SUMS.txt) · [验收数据](checks.json)
+[v0.5 发布页](https://github.com/Ottozry/a7rv-qemu/releases/tag/v0.5) · [下载源码和图册](https://github.com/Ottozry/a7rv-qemu/releases/download/v0.5/a7rv-qemu-v0.5.zip) · [SHA-256 校验](https://github.com/Ottozry/a7rv-qemu/releases/download/v0.5/SHA256SUMS.txt) · [操作手册](R5_lab/phase4/peer/v0.5.md) · [验收数据](checks.json)
 
 ![虚拟相机实测窗口](window.png)
 
@@ -18,9 +18,22 @@
 
 本次归档收录 13 次运行的验收摘要与 31 张实测画面。解压后打开 `R5_lab/phase4/peer/proof/v5/index.html` 浏览。原始会话日志与机身存档留在本地，完整证据复核脚本需要这些文件。
 
-## 如何使用归档
+## 获取源码和参与开发
 
-1. 下载 ZIP 和校验文件。在 PowerShell 运行 `Get-FileHash .\a7rv-qemu-v0.5.zip -Algorithm SHA256`，对照校验值。
+`main` 保存已验收的版本，日常开发从 `dev` 开始。完成回归测试后将改动合并到 `main`，在对应提交上打版本标签并发布 GitHub Release。可通过下面的命令查看和切换版本。
+
+```sh
+git clone https://github.com/Ottozry/a7rv-qemu.git
+cd a7rv-qemu
+git switch dev
+git diff v0.5..dev --stat
+```
+
+要单独复现本版，请在仓库中运行 `git switch --detach v0.5`。请将原厂固件、个人机身设置、运行日志和本机编译产物留在本地。
+
+## 运行条件和下载校验
+
+1. 使用 Release 附件时，下载 `a7rv-qemu-v0.5.zip` 和 `SHA256SUMS.txt`。在 PowerShell 运行 `Get-FileHash .\a7rv-qemu-v0.5.zip -Algorithm SHA256`，对照校验值。GitHub 自动生成的 Source code 压缩包有独立的打包格式。
 2. 解压后查看 `R5_lab/phase4/peer/v0.5.md`。窗口控制在 `viewer5.py`，电源与设置在 `camera.py`、`body_store.py` 和 `body.c`，虚拟板与输入设备在 `gfx`、`device` 和 `transport`。
 3. 此包供开发和版本备份。运行需要自行准备同级的 `固件解包_A7R5_4.00`、Windows Python 环境（PyQt5、NumPy、Pillow）、专用 WSL 环境、QEMU 11.1.2 构建树和前期生成的启动组件。手册中的构建命令针对已有开发环境，尚未验证空白电脑从零构建。
 4. 在配齐依赖的原工程中执行 `& '.\R5_lab\启动 A7R V v0.5.cmd' --check`，通过后再启动。请保留自己的机身备份。

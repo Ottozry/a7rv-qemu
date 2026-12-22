@@ -1,0 +1,32 @@
+"""Profiles using the in-transport command-4 responder, in boot order."""
+BRIDGES=('bridge','panels','routes','page','gamma','labels','imaging','auxiliary','flow','settings','outputs',
+         'ports','pair','pinprobe','pins','graph','paths','unit')
+FIELD_TESTS=('field0','field1')
+USB_POWER=('usbg_buspower','usb_beets','usb_buspwr','usb_current')
+FIRMWARE=('volumes','volmemory')
+RUNTIME=('camera','recall')
+BOARD_DRIVER=('peerlab','peerlab2','peerlab3','peerlab4','peerlab5')
+LINK_TRIAL=('pairbus1','pairbus2','pairbus3','pairbus4')
+STOCK_BUS=('dualboard','dualrecall')
+ENDPOINT=BOARD_DRIVER+LINK_TRIAL+STOCK_BUS
+ENDPOINT+=('v5',)
+DIRECT_LINK=LINK_TRIAL+STOCK_BUS+('v5',)
+FSTAB=('medium1','medium2','medium3','medium4')+RUNTIME+DIRECT_LINK
+BLOCKS=('pivot1','pivot2','pivot3','pivot4','pivot5')+FIRMWARE+FSTAB+BOARD_DRIVER
+OS=('os400','osmemory')+BLOCKS
+RECALL={'body':'memory','os400':'osmemory','volumes':'volmemory','camera':'recall','dualboard':'dualrecall'}
+EXTRA_DRIVERS=('ioinit','slotinit','cardinit','stockinit')+OS
+VENDOR_INIT=('nativeinit','initpair','initos')+EXTRA_DRIVERS
+ALL_FILES=('allfiles','usbdrivers')+VENDOR_INIT
+BODY=('body','memory')+ALL_FILES
+SYSTEMS=('vpeer','station')+BODY
+NATIVE=('scanout','panellist','rawadc')+BODY
+LINKS=('vlink','vram','vdata','vactive','vpeer','station')+NATIVE
+IMAGERS=('sensor',)+LINKS
+OPTICS=('optics','full')
+DIALS=('dial',)+FIELD_TESTS+IMAGERS+OPTICS
+SCREENS=('screen',)+DIALS
+OSD=('panel',)+SCREENS
+GPIOS=('keypad',)+OSD
+MODES={k:'unit' for k in ('irqmon','card','readpad','buttons','slot')+GPIOS}
+RESERVED=('pool','factory')+BRIDGES+tuple(MODES)

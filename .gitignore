@@ -1,0 +1,22 @@
+# Locally prepared release assets and historical archive
+/dist/
+/a7rv-qemu-v0.5.zip
+/SHA256SUMS.txt
+# Firmware and host-specific runtime data
+/固件解包*/
+/R5_lab/reference/
+**/runs/
+**/reference/
+**/latest/
+**/out/
+**/build/
+**/_deps/
+**/__pycache__/
+*.pyc
+*.cpio
+*.bin
+*.elf
+*.so
+*.log
+.env
+.env.*
