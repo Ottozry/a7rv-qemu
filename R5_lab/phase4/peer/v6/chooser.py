@@ -73,6 +73,12 @@ class Check(C.QThread):
         except Exception as exc:self.error=str(exc) or '读取失败'
 
 class Chooser(Q.QDialog):
+    version='0.6'
+    def bind(self,b):
+        return b
+    def body_status(self,b):
+        return ('已找到独立存档，启动时读取上次设置。' if (directory(b.user)/'body.bin').is_file()
+                else '首次启动此版本需要设置语言和日期。')
     def __init__(self,parent=None,selected='stock'):
         super().__init__(parent)
         self.setWindowTitle('α7R V   /   启动固件')
@@ -94,7 +100,7 @@ class Chooser(Q.QDialog):
         h.addSpacing(5)
         h.addWidget(label('选择启动固件','section'))
         h.addStretch()
-        h.addWidget(label('ARM64    /    v0.6','mono'))
+        h.addWidget(label('ARM64    /    v'+self.version,'mono'))
         self.list=Q.QListWidget()
         self.list.setMinimumWidth(295)
         self.list.setHorizontalScrollBarPolicy(Qt.ScrollBarAlwaysOff)
@@ -137,7 +143,7 @@ class Chooser(Q.QDialog):
         self.reload(selected)
     def reload(self,wanted):
         self.list.clear()
-        self.items=list(candidates())
+        self.items=[self.bind(b) for b in candidates()]
         idx=0
         for j,b in enumerate(self.items):
             entry=Q.QListWidgetItem(b.title)
@@ -160,8 +166,7 @@ class Chooser(Q.QDialog):
                          '使用 4.00 内核与 Hearts-Ace 4.83 社区应用。应用可能改变原厂菜单和行为。')
         self.hashes.setText('Kernel     '+KERNEL[:18]+'\nAppFw      '+b.ap[:18]+'\nImage      '+b.sha[:18])
         self.hashes.setToolTip('Kernel  '+KERNEL+'\nAppFw  '+b.ap+'\nImage  '+b.sha)
-        self.slot.setText(('已找到独立存档，启动时读取上次设置。' if (directory(b.user)/'body.bin').is_file()
-                           else '首次启动此版本需要设置语言和日期。')+'\n不同镜像的机身设置彼此独立。')
+        self.slot.setText(self.body_status(b)+'\n不同镜像的机身设置彼此独立。')
     def import_file(self):
         file,_=Q.QFileDialog.getOpenFileName(self,'选择本地构建','','虚拟机固件 (*.cpio *.img *.ext2 nflasha15 *.so);;所有文件 (*)')
         if not file:return
@@ -190,7 +195,7 @@ class Chooser(Q.QDialog):
             self.reload(job.boot.key)
             self.hint.setText('镜像已通过结构校验，选中后可启动。相同内容沿用原有机身。')
         else:
-            self.boot=job.boot
+            self.boot=self.bind(job.boot)
             self.accept()
         job.deleteLater()
     def reject(self):

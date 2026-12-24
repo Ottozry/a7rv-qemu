@@ -49,9 +49,9 @@ def font():
     return bytes(result)
 
 class Stream:
-    def __init__(self,folder):
+    def __init__(self,folder,*,native=False):
         self.folder=folder
-        (folder/'lcd.font').write_bytes(font())
+        if not native:(folder/'lcd.font').write_bytes(font())
         self.error=''
         self.latest=None
         self.frames=self.bad=self.sent=0

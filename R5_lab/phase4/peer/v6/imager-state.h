@@ -20,6 +20,9 @@ static struct imager {
 static int mp_controls(struct r5_peer *p,const uint8_t *data,unsigned n)
 {
     unsigned pos=8,seen=0,flags=0,requested=0,iris=0,shutter=0;
+#ifdef R5_NATIVE_AE
+    uint8_t mp_raw[52];
+#endif
     if(n<8||get32(data)||get32(data+4)!=n-8)return 0;
     for(unsigned i=0;i<64&&n-pos>=8;i++){
         unsigned id=get32(data+pos),len=get32(data+pos+4);
@@ -29,6 +32,9 @@ static int mp_controls(struct r5_peer *p,const uint8_t *data,unsigned n)
             unsigned bit=1u<<(id-0x15);
             if((seen&bit)||len!=(id==0x16?12u:20u))return 0;
             seen|=bit;
+#ifdef R5_NATIVE_AE
+            memcpy(mp_raw+(id==0x15?0:id==0x16?20:32),data+pos,len);
+#endif
             if(id==0x15){
                 flags=get32(data+pos);
                 requested=get32(data+pos+12);
@@ -38,6 +44,12 @@ static int mp_controls(struct r5_peer *p,const uint8_t *data,unsigned n)
         pos+=len;
     }
     if(pos!=n||seen!=7)return 0;
+#ifdef R5_NATIVE_AE
+    if(!lv.packets||memcmp(native_ae.mp,mp_raw,52)){
+        memcpy(native_ae.mp,mp_raw,52);
+        lv.dirty=1;
+    }
+#endif
     lv.packets++;
     if(lv.packets==1||lv.iso_flags!=flags||lv.iso_label!=requested||
         lv.iris_flags!=iris||lv.shutter_flags!=shutter){

@@ -1,0 +1,10 @@
+{
+  "release": "0.7",
+  "unicorn-2.1.4-wheel": "9d6e6dea140560de4ebd8446661f7ef84a357d428c14a3ef09dacd306ec8c239",
+  "qemu-r5-v7": "34d8b2bb9c3173ce6948ea6eb9abbfd05c1bcaeb08d4379cc7854e16fee0e3ff",
+  "qemu-r5-cp7": "d7692772be22ed0d3ab0aba45c8e7380f302b8872ef5aa200442354eaa6a46d3",
+  "cp-observer.so": "366d31a913b98395eb78eb2b89a6d81720eea4c860cae31dea17d12a10e0d7b3",
+  "libunicorn.so.2": "ddb196ec82b52e502c18e4a34478bf7b9f61c83c2ebaa95c74d8ded45a95da9c",
+  "cpapp-b.bin": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+  "cpImg.dat": "3b1ecf5bd0ee8359eb9c592a2802967b8f3427b89e1715fb286c82cb8071b098"
+}

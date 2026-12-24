@@ -1,0 +1,45 @@
+"""Relink the existing QEMU 11.1.2 ARM build with a private CP board.
+Only temporary files, and the dedicated out/qemu-r5-cp7, are written."""
+from pathlib import Path
+import hashlib, json, os, shlex, shutil, subprocess as sp, tempfile
+HERE=Path(__file__).resolve().parent
+Q=Path('/opt/r5/qemu-11.1.2')
+BUILD=Q/'build'
+DEST=HERE.parent/'out/qemu-r5-cp7'
+def build():
+    compdb=json.loads(sp.check_output(['ninja','-t','compdb','-x'],cwd=BUILD))
+    def command(name):
+        row,=[r for r in compdb if r['output']==name]
+        args=shlex.split(row['command'])
+        if args[0]!='cc' or args[args.index('-o')+1]!=name:raise RuntimeError(name)
+        return args
+    obj='libsystem.a.p/hw_core_null-machine.c.o'
+    cc=command(obj)
+    link=command('qemu-system-aarch64')
+    source=(Q/'hw/core/null-machine.c').read_text()
+    def change(a,b):
+        nonlocal source
+        if source.count(a)!=1:raise RuntimeError(a)
+        source=source.replace(a,b)
+    change('mc->max_cpus = 1;', 'mc->max_cpus = 4;')
+    change('if (mch->cpu_type) {', 'for (unsigned core=0; mch->cpu_type && core<mch->smp.cpus; ++core) {')
+    change('static void machine_none_init(', '#include "chip.inc"\nstatic void machine_none_init(')
+    change('if (mch->kernel_filename) {','r5_cp_devices(mch);\n    if (mch->kernel_filename) {')
+    with tempfile.TemporaryDirectory(prefix='r5-cp7-') as td:
+        t=Path(td)
+        (t/'cp.c').write_text(source)
+        cc[cc.index('../hw/core/null-machine.c')]=str(t/'cp.c')
+        for key,file in [('-o','cp.o'),('-MQ','cp.o'),('-MF','cp.d')]:
+            cc[cc.index(key)+1]=str(t/file)
+        cc+=['-iquote',str(HERE)]
+        sp.run(cc,cwd=BUILD,check=True)
+        if link.count(obj)!=1:raise RuntimeError(obj)
+        link[link.index(obj)]=str(t/'cp.o')
+        link[link.index('-o')+1]=str(t/'qemu')
+        sp.run(link,cwd=BUILD,check=True)
+        tmp=DEST.with_suffix('.next')
+        shutil.copyfile(t/'qemu',tmp)
+        if not os.access(tmp,os.X_OK):tmp.chmod(0o755)
+        tmp.replace(DEST)
+    print(DEST.name,hashlib.sha256(DEST.read_bytes()).hexdigest())
+if __name__=='__main__':build()

@@ -9,6 +9,12 @@ from v6.source import Source,KINDS
 from v6.longview import LongView
 
 class CameraWindow(BodyWindow):
+    version='0.6'
+    picker=Chooser
+    app_only_label='仅看原厂图层'
+    exposure_label='显示协处理器曝光数值'
+    def keep_running(self,a,active):
+        return active and a.power_save in (0,1,2,3)
     def __init__(self,firmware,*,body=None):
         self.firmware=firmware
         self.body_for=body or (lambda b:b.user)
@@ -29,7 +35,7 @@ class CameraWindow(BodyWindow):
         super().make_layout()
         header=self.layout().itemAt(0).layout()
         header.setSpacing(10)
-        header.itemAt(1).widget().setText('v0.6')
+        header.itemAt(1).widget().setText('v'+self.version)
         header.itemAt(2).widget().hide()
         self.select_fw=button('',self.switch,'secondary')
         self.feed=button('取景源  ▼',self.feed_menu,'secondary')
@@ -45,13 +51,13 @@ class CameraWindow(BodyWindow):
         self.note.setSizePolicy(Q.QSizePolicy.Ignored,Q.QSizePolicy.Preferred)
     def set_badge(self):
         b=self.firmware
-        self.setWindowTitle('α7R V   /   '+b.title+'      虚拟相机 v0.6')
+        self.setWindowTitle('α7R V   /   '+b.title+'      虚拟相机 v'+self.version)
         desc=G.QFontMetrics(self.select_fw.font()).elidedText(b.title,Qt.ElideRight,160)
         self.select_fw.setText('固件   '+desc+'  ▼')
         self.select_fw.setToolTip(b.title+'\n4.00 内核    '+b.sha[:20]+'\n切换时先关机并保存当前机身。')
     def switch(self):
         if self.pending_boot or (self.vm and self.vm.off_at and self.vm.running):return
-        dialog=Chooser(self,self.firmware.key)
+        dialog=self.picker(self,self.firmware.key)
         if self.vm and self.vm.running:
             dialog.go.setText('保存并切换')
             dialog.hint.setText('切换前将关闭当前相机并保存设置。各版本使用独立机身。')
@@ -127,7 +133,7 @@ class CameraWindow(BodyWindow):
         menu.setStyleSheet('QMenu {background:#1e232a; border:1px solid #444c56; padding:6px}'
             'QMenu::item {padding:8px 24px 8px 28px} QMenu::item:selected {background:#453024;color:#ffba85}'
             'QMenu::separator {height:1px;background:#414955;margin:6px 5px}')
-        labels=['动态标板','打开本地图片…','循环播放本地视频…','启用电脑摄像头…','仅看原厂图层']
+        labels=['动态标板','打开本地图片…','循环播放本地视频…','启用电脑摄像头…',self.app_only_label]
         actions={}
         for n,title in enumerate(labels):
             if n==4:menu.addSeparator()
@@ -135,7 +141,7 @@ class CameraWindow(BodyWindow):
             action.setCheckable(True)
             action.setChecked(n==self.source.kind)
             actions[action]=n
-        mp=menu.addAction('显示协处理器曝光数值')
+        mp=menu.addAction(self.exposure_label)
         mp.setCheckable(True)
         mp.setChecked(self.number_layer)
         mp.setEnabled(self.source.kind!=4)
@@ -207,11 +213,14 @@ class CameraWindow(BodyWindow):
             s.select(0)
             self.notify('已关闭电脑摄像头。',4)
         active=bool(gate and s.kind!=4)
-        ongoing=active and a.power_save in (0,1,2,3)
+        ongoing=self.keep_running(a,active)
         if a.allow_pause==ongoing:a.guard(not ongoing)
         if a.paused and self.shown and self.shown.epoch==s.epoch:return
         f=stream.latest if active else None
-        if f and (f.epoch!=s.epoch or f.kind!=s.kind or f.words[15]!=gate or now-f.at>.35):
+        # A stopped virtual board no longer sends fresh frames. Its last
+        # complete LCD is still valid for the same source, page and OSD.
+        if f and (f.epoch!=s.epoch or f.kind!=s.kind or f.words[15]!=gate or
+                  (now-f.at>.35 and not a.paused)):
             f=None
         if f and f.words[25]!=self.native_crc:
             if not self.mismatch:self.mismatch=now
@@ -264,7 +273,7 @@ class CameraWindow(BodyWindow):
             self.restarting=True
             C.QTimer.singleShot(0,self.next_body)
 
-def main():
+def main(window_type=CameraWindow,chooser_type=Chooser,resolve=choose):
     parser=argparse.ArgumentParser()
     parser.add_argument('--profile',help='stock, ha483, ha483fix or local-<sha256>')
     parser.add_argument('--menu-cn',action='store_true')
@@ -276,12 +285,12 @@ def main():
         return 0
     app=application()
     app.setQuitOnLastWindowClosed(False)
-    if args.profile:boot=choose(args.profile)
+    if args.profile:boot=resolve(args.profile)
     else:
-        picker=Chooser()
+        picker=chooser_type()
         if picker.exec_()!=Q.QDialog.Accepted:return 0
         boot=picker.boot
-    window=CameraWindow(boot)
+    window=window_type(boot)
     app.setQuitOnLastWindowClosed(True)
     window.desktop_logs()
     window.show()

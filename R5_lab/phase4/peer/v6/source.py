@@ -32,6 +32,7 @@ class Source:
         self.stream=stream
         self.epoch=0
         self.kind=0
+        self.path=None
         self.name=KINDS[0]
         self.error=''
         self.last=0
@@ -53,6 +54,7 @@ class Source:
             self.leave=threading.Event()
             self.epoch+=1
             self.kind=kind
+            self.path=path if kind in (1,2) else None
             self.name=path.name if kind in (1,2) else KINDS[kind]
             self.error=''
             self.count=0

@@ -29,6 +29,9 @@ static int limit_index(int index,int max)
 {
     return index<0?0:index>max?max:index;
 }
+#ifdef R5_NATIVE_AE
+#include "native_ae.h"
+#else
 static int nearby(const unsigned *set,unsigned end,double target)
 {
     unsigned i=0;
@@ -72,6 +75,7 @@ static void update_optics(void)
     cp.revision++;
     lv.dirty=0;
 }
+#endif
 void r5_imaging_attach(uint8_t *buf)
 {
     lv.mem=buf;
@@ -175,6 +179,9 @@ void r5_imaging_display(const uint8_t *data)
         if(id>=3 && id<=5 && wh==0x200012 && (xy&65535)<640 && (xy>>16)<480){
             mask|=1u<<(id-3);
             lv.hold[id]=xy;
+#ifdef R5_NATIVE_AE
+            memcpy(native_ae.stage[id-3],d,88);
+#endif
         }
     }
     lv.hold[0]=layout;
@@ -187,6 +194,15 @@ static void commit_panel(struct r5_peer *p)
     if(!lv.mem||!lv.staged)return;
     lv.staged=0;
     lv.layout=lv.hold[0];lv.serial=lv.hold[1];lv.mp=lv.hold[2];lv.presented++;
+#ifdef R5_NATIVE_AE
+    for(unsigned i=0;i<3;i++){
+        if((lv.mp&(1u<<i)) && memcmp(native_ae.layout[i],native_ae.stage[i],88)){
+            memcpy(native_ae.layout[i],native_ae.stage[i],88);
+            native_ae.seen|=1u<<i;
+            lv.dirty=1;
+        }
+    }
+#endif
     memcpy(lv.coordinate,lv.hold+3,sizeof(lv.coordinate));
     memcpy(lv.plane,lv.stage_pixels,sizeof(lv.plane));
     unsigned count=0,nonzero=0;

@@ -12,8 +12,10 @@ NAME=re.compile(r'r5_\d{6}_\d{6}_[a-f0-9]{6}')
 MARK='.desktop-closed'
 # Explicit allowlists. No screenshots, raw test pages, body files or recursive removals.
 TEMP=set('active continuous displayed pause resume initial.dtb guest.dtb gpe.log guest.log launcher.log video.log controls.bin keys.in off lcd.font dial.log'.split())
+TEMP.update(('cp.jsonl','wake-body'))
 FRAMES={'frames/panel.r5','frames/preview.r5'}
 SUMMARY={'guest.json','events.tsv','power.tsv','stop','instance','committed','firmware.json','preview.json'}
+SUMMARY.update(('cp-boot.json','cp-graphics.json'))
 def mode():
     try:
         v=POLICY.read_text('ascii').strip()

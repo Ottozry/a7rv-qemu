@@ -30,6 +30,21 @@ class StoreTest(unittest.TestCase):
         self.assertEqual(sorted(p.name[10:16] for p in s.ROOT.iterdir()),['%06d'%i for i in range(2,7)])
         self.assertFalse(list(s.ROOT.rglob('guest.log')))
         self.assertFalse(list(s.ROOT.rglob('*.r5')))
+    def test_cp_logs(self):
+        for mode,i in [('normal',1),('debug',2),('archive',3)]:
+            vm=self.guest(i)
+            for name in ('cp.jsonl','wake-body','cp-boot.json','cp-graphics.json'):
+                (vm.folder/name).write_text('{}')
+            s.finish(vm,mode)
+            for name in ('cp.jsonl','wake-body'):
+                self.assertEqual((vm.folder/name).exists(),mode!='normal')
+            for name in ('cp-boot.json','cp-graphics.json'):
+                self.assertTrue((vm.folder/name).exists())
+        bad=self.guest(4)
+        (bad.folder/'cp-fault.log').write_text('fault')
+        s.finish(bad,'normal')
+        self.assertIsNone(s.status(bad.folder))
+        self.assertTrue((bad.folder/'guest.log').exists())
     def test_debug_cap(self):
         x=self.guest(1)
         y=self.guest(2)

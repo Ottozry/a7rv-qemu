@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>α7R V 虚拟相机 v0.7 ｜ 曝光与唤醒验收</title>
+<style>
+:root{--paper:#fafbfa;--ink:#171819;--grey:#51585c;--line:#ccd2d3;--focus:#ff8427;--rust:#a73500}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(1160px,92vw);margin:auto}
+a{color:var(--rust);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+button{color:inherit;font:inherit;border:0;background:transparent;cursor:pointer;text-align:left;line-height:1.48}
+:focus-visible{outline:3px solid #0e68ae;outline-offset:3px}
+img,video{display:block;max-width:100%;height:auto}
+figure,h1,h2,h3,p{margin:0}
+header,footer,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+header{padding:23px 0 18px;border-bottom:2px solid var(--ink)}
+.brand{font:600 27px/1 Bahnschrift,Arial,sans-serif;letter-spacing:-1.1px}
+.brand span{margin-left:12px;display:inline-block;font:500 14px "Microsoft YaHei UI",sans-serif;letter-spacing:.02em;border-left:1px solid var(--line);padding-left:15px;vertical-align:4px}
+nav{font-size:14px;gap:24px}
+nav a{color:inherit;text-decoration:none}
+nav a:hover{color:var(--rust);text-decoration:underline}
+h1,h2,h3{line-height:1.25;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(30px,3.02vw,40px);margin:0 0 14px}
+h2{font-size:clamp(25px,2.65vw,34px);margin-bottom:20px}
+h3{font-size:19px;margin-bottom:12px}
+p{max-width:50em}
+p+p{margin-top:.75em}
+section{padding:50px 0;border-bottom:1px solid var(--line)}
+small,.muted,figcaption{color:var(--grey);font-size:14px;line-height:1.6}
+figcaption{margin-top:10px}
+.hero{display:grid;grid-template-columns:minmax(0,660px) minmax(365px,1fr);gap:clamp(26px,4vw,54px);align-items:center;padding:36px 0}
+.monitor{padding:10px;background:#171819;border-radius:4px}
+.monitor img{width:100%;aspect-ratio:4/3;background:black}
+.line{font-size:13px;gap:6px}
+.layer{display:grid;grid-template-columns:132px 1fr;gap:17px;align-items:center;position:relative;width:100%;padding:10px 12px;border-left:4px solid transparent}
+.layer+.layer{border-top:1px solid var(--line)}
+.layer[aria-pressed=true]{background:#fff0e2;border-left-color:var(--rust)}
+.layer strong,.layer small{display:block}
+.layer:hover,.tabs button:hover{background:#edecea}
+.layer strong{font-size:16px}
+.layer small{margin-top:3px;font-size:13px}
+.crop{width:132px;height:60px;position:relative;display:block;overflow:hidden;background:black}
+.crop img{max-width:none;position:absolute;width:832px;left:-247px;bottom:0;image-rendering:pixelated}
+.layers{margin:20px 0 15px;border-block:1px solid var(--line)}
+#explain{min-height:4.8em}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px}
+.intro{display:grid;grid-template-columns:4fr 6fr;align-items:start;gap:32px;margin-bottom:26px}
+.intro h2{margin-bottom:0}
+.tabs{display:flex;align-items:stretch;gap:0;border-bottom:1px solid #92999b;flex-wrap:wrap}
+.tabs button{padding:12px 22px;border-bottom:4px solid transparent}
+.tabs button[aria-pressed=true]{border-color:var(--focus);font-weight:bold}
+.tabs button:first-child{padding-left:10px}
+.tabs span{display:block;color:var(--grey);font-weight:normal;font-size:14px}
+.darkroom{background:#171819;color:white;padding:20px 28px 24px;display:grid;gap:16px}
+.darkroom figure{display:grid;grid-template-columns:165px 1fr;gap:12px;align-items:center}
+.darkroom figcaption{color:#f3f4f4;margin:0}
+.darkroom b{display:block;font-size:17px}
+.darkroom span{color:#c1c7c9;font-size:13px}
+.strip{position:relative;height:0;padding-top:8.75%;overflow:hidden;background:black}
+.strip img{position:absolute;bottom:0;width:100%;image-rendering:pixelated}
+.result{padding-top:12px;min-height:3.5em}
+.photos{margin-top:22px}
+.photos img,.screens img,video{background:#050505;width:100%}
+.photos b{font-size:17px;color:var(--ink);display:block}
+.screens img{margin-top:18px}
+.rows{margin-top:20px;border-top:1px solid var(--line)}
+.rows div{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rows b{font-weight:600}
+.value{font-family:Bahnschrift,Arial,sans-serif;font-size:24px;font-weight:600;line-height:1.45}
+kbd,code{font-family:Consolas,"Microsoft YaHei UI",monospace;font-size:.95em;overflow-wrap:anywhere}
+kbd{background:#f1f2f2;border:1px solid var(--line);border-radius:4px;padding:0 5px}
+.facts{margin:0;max-width:48em}
+.facts li+li{margin-top:.6em}
+details{border-top:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:bold}
+details p{font-size:15px;margin-top:10px}
+.files{display:flex;flex-wrap:wrap;column-gap:26px;row-gap:10px;margin:12px 0 4px;font-size:14px}
+#trace{border:0;padding-bottom:24px}
+footer{border-top:2px solid var(--ink);padding:19px 0 28px;color:var(--grey);font-size:14px}
+@media(max-width:960px){
+ .hero,.intro,.split{grid-template-columns:1fr;gap:22px}
+ main,header,footer{max-width:700px}
+ .hero{padding:22px 0}
+ .hero article{display:contents}
+ .heading{grid-row:1}
+ .hero figure{max-width:660px}
+ .layers{margin:0}
+ section{padding:34px 0}
+ .darkroom figure{grid-template-columns:1fr;gap:6px}
+ .darkroom b{display:inline-block;margin-right:10px}
+ #explain{min-height:0}
+ nav{gap:17px}
+}
+@media(max-width:570px){
+ body{font-size:15px}
+ header{padding:18px 0 12px;gap:15px}
+ .brand span{font-size:13px}
+ nav{font-size:13px;gap:14px}
+ .monitor{padding:5px}
+ .darkroom{padding:15px 8px}
+ .hero{gap:15px}
+ .tabs button{flex:1;padding:10px 4px;font-size:14px}
+ .tabs span{font-size:12px}
+ .tabs button:first-child{padding-left:3px}
+ .layer{grid-template-columns:115px 1fr;gap:12px;padding:8px}
+ .crop{width:115px;height:54px}
+ .crop img{width:724px;left:-214px}
+ .layer strong{font-size:14px}
+ .layer small{font-size:12px}
+ .rows div{grid-template-columns:90px 1fr;gap:8px}
+ .value{font-size:20px}
+ .facts{padding-left:20px}
+ .line{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none;animation:none}}
+@media print{nav,.tabs,video{display:none}section{break-inside:avoid}a{color:inherit}body{font-size:12px}}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="brand">α7R V<span>虚拟相机 v0.7　验收记录</span></div>
+  <nav aria-label="页内导航"><a href="#display">显示来源</a><a href="#exposure">曝光控制</a><a href="#power">唤醒</a><a href="#trace">原始记录</a></nav>
+</header>
+<main>
+<section id="display" class="hero" aria-labelledby="title">
+  <figure>
+    <div class="monitor"><img id="actual" src="iris.png" width="640" height="480" alt="v0.7 的取景画面，选中的 F5.6 为橙色"></div>
+    <figcaption class="line"><span>原厂 4.00　 M　 1/125 s　 F5.6　 ISO 100</span><a id="full" href="iris.png">查看原图</a></figcaption>
+  </figure>
+  <article>
+    <div class="heading">
+      <h1 id="title">曝光数字从哪里来？</h1>
+      <p>v0.6 用电脑字体绘制快门、光圈和 ISO。v0.7 让原厂协处理器选择字形、颜色和位置。点选下面的光圈特写，切换到对应的完整画面。</p>
+    </div>
+    <div class="layers" role="group" aria-label="切换画面来源">
+      <button class="layer" aria-pressed="true" data-picture="iris.png" data-note="原厂协处理器从 cpImg.dat 选出橙色的 F5.6。虚拟显示设备按指令复制位图。这一帧的三组数字有 @@pixels@@ 个不透明像素，与原厂位图全部一致。">
+        <span class="crop"><img src="iris.png" alt=""></span><span><strong>v0.7　原厂数字</strong><small>协处理器绘制，原厂资源</small></span>
+      </button>
+      <button class="layer" aria-pressed="false" data-picture="legacy.png" data-note="在保留的 v0.6 上重放同样的操作。电脑生成了一个 73,728 字节的 lcd.font 文件，逐字节匹配 Windows 的 Arial Narrow Bold 渲染结果。">
+        <span class="crop"><img src="legacy.png" alt=""></span><span><strong>v0.6　电脑字体</strong><small>Arial Narrow Bold</small></span>
+      </button>
+      <button class="layer" aria-pressed="false" data-picture="iris-ap.png" data-note="两版的主处理器透明图层逐字节相同。它输出图标、橙色选框和 M.M. 测光表，三个数字框内留空。为方便观察，这里用黑色衬底显示透明区域。">
+        <span class="crop"><img src="iris-ap.png" alt=""></span><span><strong>仅看原厂应用</strong><small>主处理器透明图层</small></span>
+      </button>
+    </div>
+    <p id="explain" class="muted" aria-live="polite">原厂协处理器从 cpImg.dat 选出橙色的 F5.6。虚拟显示设备按指令复制位图。这一帧的三组数字有 @@pixels@@ 个不透明像素，与原厂位图全部一致。</p>
+  </article>
+</section>
+<section id="exposure">
+  <div class="intro"><h2>转动拨轮，观察测光表</h2>
+    <p>同一台测试机身、同一组按键和拨轮动作，分两次冷启动重放。上排运行原厂曝光任务，下排仅停用该任务。观察 M.M. 读数能否随输入改变。下排取自主处理器，透明区域衬黑。</p>
+  </div>
+  <div class="tabs" role="group" aria-label="切换测光步骤">
+    <button aria-pressed="false" data-step="start" data-result="起点　固定 ISO 100，原厂测光表位于零点。">起点<span>1/125　F4</span></button>
+    <button aria-pressed="true" data-step="iris" data-result="光圈缩小一档，原厂应用收到测光值 −3，按每格 ⅓ EV 显示为 −1.0。停用曝光任务的对照组仍在零点。">前拨轮三格<span>1/125　F5.6</span></button>
+    <button aria-pressed="false" data-step="time" data-result="快门放慢一档，原厂应用收到测光值 0，M.M. 回到零点。整个过程保持 ISO 100。">后拨轮三格<span>1/60　F5.6</span></button>
+  </div>
+  <div class="darkroom">
+    <figure><figcaption><b>原厂曝光运行中</b><span>合成后的 LCD</span></figcaption><div class="strip"><img src="iris.png" id="upper" alt="运行原厂曝光任务时的测光表"></div></figure>
+    <figure><figcaption><b>停用曝光任务</b><span>对照组原厂图层</span></figcaption><div class="strip"><img src="iris-disabled.png" id="lower" alt="暂停原厂曝光任务时的测光表"></div></figure>
+  </div>
+  <p id="result" class="result" aria-live="polite">光圈缩小一档，原厂应用收到测光值 −3，按每格 ⅓ EV 显示为 −1.0。停用曝光任务的对照组仍在零点。</p>
+  <details>
+    <summary>原厂应用读到了哪些数据？</summary>
+    <p>图像处理通道共发出 @@mails@@ 条通知。其中 @@ap@@ 条涉及光圈、快门、ISO 和测光表。将原厂任务构造的报文按实际变化排序，与主处理器独立记录的操作码、参数逐项比较，全部相符。停用曝光任务后，这四类读取均为零。</p>
+    <div class="files"><a href="runs/@@enabled@@/cp.jsonl">原厂任务输出</a><a href="runs/@@enabled@@/dial.log">主处理器读取记录</a><a href="runs/@@disabled@@/dial.log">停用后的读取记录</a><a href="iris-ap.png">原厂 M.M. 图层</a></div>
+  </details>
+  <details>
+    <summary>只隐藏数字，测光还工作吗？</summary>
+    <p>查看器中取消勾选「显示原厂曝光数字（CP）」只会隐藏三个数字框的内容。M.M. 和取景仍正常。重新开启后，四个区域都与切换前逐像素相同。窗口最下方的主机读数供调试使用，不进入 LCD。</p>
+    <div class="split photos"><figure><img src="cp-hidden.png" alt="三个数字框留空"><figcaption>隐藏数字，M.M. 仍显示 −0.3</figcaption></figure><figure><img src="cp-back.png" alt="恢复显示三个数字框"><figcaption>重新显示，曝光读数保留</figcaption></figure></div>
+  </details>
+</section>
+<section>
+  <div class="intro"><h2>只改变输入亮度</h2>
+    <p>A 档锁定 F4，使用虚拟镜头和两张均匀灰图。原厂 ARM 任务收到的七个参数中，只有最后一个亮度值发生了变化。画面显示 ISO AUTO，图下列出了主处理器实际读到的档位。</p></div>
+  <div class="split photos">
+    <figure><a href="ae-55.png"><img src="ae-55.png" alt="暗灰输入后的原厂取景页"></a><figcaption><b>暗灰输入　1/100 秒，ISO 400</b>输入灰度 55，输出中心均值 121。曝光任务第 @@low@@ 次调用。</figcaption></figure>
+    <figure><a href="ae-176.png"><img src="ae-176.png" alt="亮灰输入后的原厂取景页"></a><figcaption><b>亮灰输入　1/320 秒，ISO 100</b>输入灰度 176，输出中心均值 114。曝光任务第 @@high@@ 次调用。</figcaption></figure>
+  </div>
+  <div class="files"><a href="runs/@@scene@@/cp.jsonl">查看两个输入和原厂任务输出</a><a href="runs/@@scene@@/dial.log">核对快门与 ISO 通知</a></div>
+</section>
+<section id="power">
+  <div class="intro"><h2>休眠后如何唤醒</h2>
+    <p>默认允许原厂系统自动关机。按 <kbd>H</kbd>、空格、快门，或轻触 LCD，窗口会等保存结束，核对存档，再从同一机身重新启动。要保留当前运行状态，可在窗口下方勾选「快速待机」。</p>
+  </div>
+  <div class="tabs" role="group" aria-label="查看唤醒过程">
+    <button data-power="asleep-window.png" aria-pressed="false">自动休眠</button>
+    <button data-power="after-H-window.png" aria-pressed="false">按 H 唤醒</button>
+    <button data-power="after-lcd-window.png" aria-pressed="true">触屏唤醒</button>
+    <button data-power="quick-back-window.png" aria-pressed="false">快速待机</button>
+  </div>
+  <div class="split screens">
+    <figure><a href="after-lcd-window.png" id="sleep-link"><img src="after-lcd-window.png" id="sleep" alt="触屏唤醒后的窗口"></a><figcaption id="sleep-caption" aria-live="polite">触屏唤醒，M 档、1/100 秒、F5.6、ISO 100 均保留。</figcaption></figure>
+    <div class="rows">
+      <div><span class="value">@@half@@ s</span><p>正在保存时连续按两次 H，只重启一次。没有重复发送关机或快门操作。</p></div>
+      <div><span class="value">@@touch@@ s</span><p>等保存结束，轻触 LCD 冷启动。恢复后能打开原厂菜单并返回取景。</p></div>
+      <div><span class="value">@@fast@@ s</span><p>勾选快速待机后，约 36 秒无操作会暂停。按 H 后原会话继续，不触发快门。</p></div>
+      <p class="muted">以上是本机单轮测量。手动 OFF 后需点 ON 开机，按 H 无效。长时取景优先于快速待机。</p>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="split">
+    <figure><video controls muted playsinline preload="none" src="live.webm" poster="live.png" width="640" height="480" aria-label="虚拟相机真实取景录屏，7 秒，无声"></video><figcaption>取景记录节选，按每秒 20 帧抽样，共 140 帧。<a href="live.webm">打开无声录屏</a></figcaption></figure>
+    <div>
+      <h2>连续取景与重启</h2>
+      <p>原厂 4.00 从空白机身进入中文菜单，开启长时取景。连续测量 @@seconds@@ 秒，电脑收到 @@host@@ 帧，校验错误为零。窗口实际显示 @@shown@@ 帧，平均每秒 @@fps@@ 帧，最长采样间隔 @@gap@@ 毫秒。</p>
+      <p>从原厂切换到兼容的 4.83 应用，再切回原厂，原来的曝光设置与长时取景选项均保留。两者共用 4.00 内核和协处理器固件。</p>
+      <div class="files"><a href="live-window.png">完整窗口</a><a href="home-window.png">原厂菜单</a><a href="alternate-window.png">切换应用</a><a href="frames1.tsv">逐帧记录</a></div>
+    </div>
+  </div>
+</section>
+<section id="trace">
+  <div class="intro"><h2>如何复核这版的结论</h2>
+    <p>每次启动先让四核 ARM 虚拟板执行原厂协处理器初始化，再在单独的 ARM 环境运行选定任务。曝光计算、通知和三个数字控件已经接入。完整协处理器系统尚未常驻运行，传感器、镜头、传输与最终合成仍由软件模拟。</p></div>
+  <details open>
+    <summary>原厂协处理器与主处理器之间的通信</summary>
+    <p>@@success@@ 次正常会话共核查 @@jobs@@ 次任务、@@reads@@ 条曝光读取和 @@draws@@ 条位图绘制指令。另做停用任务的独立对照。两次独立启动各完成 @@jobs_bench@@ 组台架输入和 @@draws_bench@@ 次位图绘制，曝光报文和绘制数据分别得到一致的摘要。</p>
+    <div class="files"><a href="checks.json">汇总数据</a><a href="runs/@@enabled@@/cp-boot.json">四核启动</a><a href="runs/@@enabled@@/cp-graphics.json">原厂资源初始化</a><a href="runs/@@enabled@@/gpe.log">虚拟板接收日志</a><a href="bench.json">台架 A</a><a href="bench-repeat.json">台架 B</a></div>
+  </details>
+  <details>
+    <summary>字体、选中颜色与像素核对</summary>
+    <p>v0.6 与 v0.7 的光圈特写使用相同的原厂主处理器图层，文件摘要相同。测试标板会旋转，两次取景的角度不同。v0.7 没有生成 Windows 字库文件。独立读出 cpImg.dat 的 RGBA4444 位图，在七张取景截图的三个数字区域核对了 @@opaque@@ 个完全不透明像素，差异为零。半透明像素随底图混合，未计入数量。</p>
+    <div class="files"><a href="legacy-ap.png">v0.6 原始图层</a><a href="iris-ap.png">v0.7 原始图层</a><a href="legacy.png">v0.6 完整屏幕</a><a href="iris.png">v0.7 完整屏幕</a><a href="runs/@@legacy@@/steps.json">旧版操作记录</a></div>
+  </details>
+  <details>
+    <summary>操作记录、画幅与已知限制</summary>
+    <p>覆盖 1∶1、4∶3、16∶9、3∶2 和 APS-C 重启保留。M.M. 使用原厂定点换算，在部分三分之一档附近可能向零截断一格。本版没有虚拟存储卡、真实对焦或机内照片与视频写入。所有画面均为本地虚拟机记录。</p>
+    <div class="files"><a href="trials/@@main@@/result.json">主流程</a><a href="trials/@@optics@@/result.json">画幅与测光</a><a href="trials/@@wake@@/result.json">唤醒与图层</a><a href="../../v0.7.md">使用与复测说明</a></div>
+  </details>
+</section>
+</main>
+<footer><span>ILCE-7RM5　4.00　/　虚拟相机 v0.7</span><a href="#top">回到字形对照</a></footer>
+<script>
+function select(selector,fn){
+  const all=Array.from(document.querySelectorAll(selector))
+  all.forEach(b=>b.addEventListener('click',()=>{
+    all.forEach(x=>x.setAttribute('aria-pressed',String(x===b)))
+    fn(b)
+  }))
+}
+const by=id=>document.getElementById(id)
+select('[data-picture]',b=>{
+  by('actual').src=b.dataset.picture
+  by('actual').alt=b.querySelector('strong').textContent
+  by('full').href=b.dataset.picture
+  by('explain').textContent=b.dataset.note
+})
+select('[data-step]',b=>{
+  by('upper').src=b.dataset.step+'.png'
+  by('lower').src=b.dataset.step+'-disabled.png'
+  by('result').textContent=b.dataset.result
+})
+const titles=['自动休眠前的设置已保存，可用快门或触屏唤醒。','按 H 唤醒，重复按键合并为一次操作。','触屏唤醒，M 档、1/100 秒、F5.6、ISO 100 均保留。','快速待机后恢复原会话，取景继续刷新。']
+select('[data-power]',b=>{
+  const t=titles[Array.from(document.querySelectorAll('[data-power]')).indexOf(b)]
+  by('sleep').src=b.dataset.power
+  by('sleep').alt=t
+  by('sleep-link').href=b.dataset.power
+  by('sleep-caption').textContent=t
+})
+</script>
+</body>
+</html>

@@ -5,20 +5,25 @@ from body_store import directory,commit,decode
 from pathlib import Path
 import json,struct,sys,secrets,os,time
 args=sys.argv[1:]
+tag='q6_'
+if args and args[0]=='--v7':
+    args.pop(0)
+    from v7.firmware import choose
+    tag='q7_'
 fw=choose(args.pop(0))
-inst='q6_'+fw.sha[:8]+'_'+secrets.token_hex(4)
+inst=tag+fw.sha[:8]+'_'+secrets.token_hex(4)
 reload_body=args and args[0].startswith('again:')
 if reload_body:
     inst=args.pop(0)[6:]
     fw.check_body(inst)
-    assert inst.startswith('q6_')
+    assert inst.startswith(tag)
 root=directory(inst)
 if not reload_body:root.mkdir()
 else:assert (root/'body.bin').is_file()
 if args and args[0].startswith('seed'):
     key=args.pop(0)
     source='qa_414532e4' if key=='seed' else key.split(':',1)[1]
-    assert source=='qa_414532e4' or source.startswith('q6_'+fw.sha[:8]+'_')
+    assert source=='qa_414532e4' or source.startswith(tag+fw.sha[:8]+'_')
     commit(root/'body.bin',decode((directory(source)/'body.bin').read_bytes()))
 a=Camera('v5',firmware=fw,instance=inst)
 print(a.name,inst,flush=True)
@@ -90,6 +95,9 @@ def run(k):
             delay(1.5)
     shot(k)
 try:
+    if tag=='q7_' and args and args[0]=='control':
+        args.pop(0)
+        a.cp_off_control=True
     a.start()
     a.guard(False)
     while not a.ready and time.monotonic()-t0<130:tick()

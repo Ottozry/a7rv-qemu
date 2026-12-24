@@ -123,6 +123,7 @@ class Camera:
         self.off_at=0.
         self.sync_at=0.
         self.committed=False
+        self.commit_digest=None
         self.save_error=''
         self.date_confirmed=False
         self.setup_done=False
@@ -154,6 +155,7 @@ class Camera:
         self.status='准备启动'
         self.fault=''
         self.shutting=False
+        self.shutdown_from=''
         self.started=0.
         self.screen=''
         self.last_button=0.
@@ -178,7 +180,7 @@ class Camera:
         if self.profile in OS:board='ports'
         if self.profile in ENDPOINT:board='link'
         if self.profile=='v5':board='v5'
-        if self.firmware:board='v6'
+        if self.firmware:board='v7' if self.instance.startswith(('v7_','q7_')) else 'v6'
         for f in (f'build/{self.profile}.cpio',f'build/{self.profile}.json',f'out/qemu-r5-{board}','launch.py'):
             if not (HERE/f).is_file():raise FileNotFoundError(f)
         for f in ('fs/nflasha3/vmlinux.bin','fs/nflasha3/av-cam.bin','fs/nflasha15/lib/appFw.so'):
@@ -192,6 +194,11 @@ class Camera:
             if self.firmware:
                 import json
                 (self.folder/'firmware.json').write_text(json.dumps(self.firmware.record()),encoding='ascii')
+                if getattr(self,'wake_body',None):
+                    (self.folder/'wake-body').write_text(self.wake_body,encoding='ascii')
+                if getattr(self,'cp_off_control',False):
+                    if not self.instance.startswith('q7_'):raise ValueError('需要独立的测试机身')
+                    (self.folder/'control-cp-off').touch()
             if self.factory:(self.folder/'factory').touch()
         self.beat()
         cmd=['wsl.exe','-d','A7RV-Research','-u','ubuntu','--exec','python3','-B',
@@ -201,7 +208,7 @@ class Camera:
         with (self.folder/'launcher.log').open('wb') as log:
             if self.firmware:
                 from v6.stream import Stream
-                self.preview=Stream(self.folder)
+                self.preview=Stream(self.folder,native=board=='v7')
             self.proc=sp.Popen(cmd,cwd=ROOT,stdin=sp.PIPE if self.preview else sp.DEVNULL,
                                stdout=sp.PIPE if self.preview else log,stderr=log if self.preview else sp.STDOUT,
                                creationflags=getattr(sp,'CREATE_NO_WINDOW',0))
@@ -231,6 +238,8 @@ class Camera:
         return [line.decode('utf8','replace').rstrip('\r') for line in a]
     def read_signals(self):
         for s in self.read_lines('power.tsv'):
+            if s.endswith('cp7 failed'):
+                self.fault='原厂协处理器未就绪，本次未使用模型代答。详见 cp-fault.log。'
             if self.preview and (m:=re.search(r'power-save ([0-5])$',s)):self.power_save=int(m[1])
             if s.endswith('\tpaused'):self.paused=True
             if s.endswith('\trunning'):self.paused=False
@@ -265,6 +274,7 @@ class Camera:
                 self.progress=max(self.progress,4)
             m=re.search(r'open screen: \S+ -> (scr\d{4}_(?:\d{4}|boot|shutdown)|rep_[a-z]+)',s)
             if m:
+                if m[1]=='scr0039_shutdown':self.shutdown_from=self.screen
                 self.screen=m[1]
                 if self.screen in ('scr0132_0001','scr7001_1003','rep_menu'):self.dial_ready=True
                 if self.screen.startswith('scr0039_shutdown'):self.shutting=True
@@ -293,6 +303,7 @@ class Camera:
             if self.remote and s.startswith('PANEL_DMA ') and 'match=1 published=1 ' not in s:
                 self.fault='虚拟协处理器显存回读异常，请查看本次日志'
             if s.startswith('KEY_UP '):self.pressed+=1
+            if s.startswith('CP7_FAULT '):self.fault='原厂协处理器返回值异常。请检查本次 cp.jsonl 和 gpe.log。'
             if s.startswith(('CMF_STOP','PE_STOP','LDEC_STOP','LDEC_REJECT')):
                 self.fault='虚拟显示设备停止，请查看本次日志'
         if self.preview:
@@ -393,7 +404,15 @@ class Camera:
                 self.power_warning='未观察到原厂关机画面，已单独同步设置。请在开机后复核。'
             self.event(5,int(self.setup_done))
             self.sync_at=now
-        if (self.folder/'committed').is_file():
+        # Preserve the verified commit identity before desktop log rotation.
+        # A sleeping body can outlive the five most recent session summaries.
+        commit=self.folder/'committed'
+        if commit.is_file():
+            try:
+                sig=commit.read_text('ascii')
+                if re.fullmatch('[a-f0-9]{64}',sig):self.commit_digest=sig
+            except (OSError,ValueError):pass
+        if self.commit_digest:
             self.committed=True
             self.stop()
         elif (self.folder/'save-failed').is_file() or (self.sync_at and now-self.sync_at>42):

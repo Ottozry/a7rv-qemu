@@ -4,6 +4,9 @@ import os,sys,time,json,hashlib,secrets,traceback,shutil,re,tempfile,zlib,struct
 os.environ['QT_QPA_PLATFORM']='offscreen'
 os.environ['PATH']=sys.prefix+';'+str(Path(sys.prefix)/'Library/bin')+';'+os.environ['PATH']
 from viewer6 import CameraWindow,Chooser,application,C,Q,Qt,choose
+NATIVE='--v7' in sys.argv
+if NATIVE:
+    from viewer7 import CameraWindow,Chooser,choose
 from camera import HERE,BOOT,HOME_CODES
 from v6.longview import LongView
 from PyQt5.QtTest import QTest
@@ -14,13 +17,16 @@ import cv2
 from collections import Counter
 
 class Trial:
-    def __init__(self,key,tag=''):
+    def __init__(self,key,tag='',*,seed=None):
         self.fw=choose(key)
         self.suffix=secrets.token_hex(4)
-        self.body=lambda fw:'q6_'+fw.sha[:8]+'_'+self.suffix
+        self.body=lambda fw:('q7_' if NATIVE else 'q6_')+fw.sha[:8]+'_'+self.suffix
         self.folder=directory(self.body(self.fw))
         self.folder.mkdir()
-        self.out=HERE/'proof'/'v6'/'trials'/self.suffix
+        if seed:
+            assert seed=='qa_414532e4' and key=='stock'
+            commit(self.folder/'body.bin',decode((directory(seed)/'body.bin').read_bytes()))
+        self.out=HERE/'proof'/('v7' if NATIVE else 'v6')/'trials'/self.suffix
         self.out.mkdir(exist_ok=False,parents=True)
         self.data={'pass':False,'steps':[],'sessions':[],'tag':tag,'first':key}
         self.errors=[]
@@ -256,6 +262,8 @@ class Trial:
         self.mark('shutter',True)
         self.key('f')
         self.live(0,2)
+        self.wait(lambda:w.shown and w.shown.words[25]==w.native_crc and not w.shown.active,
+                  condition='Fn native display list')
         assert not self.mark('fn').active
         self.key('m')
         self.live()
@@ -268,7 +276,7 @@ class Trial:
             self.key(key,1680)
             self.live()
             assert self.mark(title).words[14]==typ
-    def proof(self,a):
+    def proof(self,a,*,idle=False):
         p=a.folder
         content=(p/'gpe.log').read_text('utf8',errors='replace')
         guest=(p/'guest.log').read_text('utf8',errors='replace')
@@ -286,7 +294,8 @@ class Trial:
             assert issued==reads,(issued,reads)
         assert a.committed and not a.save_error and not a.power_warning and a.proc.returncode==0
         assert not info['panic'] and not info['observations']['exception'] and info['ramfs']==a.firmware.sha
-        assert 'R5_UPM_OFF factor=7 type=1c next=21 rc=0' in guest and '-> scr0039_shutdown' in guest
+        assert ('R5_UPM_OFF factor=7 type=1c next=21 rc=0' in guest)==(not idle)
+        assert '-> scr0039_shutdown' in guest
         assert 'R5_BODY_SYNC rc=0' in guest and link['negative']==link['stopped']==im['fail']==0
         assert im['ack']==im['sent']==im['ap_read']>=5 and im['pending']==im['drops']==0
         assert info['kernel']==a.firmware.record()['kernel']

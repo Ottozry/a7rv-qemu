@@ -1,0 +1,68 @@
+{
+  "images": {
+    "stock": {
+      "key": "stock",
+      "sha256": "5eeab473ef2aa9270034006a4e3d1fdbcf85d515ffb0a567529ebb34e20c9092",
+      "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
+      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
+      "cp": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+      "cpImg": "3b1ecf5bd0ee8359eb9c592a2802967b8f3427b89e1715fb286c82cb8071b098",
+      "version": "0.7"
+    },
+    "ha483": {
+      "key": "ha483",
+      "sha256": "ff0c3c693a955ee42ea4548ca7ff5d6932861891aa042c61458eb09848ab5105",
+      "ap": "bec8e7d213be68113b51ebf79af869a8839ade31e886aa13671261d0ffb07c2d",
+      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
+      "cp": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+      "cpImg": "3b1ecf5bd0ee8359eb9c592a2802967b8f3427b89e1715fb286c82cb8071b098",
+      "version": "0.7"
+    },
+    "ha483fix": {
+      "key": "ha483fix",
+      "sha256": "b4ee85606417e3c7d2c7549539c84d9b66114679b8797b594d388ec2d7cf6dda",
+      "ap": "ed01a7f330d939ab8f7956a46fab7be321674a8a391c1e45b01eb88940e15d03",
+      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
+      "cp": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+      "cpImg": "3b1ecf5bd0ee8359eb9c592a2802967b8f3427b89e1715fb286c82cb8071b098",
+      "version": "0.7"
+    },
+    "local-78dc2a2063063a7ccaa9397c4e7434c33bc8c18273d637e926802ed32e009dfb": {
+      "key": "local-78dc2a2063063a7ccaa9397c4e7434c33bc8c18273d637e926802ed32e009dfb",
+      "sha256": "78dc2a2063063a7ccaa9397c4e7434c33bc8c18273d637e926802ed32e009dfb",
+      "ap": "bec8e7d213be68113b51ebf79af869a8839ade31e886aa13671261d0ffb07c2d",
+      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
+      "cp": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+      "cpImg": "3b1ecf5bd0ee8359eb9c592a2802967b8f3427b89e1715fb286c82cb8071b098",
+      "version": "0.7"
+    }
+  },
+  "partition_rebuilt": "5eeab473ef2aa9270034006a4e3d1fdbcf85d515ffb0a567529ebb34e20c9092",
+  "v7_identity_rejections": [
+    "cp",
+    "cpImg",
+    "kernel",
+    "version"
+  ],
+  "rejections": [
+    "non-ELF",
+    "wrong boot record",
+    "unrelated file",
+    "wrong body",
+    "invalid key",
+    "prefix",
+    "before ext2",
+    "superblock",
+    "inode size",
+    "suffix"
+  ],
+  "appFw_repacked": {
+    "base": "5eeab473ef2aa9270034006a4e3d1fdbcf85d515ffb0a567529ebb34e20c9092",
+    "ap": "bec8e7d213be68113b51ebf79af869a8839ade31e886aa13671261d0ffb07c2d",
+    "title": "library test",
+    "sha256": "d2b54a97b7d7cd9db85114a1f94ce2d6a6b9b49d0763643aeaa54f9244254bed",
+    "template": "5eeab473ef2aa9270034006a4e3d1fdbcf85d515ffb0a567529ebb34e20c9092"
+  },
+  "same_template_reused": true,
+  "stock_unchanged": true
+}

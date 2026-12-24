@@ -38,6 +38,9 @@ def commit(path,data):
     os.replace(tmp,path)
 
 class BodyPower(Lifecycle):
+    def prepare_body(self):
+        """Optional one-time initialization under this body's exclusive lock."""
+        pass
     def start(self,args,target):
         import fcntl
         self.started=time.monotonic()
@@ -46,6 +49,7 @@ class BodyPower(Lifecycle):
         self.lock=(root/'inuse').open('ab')
         fcntl.flock(self.lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         self.slot=root/'body.bin'
+        self.prepare_body()
         if (self.path/'factory').exists() and self.slot.exists():
             os.replace(self.slot,root/('before-reset-'+self.path.name+'.bin'))
         data=decode(self.slot.read_bytes()) if self.slot.exists() else b''

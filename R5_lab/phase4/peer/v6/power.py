@@ -24,6 +24,7 @@ def send(fd,data):
         buf=buf[n:]
 
 class ImagingPower(BodyPower):
+    native_widgets=False
     def __init__(self,path,output):
         super().__init__(path)
         self.output=output
@@ -35,9 +36,10 @@ class ImagingPower(BodyPower):
             f.truncate(0x400000)
             self.video=mmap.mmap(f.fileno(),0x400000)
             self.board_fds={'R5_VIEW_FD':f.fileno()}
-            glyphs=(self.path/'lcd.font').read_bytes()
-            if len(glyphs)!=128*18*32:raise ValueError('unexpected MP font size')
-            self.video[0x200000:0x200000+len(glyphs)]=glyphs
+            if not self.native_widgets:
+                glyphs=(self.path/'lcd.font').read_bytes()
+                if len(glyphs)!=128*18*32:raise ValueError('unexpected MP font size')
+                self.video[0x200000:0x200000+len(glyphs)]=glyphs
             process=super().start(args,target)
         n,=struct.unpack_from('<I',self.mem,4)
         self.optics=self.slot.with_name('lens.json')

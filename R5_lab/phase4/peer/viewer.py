@@ -95,7 +95,7 @@ class Display(Q.QWidget):
             p.setFont(f);p.setPen(G.QColor(c));p.drawText(x,y,s)
         write(0,23,'未能完成启动' if notice else '原厂系统正在启动','#f1f3f5',21,True)
         write(w-66,23,str(elapsed)+' s','#a9b3bf',16)
-        stages=('四核 ARM64 内核','原厂 Linux 用户空间','驱动与协处理器模型','屏幕交换服务','相机首帧')
+        stages=('四核 ARM64 内核','原厂 Linux 用户空间',getattr(self,'driver_stage','驱动与协处理器模型'),'屏幕交换服务','相机首帧')
         p.setRenderHint(G.QPainter.Antialiasing)
         for i,name in enumerate(stages):
             col='#9ed8b3' if i<n else '#ff934e' if i==n else '#39414b'
@@ -287,6 +287,7 @@ class Console(Q.QWidget):
         crop=self.slot.value if self.slot else None
         self.vm=Camera(RECALL[self.profile] if crop is not None else self.profile,crop=crop,instance=instance,
                        factory=factory,firmware=getattr(self,'firmware',None))
+        if getattr(self,'wake_body',None):self.vm.wake_body=self.wake_body
         self.slot_warning=self.slot.error if self.slot else ''
         self.guide=None
         self.message=''

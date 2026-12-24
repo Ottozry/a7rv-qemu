@@ -26,3 +26,8 @@
 *.webm.tmp
 *.img
 *.ext2
+
+/R5_lab/phase4/peer/v7/_linux/
+/R5_lab/phase4/peer/v7/wheels/
+/R5_lab/phase4/peer/proof/v7/trials/
+/R5_lab/phase4/peer/proof/v7/layout/

@@ -92,8 +92,10 @@ class BodyWindow(Console):
         self.touch.reset()
         self.powered_down=False
         self.pending_close=False
-        self.has_body=not factory and (directory(self.instance)/'body.bin').exists()
+        self.has_body=not factory and self.saved_body(directory(self.instance)/'body.bin')
         super().launch(instance=self.instance,factory=factory)
+    def saved_body(self,slot):
+        return slot.exists()
     def send(self,*cmd):
         a=self.vm
         if not a or not a.ready or a.off_at:return False

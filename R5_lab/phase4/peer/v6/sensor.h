@@ -111,7 +111,11 @@ static void meter_scene(struct r5_peer *p)
     lv.meter_fov=fov;lv.meter_cycle=lv.cycles;
     if(!changed&&(cp.frames-lv.meter_frame<8||fabs(lv.meter_iir-lv.scene_ev)<.25))return;
     lv.meter_frame=cp.frames;
+#ifdef R5_NATIVE_AE
+    double target=lv.meter_iir;
+#else
     double target=round(lv.meter_iir*3.)/3.;
+#endif
     if(!changed)target=fmax(lv.scene_ev-1.,fmin(target,lv.scene_ev+1.));
     if(target!=lv.scene_ev){lv.scene_ev=target;lv.dirty=1;}
     if(++lv.meter_events<=40)fprintf(p->log,"IM_METER n=%u epoch=%u fov=%u ev3=%d source=%u\n",
@@ -192,6 +196,37 @@ static void alpha_pixel(uint8_t *p,unsigned r,unsigned g,unsigned b,unsigned a)
     p[1]=(g*a+p[1]*bkg+127)/255;
     p[2]=(b*a+p[2]*bkg+127)/255;
 }
+#ifdef R5_NATIVE_AE
+static unsigned iso_auto_label(void){return native_ae.iso_auto;}
+static unsigned r5_blit_widgets(void)
+{
+    unsigned pos=4,mask=0;
+    if(!lv.mp||lv.gate==2)return 0;
+    for(unsigned k=0;k<native_ae.commands;k++){
+        struct r5_blit7 b;
+        memcpy(&b,native_ae.bitmaps+pos,sizeof(b));
+        pos+=sizeof(b);
+        const uint8_t *data=native_ae.bitmaps+pos;
+        pos+=b.bytes;
+        unsigned bit=1u<<b.group;
+        if(!(lv.mp&bit))continue;
+        mask|=bit;
+        for(int j=0;j<b.height;j++){
+            int y=b.y+j;
+            if((unsigned)y>=480)continue;
+            for(int i=0;i<b.width;i++){
+                int x=b.x+i;
+                if((unsigned)x>=640)continue;
+                uint16_t t;
+                memcpy(&t,data+2*(j*b.pitch+i),2);
+                if(t&15)alpha_pixel(sensor.rgb+3*(640*y+x),17*(t>>12),17*((t>>8)&15),
+                                    17*((t>>4)&15),17*(t&15));
+            }
+        }
+    }
+    return mask;
+}
+#else
 static void mp_label(char *text,unsigned xy)
 {
     unsigned x=xy&65535,y=xy>>16;
@@ -217,6 +252,7 @@ static unsigned iso_auto_label(void)
     return lv.packets && !lv.iso_select && !lv.iso_label &&
            (lv.iso_flags&0x01000100u)==0x100u;
 }
+#endif
 static unsigned overlay_panel(void)
 {
     for(unsigned i=0;i<LC_PIXELS;i++){
@@ -225,6 +261,9 @@ static unsigned overlay_panel(void)
                             17*((t>>4)&15),17*(t&15));
     }
     if(!(lv.options&1))return 0;
+#ifdef R5_NATIVE_AE
+    return r5_blit_widgets();
+#else
     /* Paint only the widgets requested in the current Sony panel message.
      * A focus border belongs to the AP, independent from MP text. */
     char text[28];
@@ -243,6 +282,7 @@ static unsigned overlay_panel(void)
         mp_label(text,lv.coordinate[0]);
     }
     return lv.mp;
+#endif
 }
 static void sensor_frame(struct r5_peer *p)
 {

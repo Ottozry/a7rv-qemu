@@ -1,11 +1,18 @@
 """Exercise the exact file import code, using only copies in the temporary staging area."""
-import json,tempfile
+import json,tempfile,sys
 from pathlib import Path
 from v6.firmware import choose,selected,BASE,TITLES
 from v6.library import candidates,install,prepare,inspect_image,AT
 from stock import digest,FW
 from v6.power import preferences
 from body_store import directory,decode
+
+native='--v7' in sys.argv
+if native:
+    from v7.firmware import Boot,choose,selected
+    from v6 import library
+    def candidates():return (Boot(**vars(b)) for b in library.candidates())
+    def install(*args):return Boot(**vars(library.install(*args)))
 
 def reject(cb):
     try:cb()
@@ -36,6 +43,13 @@ with tempfile.TemporaryDirectory(dir=BASE/'v6') as tmp:
     reject(lambda:install(file))
     (t/'firmware.json').write_text(json.dumps(dict(orig.record(),ap='0'*64)))
     reject(lambda:selected(t,orig.user))
+    if native:
+        for key in ('cp','cpImg','kernel','version'):
+            (t/'firmware.json').write_text(json.dumps({**orig.record(),key:'0'*64}))
+            reject(lambda:selected(t,orig.user))
+        (t/'firmware.json').write_text(json.dumps(orig.record()))
+        assert selected(t,orig.user)==orig
+        results['v7_identity_rejections']=['cp','cpImg','kernel','version']
 with prepare(orig.path) as (tmp,meta):
     for i in [0,AT-3,AT+1080,AT+1112,AT+410652674]:
         with tmp.open('r+b') as f:
@@ -58,6 +72,6 @@ with prepare(application,'library test','stock') as (file,meta):
 assert install(application,'same profile','ha483')==choose('ha483')
 results.update(same_template_reused=True,stock_unchanged=digest(orig.path)==orig.sha)
 assert results['stock_unchanged']
-(BASE/'proof/v6/imports.json').write_text(json.dumps(results,indent=2))
+(BASE/'proof'/('v7' if native else 'v6')/'imports.json').write_text(json.dumps(results,indent=2))
 print('PASS',len(inventory),'profiles, three import formats, invalid and conflicting images rejected')
 
