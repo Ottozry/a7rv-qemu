@@ -19,6 +19,7 @@ class Peer(base.Menu):
             if not re.fullmatch(r'[a-z][a-z0-9_]{0,31}',key):raise ValueError(key)
         self.name=name
         self.profile=profile
+        self.selected=None
         self.crop=None
         self.controllers=()
         self.usb='core'
@@ -96,6 +97,23 @@ class Peer(base.Menu):
             from body_store import BodyPower
             self.lifecycle=BodyPower(self.output)
             base.run.q='phase4/peer/out/qemu-r5-v5'
+            # Explicitly separate AP-only lab bodies from the normal v0.5 body.
+            instance=(self.output/'instance').read_text('ascii')
+            if (self.output/'firmware.json').is_file():
+                from v6.firmware import selected
+                from v6.power import ImagingPower
+                self.selected=selected(self.output,instance)
+                self.archive=self.selected.path.relative_to(HERE.parents[1])
+                # Console, diagnostics and guest serial remain separate.
+                self.lifecycle=ImagingPower(self.output,os.dup(1))
+                os.dup2(2,1)
+                base.run.q='phase4/peer/out/qemu-r5-v6'
+            elif instance.startswith(('v6_','q6_')):
+                raise ValueError('missing v0.6 selection')
+            elif re.fullmatch('ha483_[a-z0-9_]{1,18}',instance):
+                from community.images import select
+                self.archive,info=select(Path('phase4/peer/community'),instance)
+                print('HEARTS_ACE_AP_483',info['ap'],flush=True)
     def stop_requested(self):
         if (self.output/'stop').exists():return True
         if self.heartbeat:
@@ -160,6 +178,12 @@ class Peer(base.Menu):
             left=[s for k,s in drivers.items() if k not in self.controllers]
             required='qemu-r5-link' if self.profile in ENDPOINT else 'qemu-r5-ports'
             if self.profile=='v5':required='qemu-r5-v5'
+            if self.selected:
+                required='qemu-r5-v6'
+                info=self.selected.record()
+                if info['sha256']!=meta['ramfs'] or info['kernel']!=meta['kernel']:
+                    raise ValueError('selected firmware differs from boot bytes')
+                meta['v6']=dict(info,board=base.run.digest(Path(base.run.q)))
             if self.profile in OS and (left or self.usb!='full' or not str(base.run.q).endswith(required)):
                 raise ValueError('incomplete virtual board')
             if self.profile in ENDPOINT:
@@ -304,7 +328,7 @@ class Peer(base.Menu):
             folder.mkdir(exist_ok=True)
             os.environ['R5_RAW_PATH']=str(folder)
         meta['peer_profile']=self.profile
-        if str(base.run.q).endswith(('/qemu-r5-pll','/qemu-r5-scu','/qemu-r5-engine','/qemu-r5-body','/qemu-r5-controllers','/qemu-r5-ports','/qemu-r5-link','/qemu-r5-v5')):
+        if str(base.run.q).endswith(('/qemu-r5-pll','/qemu-r5-scu','/qemu-r5-engine','/qemu-r5-body','/qemu-r5-controllers','/qemu-r5-ports','/qemu-r5-link','/qemu-r5-v5','/qemu-r5-v6')):
             meta['image_clock']=dict(address=0xf1388100,settle_ns=50000)
         if self.profile in BODY:
             meta['remote_display']=dict(profile='liro',address=0xe0000000,channel=5,capacity=0x1000000)
@@ -318,7 +342,11 @@ class Peer(base.Menu):
             meta.pop('plugin',None)
             os.environ['R5_PANEL_STREAM']='1'
             meta['stream']=True
-            if self.profile=='v5' and os.environ.get('R5_DIAL_TRACE')=='1':
+            if self.selected:
+                os.environ['R5_DIAL_LOG']=str(self.output/'dial.log')
+                args+=['-plugin',str(HERE/'out/cp-observer.so')]
+                meta['v6']['observer']=base.run.digest(HERE/'out/cp-observer.so')
+            elif self.profile=='v5' and os.environ.get('R5_DIAL_TRACE')=='1':
                 os.environ['R5_DIAL_LOG']=str(self.output/'dial.log')
                 args+=['-plugin',str(HERE/'out/dial-observer.so')]
             return

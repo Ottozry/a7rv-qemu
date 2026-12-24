@@ -24,6 +24,9 @@ void r5_panel_report(unsigned seq,uint64_t source,unsigned parts,size_t size,
         ldl_le_p(rx+16)==0x96100;
     g_autofree char *pixels=layout?g_compute_checksum_for_data(G_CHECKSUM_SHA256,rx+256,614400):NULL;
     if(!layout)path=NULL;
+#ifdef R5_LIVE
+    if(layout)r5_imaging_display(rx);
+#endif
 #endif
     bool published=false;
     if(path&&good){

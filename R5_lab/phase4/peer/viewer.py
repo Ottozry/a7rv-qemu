@@ -285,7 +285,8 @@ class Console(Q.QWidget):
         self.finish_log()
         self.display.put(b'')
         crop=self.slot.value if self.slot else None
-        self.vm=Camera(RECALL[self.profile] if crop is not None else self.profile,crop=crop,instance=instance,factory=factory)
+        self.vm=Camera(RECALL[self.profile] if crop is not None else self.profile,crop=crop,instance=instance,
+                       factory=factory,firmware=getattr(self,'firmware',None))
         self.slot_warning=self.slot.error if self.slot else ''
         self.guide=None
         self.message=''
@@ -422,13 +423,16 @@ class Console(Q.QWidget):
         else:return super().keyPressEvent(event)
         event.accept()
 
+    def show_frame(self,raw):
+        if raw is not None:self.display.put(raw)
+
     def refresh(self):
         a=self.vm
         if not a:return
         try:
             raw=a.poll()
             self.finish_log()
-            if raw is not None:self.display.put(raw)
+            self.show_frame(raw)
             if self.slot:self.refresh_crop()
             if not a.running and self.closing:
                 self.close()
@@ -442,8 +446,9 @@ class Console(Q.QWidget):
                     k=self.guide.advance(a.code,time.monotonic())
                     if k:self.stroke(k,True)
                     if self.guide and self.guide.landed(a.code,time.monotonic()):
+                        completion=getattr(self.guide,'completion','已进入原厂菜单，可用方向键浏览')
                         self.guide=None
-                        self.notify('已进入原厂菜单，可用方向键浏览')
+                        self.notify(completion)
                 except TimeoutError as e:
                     self.guide=None
                     self.notify(str(e),10)

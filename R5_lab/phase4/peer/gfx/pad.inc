@@ -5,6 +5,9 @@
  * Model-specific bands validated against the selected R5 default profile. */
 #ifdef R5_DIAL
 #include "../dial.h"
+#ifdef R5_LIVE
+#include "message-peer.h"
+#endif
 #endif
 typedef struct R5Pad R5Pad;
 typedef struct {
@@ -89,6 +92,9 @@ static void r5_key_poll(void *opaque){
     default:
 #ifdef R5_DIAL
         if(r5_set_dial(&p->contacts,c)){
+#ifdef R5_LIVE
+            r5_imaging_mode(c);
+#endif
             fprintf(p->trace,"DIAL_SET key=%c level=%08x\n",c,p->contacts);
             break;
         }
@@ -109,6 +115,18 @@ static void r5_adc_complete(void *opaque){
     a->busy=0;a->done=1;
     qemu_irq_raise(a->irq);
 }
+#ifdef R5_LIVE
+/* Conversion 1 is the driver's synchronous self-test. A busy host may
+ * dispatch its timer after the polling loop has already timed out. Make
+ * completion visible at the same virtual deadline on the MMIO path. */
+static void r5_adc_sample_deadline(R5Adc *a){
+    if(a->busy && a->starts==1 && timer_pending(a->conversion)&&
+          timer_expire_time_ns(a->conversion)<=qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL)){
+        timer_del(a->conversion);
+        r5_adc_complete(a);
+    }
+}
+#endif
 #ifdef R5_PANEL_DMA
 /* The original LIRO ADC interrupt handler reads these channels directly.
  * The lower selector is on channel 11 and the mode selector uses 16/17. */
@@ -125,6 +143,10 @@ static uint64_t r5_adc_load(void *opaque,hwaddr addr,unsigned size){
     R5Pad *p=opaque;
     R5Adc *a=&p->dev[(addr>>12)&1];
     unsigned off=addr&4095;
+#ifdef R5_LIVE
+    if(off==12||off==16)r5_adc_sample_deadline(a);
+    if(a->starts==1&&a->last<80)fprintf(p->trace,"ADC_INIT R %04x busy=%u done=%u\n",(unsigned)addr,a->busy,a->done);
+#endif
     uint16_t v=a->r[off>>1];
     if(off==12)v=(v&~1)|a->done;
     if(off==16)v=(v&~1)|a->busy;
@@ -140,6 +162,10 @@ static void r5_adc_store(void *opaque,hwaddr addr,uint64_t val,unsigned size){
     R5Pad *p=opaque;
     R5Adc *a=&p->dev[(addr>>12)&1];
     unsigned off=addr&4095;
+#ifdef R5_LIVE
+    if(a->starts==1 && a->last<80)fprintf(p->trace,"ADC_INIT W %04x val=%x busy=%u done=%u\n",
+                      (unsigned)addr,(unsigned)val,a->busy,a->done);
+#endif
     if(a->starts<2&&a->last++<25)
         fprintf(p->trace,"ADC W %04x %u %x\n",(unsigned)addr,size,(unsigned)val);
     if(off>=20&&off<68)return;

@@ -15,6 +15,15 @@ typedef struct R5LinkEngine {
     qemu_irq irq[2];
 } R5LinkEngine;
 static R5LinkEngine *r5_link;
+#ifdef R5_LIVE
+static QEMUTimer *r5_cp_clock;
+static void r5_cp_advance(void *arg)
+{
+    R5LinkEngine *s=arg;
+    timer_mod(r5_cp_clock,qemu_clock_get_ns(QEMU_CLOCK_VIRTUAL)+INT64_C(20000000));
+    if(!s->peer.stopped) r5_imaging_tick(&s->peer);
+}
+#endif
 void r5_link_io(uint64_t off,uint32_t channel,int rc);
 void r5_link_io(uint64_t off,uint32_t channel,int rc)
 {
@@ -129,6 +138,10 @@ static void r5_link_connect(VirtMachineState *vms,MemoryRegion *sysmem,PCIDevice
     memory_region_add_subregion_overlap(sysmem,0xf102f000,&s->pins,6);
     for(unsigned i=0;i<2;i++)s->irq[i]=qdev_get_gpio_in(vms->gic,92-32-i);
     s->tick=timer_new_ns(QEMU_CLOCK_VIRTUAL,r5_link_tick,s);
+#ifdef R5_LIVE
+    r5_cp_clock=timer_new_ns(QEMU_CLOCK_VIRTUAL,r5_cp_advance,s);
+    timer_mod(r5_cp_clock,INT64_C(20000000));
+#endif
     fprintf(s->peer.log,"LINK_START base=%"PRIx64" size=%x id=%x\n",R5_LINK_BASE,
             R5_LINK_RAM,pci_get_long(ep->config));
     atexit(r5_link_end);

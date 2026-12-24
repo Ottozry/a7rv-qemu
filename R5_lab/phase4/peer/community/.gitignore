@@ -1,0 +1,7 @@
+/deps/
+/r5/
+/result/
+/split/
+*.cpio
+*.so
+

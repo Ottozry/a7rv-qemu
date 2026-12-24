@@ -106,7 +106,18 @@ class Guide:
         return code in HOME_CODES[self.mode] and now-self.previous>=2.45
 
 class Camera:
-    def __init__(self,profile='screen',*,crop=None,instance='main',factory=False):
+    def __init__(self,profile='screen',*,crop=None,instance='main',factory=False,firmware=None):
+        self.firmware=firmware
+        self.preview=None
+        self.guiding=False
+        self.power_save=4
+        self.adc_mask=0
+        self.adc_wait=0.
+        self.allow_adc_retry=False
+        self.retry_adc=False
+        if firmware is not None:
+            if profile!='v5':raise ValueError('v0.6 requires the virtual body')
+            firmware.check_body(instance)
         self.instance=instance
         self.factory=factory
         self.off_at=0.
@@ -167,6 +178,7 @@ class Camera:
         if self.profile in OS:board='ports'
         if self.profile in ENDPOINT:board='link'
         if self.profile=='v5':board='v5'
+        if self.firmware:board='v6'
         for f in (f'build/{self.profile}.cpio',f'build/{self.profile}.json',f'out/qemu-r5-{board}','launch.py'):
             if not (HERE/f).is_file():raise FileNotFoundError(f)
         for f in ('fs/nflasha3/vmlinux.bin','fs/nflasha3/av-cam.bin','fs/nflasha15/lib/appFw.so'):
@@ -177,6 +189,9 @@ class Camera:
             directory(self.instance)
             (self.folder/'instance').write_text(self.instance,encoding='ascii')
             (self.folder/'controls.bin').touch()
+            if self.firmware:
+                import json
+                (self.folder/'firmware.json').write_text(json.dumps(self.firmware.record()),encoding='ascii')
             if self.factory:(self.folder/'factory').touch()
         self.beat()
         cmd=['wsl.exe','-d','A7RV-Research','-u','ubuntu','--exec','python3','-B',
@@ -184,8 +199,13 @@ class Camera:
         if self.requested_crop is not None:cmd+=['--crop',str(self.requested_crop)]
         self.started=time.monotonic()
         with (self.folder/'launcher.log').open('wb') as log:
-            self.proc=sp.Popen(cmd,cwd=ROOT,stdin=sp.DEVNULL,stdout=log,stderr=sp.STDOUT,
+            if self.firmware:
+                from v6.stream import Stream
+                self.preview=Stream(self.folder)
+            self.proc=sp.Popen(cmd,cwd=ROOT,stdin=sp.PIPE if self.preview else sp.DEVNULL,
+                               stdout=sp.PIPE if self.preview else log,stderr=log if self.preview else sp.STDOUT,
                                creationflags=getattr(sp,'CREATE_NO_WINDOW',0))
+            if self.preview:self.preview.start(self.proc)
         self.status='正在加载固件'
     def beat(self):
         self.last_heartbeat=time.monotonic()
@@ -211,6 +231,7 @@ class Camera:
         return [line.decode('utf8','replace').rstrip('\r') for line in a]
     def read_signals(self):
         for s in self.read_lines('power.tsv'):
+            if self.preview and (m:=re.search(r'power-save ([0-5])$',s)):self.power_save=int(m[1])
             if s.endswith('\tpaused'):self.paused=True
             if s.endswith('\trunning'):self.paused=False
         for s in self.read_lines('guest.log'):
@@ -252,6 +273,8 @@ class Camera:
                'im.elf: lib_assert.cpp','assert at cons/','R5_LENS_EXIT')):
                 self.fault='相机系统启动或运行异常，请查看本次日志'
         for s in self.read_lines('gpe.log'):
+            if self.preview and (m:=re.match(r'ADC_START unit=([01]) n=2 ports=0fff ',s)):
+                self.adc_mask|=1<<int(m[1])
             if self.profile in ENDPOINT:
                 if s=='LINK_SNAPSHOT phase=0 ticket=72560003 status=0':
                     self.peer_released=True
@@ -272,6 +295,12 @@ class Camera:
             if s.startswith('KEY_UP '):self.pressed+=1
             if s.startswith(('CMF_STOP','PE_STOP','LDEC_STOP','LDEC_REJECT')):
                 self.fault='虚拟显示设备停止，请查看本次日志'
+        if self.preview:
+            for s in self.read_lines('dial.log'):
+                if m:=re.fullmatch(r'AP_PREFERENCE key=2cf0050 value=([0-5])',s):self.power_save=int(m[1])
+            gate={'scr0132_0001':1,'scr0135_0001':2}.get(self.screen,0)
+            if self.screen.startswith('scr7036_'):gate=3
+            self.preview.configure(gate=0 if self.guiding or self.shutting or self.off_at else gate)
     def poll(self):
         """Return a new complete frame or None. Never substitute demo content."""
         if not self.proc:return
@@ -283,6 +312,13 @@ class Camera:
         if time.monotonic()-self.last_heartbeat>=4:self.beat()
         if self.stopping:return
         self.read_signals()
+        if self.preview and self.adc_wait and self.adc_mask!=3 and time.monotonic()-self.adc_wait>3:
+            self.retry_adc=bool(self.allow_adc_retry and not self.fault and not self.armed and
+                not self.off_at and not self.shutting and not self.pressed and not self.factory)
+            if not self.retry_adc and not self.fault:
+                self.fault='按键采样未就绪，请重新开机。本次未写入机身设置。'
+            self.stop()
+            return
         if self.off_at:
             self.poll_shutdown()
             return
@@ -300,6 +336,9 @@ class Camera:
                 self.fault='原厂屏显层的格式与本机配置不一致'
                 return
         if len(raw)!=FRAME:return
+        if self.preview and not self.armed and self.adc_mask!=3 and fingerprint(raw)!=CLEAR:
+            if not self.adc_wait:self.adc_wait=time.monotonic()
+            return
         self.changed=stamp
         self.code=fingerprint(raw)
         if self.code in STANDBY:self.dial_ready=True

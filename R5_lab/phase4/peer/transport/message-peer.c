@@ -26,6 +26,9 @@ typedef uint8_t u8;
 _Static_assert(sizeof(struct r5_msg)==32,"4.00 pcie-if queue");
 enum { R5_AP_DONE=0x1ce8, R5_AP_INPUT=0x3ce8, R5_AP_RX=0x2000 };
 static struct r5_reader record_owner;
+#ifdef R5_LIVE
+#include "imager-state.h"
+#endif
 
 static unsigned next_slot(unsigned i)
 {
@@ -65,6 +68,9 @@ static int complete_reply(struct r5_peer *p,unsigned lane)
             fprintf(p->log,"LINK_RETIRED n=%u lane=%u i=%u dst=%x src=%x rc=%d\n",
                     q->retired+1,lane,q->cp_free,got.destination,got.source,got.status);
         if(got.status)p->negative++;
+#ifdef R5_LIVE
+        cp_retired(p,sent,got.status);
+#endif
         q->retired++;
         q->cp_free=next_slot(q->cp_free);
         q->pending--;
@@ -115,6 +121,9 @@ static int answer(struct r5_peer *p,unsigned lane,const struct r5_msg *m,struct 
                 seq,lane,m->destination,m->source,m->size,op,!!m->sync);
     if(m->sync || (lane&1)){classify(p,m,op,3);return 0;}
     int rc=business(reply,owner(m),m->destination,m->source,data,m->size);
+#ifdef R5_LIVE
+    rc=cp_accept(p,m,data,op,rc,reply);
+#endif
     p->presents=r5_panel.presents;
     if(rc==1 && m->destination==CP_BACKUP_Q && reply->n==40 && reply->op==0x30){
         unsigned phase=reply->w[8],ticket=p->ticket();
@@ -126,7 +135,8 @@ static int answer(struct r5_peer *p,unsigned lane,const struct r5_msg *m,struct 
     if(rc>0){
         p->handled++;
         if(p->handled<=200 || m->destination==IDLE_QUEUE ||
-            (m->destination!=PANEL_REMOTE && m->destination!=POOL_QUEUE) || p->handled%512==0)
+            (m->destination!=PANEL_REMOTE && m->destination!=POOL_QUEUE &&
+             m->destination!=0x9088076bu) || p->handled%512==0)
             fprintf(p->log,"LINK_SERVICE n=%u lane=%u dst=%x src=%x op=%x sent=%u reply=%u ready=%u presents=%u\n",
                     seq,lane,m->destination,m->source,reply->op,m->size,reply->n,camera.ready,r5_panel.presents);
         return 1;
@@ -157,6 +167,9 @@ static int post_response(struct r5_peer *p,unsigned lane,const struct r5_msg *ms
     return 0;
 }
 
+#ifdef R5_LIVE
+#include "imager-tick.h"
+#endif
 static int consume(struct r5_peer *p,unsigned lane)
 {
     struct r5_queue *q=&p->queue[lane];
@@ -213,6 +226,12 @@ int r5_peer_process(struct r5_peer *p,unsigned channel)
 void r5_peer_totals(struct r5_peer *p)
 {
     if(!p||!p->log)return;
+#ifdef R5_LIVE
+    fprintf(p->log,"IM_DISPLAY packets=%u changes=%u meter=%u\n",lv.packets,lv.mp_changes,lv.meter_events);
+    fprintf(p->log,"IM_SUM sent=%u ack=%u ap_read=%u fail=%u frames=%u commits=%u params=%u turns=%u drops=%u warnings=%u pending=%u\n",
+        cp.transmitted,cp.ack,lv.received,cp.fail,cp.frames,lv.presented,lv.params,lv.turns,
+        lv.mem?((uint32_t *)(lv.mem+0x300000))[2]:0,lv.warnings,cp.pending);
+#endif
     for(unsigned i=0;i<p->classes;i++){
         const struct r5_traffic *c=&p->traffic[i];
         fprintf(p->log,"LINK_CLASS dst=%x src=%x first=%x n=%u action=%u hits=%"PRIu64" bytes=%"PRIu64"\n",

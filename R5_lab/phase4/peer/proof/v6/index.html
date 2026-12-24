@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>α7R V 虚拟相机 · v0.6 验收记录</title>
+<style>
+:root{color-scheme:dark;--fg:#edf2f5;--sub:#aab6c0;--line:#313940;--warm:#ffa66e}
+*{box-sizing:border-box}body{margin:0;background:#101418;color:var(--fg);font:16px/1.75 'Segoe UI','Microsoft YaHei',sans-serif}
+main{max-width:1160px;margin:auto;padding:42px 4vw 80px}
+a{color:var(--warm);text-underline-offset:.2em}nav,header,figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--line);padding-bottom:18px}nav b{font-size:22px;letter-spacing:.03em}
+nav a{font-size:14px;margin-left:15px}nav a:first-child{margin:0}
+header{margin-top:35px}header small,th,figcaption{color:var(--sub)}h1{font-size:clamp(32px,5vw,52px);letter-spacing:-.025em;margin:0;line-height:1.35}
+span{display:inline-block;border-radius:5px;padding:4px 12px;background:#18352c;color:#96e7bf;font-weight:600}
+h2{font-size:25px;margin:0 0 12px}h2 em{font:16px Consolas,monospace;color:var(--warm);padding-right:16px}
+p{color:#c0cbd3;margin:12px 0 20px;max-width:74ch}strong,b{color:var(--fg)}
+section{border-top:1px solid var(--line);padding:34px 0 18px;margin-top:18px}
+.metrics,.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.metrics{grid-template-columns:repeat(4,1fr);gap:10px;margin:24px 0}
+.metrics div{padding:16px 20px;border-radius:9px;background:#1a2127;color:var(--sub);font-size:14px}
+.metrics strong{display:block;font:600 32px/1.4 'Segoe UI',sans-serif;letter-spacing:-.015em}
+figure{margin:0;background:#1b2127;border:1px solid #303a41;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+figure a{display:flex;flex:1;align-items:center;background:#090c0f}
+img,video{display:block;width:100%;height:auto}video{max-width:700px;margin:auto;border:1px solid var(--line);border-radius:8px;background:#070809}
+figcaption{padding:12px 16px;font-size:14px;line-height:1.5}figcaption b{font-size:15px}
+details{margin:16px 0}summary{cursor:pointer;color:var(--warm);padding:10px 0}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;white-space:nowrap}
+td,th{padding:9px 16px 9px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+td:nth-child(2),code{font:14px Consolas,monospace;color:#c3d2dc}.scroll{overflow:auto}
+@media(max-width:740px){.metrics{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}main{padding-top:22px}figcaption{gap:4px}}
+</style>
+<main>
+<nav><b>α7R V　<span>v0.6</span></b><div><a href="#optics">曝光</a><a href="#frame">画幅</a><a href="#switch">固件</a><a href="#record">记录</a></div></nav>
+<header><div><small>ILCE-7RM5　 /　原厂系统 4.00　 /　Windows · WSL · QEMU</small>
+<h1>实时取景与固件切换</h1></div><span>三项验收通过</span></header>
+<p>原厂内核与应用运行在虚拟机里，屏幕由原厂图层、虚拟传感器和虚拟协处理器合成。以下画面来自本机隔离测试机身。点图可打开原尺寸截图。</p>
+<div class="metrics"><div><strong>94 秒</strong>连续取景 · 2,183 帧</div><div><strong>23.22 fps</strong>窗口平均显示速率</div><div><strong>94 ms</strong>最长帧间隔</div><div><strong>0</strong>画面校验错误</div></div>
+<figure><a href="live-window.png"><img alt="α7R V 原厂拍摄界面与动态标板" src="live-window.png"></a><figcaption><b>原厂 4.00 · AUTO</b>默认标板　/　640 × 480 LCD</figcaption></figure>
+<section><h2><em>01</em>连续取景</h2>
+<p>使用原厂简体中文菜单关闭自动关机，回到取景后连续采样。Qt 离屏窗口两次显示之间的间隔，95% 不超过 63.0 毫秒。下方实录从测试期间的 LCD 输出中每秒抽取 20 帧，共 7 秒，无音频。</p>
+<video controls autoplay muted loop playsinline preload="metadata" poster="live.png" src="live.webm">请打开本地 WebM 录像。</video>
+<p><a href="live.webm">查看实录</a>　<a href="frames.tsv">逐帧时间和校验值</a>　<a href="half.png">半按快门显示 ISO 100</a>　<a href="no-sleep.png">原厂电源设置</a></p>
+<div class="two"><figure><a href="iso-page.png"><img src="iso-page.png" alt="ISO 选择"></a><figcaption><b>ISO 选择</b>原厂快捷设置</figcaption></figure><figure><a href="fn.png"><img src="fn.png" alt="Fn"></a><figcaption><b>Fn</b>背景取景继续</figcaption></figure><figure><a href="menu.png"><img src="menu.png" alt="MENU"></a><figcaption><b>MENU</b>停止输出传感器画面</figcaption></figure><figure><a href="back.png"><img src="back.png" alt="半按回到拍摄"></a><figcaption><b>半按回到拍摄</b>恢复曝光控件</figcaption></figure></div>
+<details><summary>更多输入与拍摄模式</summary>
+<p>本地图片和视频通过虚拟板采样。循环视频测试从输出端观察到 23 种不同的传感器画面校验值。切换到原厂图层时停止合成。F12 截屏和暂停恢复也通过检查。</p>
+<p><a href="image.png">图片</a>　<a href="movie.png">本地视频帧</a>　<a href="osd.png">单独屏显</a>　<a href="video.png">视频模式</a>　<a href="sq.png">S&amp;Q</a>　<a href="compact-window.png">紧凑窗口</a></p></details>
+</section>
+<section id="optics"><h2><em>02</em>原厂读数与曝光响应</h2>
+<p>固定 ISO 100 和 1/125 秒，前拨轮加三格。标板同一区域的 RGB 平均值由 111.98 降至 81.14。原厂图层上的 M.M. 从 ±0.0 变为 −1.0，测光位置的像素独立核对。</p>
+<div class="two"><figure><a href="fixed.png"><img src="fixed.png" alt="F4 · 1/125 · ISO 100"></a><figcaption><b>F4 · 1/125 · ISO 100</b>M.M. ±0.0</figcaption></figure><figure><a href="iris.png"><img src="iris.png" alt="F5.6 · 1/125 · ISO 100"></a><figcaption><b>F5.6 · 1/125 · ISO 100</b>M.M. −1.0</figcaption></figure></div>
+<details open><summary>对比原厂图层与完整画面</summary><div class="two"><figure><a href="iris-raw.png"><img src="iris-raw.png" alt="原厂透明图层"></a><figcaption><b>原厂透明图层</b>M.M. 由应用绘制</figcaption></figure><figure><a href="iris.png"><img src="iris.png" alt="同一时刻的 LCD"></a><figcaption><b>同一时刻的 LCD</b>虚拟成像和曝光数字已叠加</figcaption></figure></div>
+<p>原厂应用绘制菜单、图标和 M.M.。快门、光圈、ISO 数值由虚拟协处理器依据应用请求绘制。原厂层的透明区域在此页显示为深色。</p></details>
+<p>光圈优先模式的两次外部灰阶输入触发了不同的快门速度和增益。数值范围为 0 到 255，输出取画面中心区域。</p>
+<div class="two"><figure><a href="ae-55.png"><img src="ae-55.png" alt="输入灰阶 55 · 输出 123.0"></a><figcaption><b>输入灰阶 55 · 输出 123.0</b>F4 · 1/30 · ISO 125</figcaption></figure><figure><a href="ae-176.png"><img src="ae-176.png" alt="输入灰阶 176 · 输出 114.0"></a><figcaption><b>输入灰阶 176 · 输出 114.0</b>F4 · 1/320 · ISO 100</figcaption></figure></div>
+</section>
+<section id="frame"><h2><em>03</em>画幅与冷启动</h2>
+<p>在原厂菜单更改纵横比，逐帧对照应用图层并检查有效区域之外的黑边。图中尺寸指虚拟 LCD 的取景区域，原厂界面显示的像素档位为相机设置值。</p>
+<div class="two"><figure><a href="full.png"><img src="full.png" alt="3∶2"></a><figcaption><b>3∶2</b>640 × 426</figcaption></figure><figure><a href="four-three.png"><img src="four-three.png" alt="4∶3"></a><figcaption><b>4∶3</b>568 × 426</figcaption></figure><figure><a href="wide.png"><img src="wide.png" alt="16∶9"></a><figcaption><b>16∶9</b>640 × 360</figcaption></figure><figure><a href="square.png"><img src="square.png" alt="1∶1"></a><figcaption><b>1∶1</b>426 × 426</figcaption></figure><figure><a href="aps.png"><img src="aps.png" alt="打开 APS-C"></a><figcaption><b>打开 APS-C</b>应用显示 26M</figcaption></figure><figure><a href="aps-loaded.png"><img src="aps-loaded.png" alt="关机后冷启动"></a><figcaption><b>关机后冷启动</b>保留中心裁切</figcaption></figure></div>
+<p>另做了一次冷启动恢复测试。测试端故意忽略第二组按键采样的就绪信号，首屏没有向用户开放。程序停止该次启动，确认未提交新设置，自动重试一次后读取了相同的存档，恢复 APS-C。表格只计入完整开关机的会话。</p>
+</section>
+<section id="switch"><h2><em>04</em>选择固件，保存后切换</h2>
+<p>从原厂 4.00 切到 Hearts-Ace 4.83 画幅修正版，再切回原厂。社区应用首次启动使用独立首设，原厂机身恢复了关机前的数值和长时取景设置。两个构建都使用 4.00 内核。</p>
+<div class="two"><figure><a href="selector.png"><img src="selector.png" alt="启动固件选择"></a><figcaption><b>启动固件选择</b>各镜像独立保存</figcaption></figure><figure><a href="alternate-window.png"><img src="alternate-window.png" alt="社区应用"></a><figcaption><b>社区应用</b>Hearts-Ace 4.83 画幅修正版</figcaption></figure><figure><a href="shutter.png"><img src="shutter.png" alt="原厂关机前"></a><figcaption><b>原厂关机前</b>1/100 · F5.6 · ISO 100</figcaption></figure><figure><a href="reloaded.png"><img src="reloaded.png" alt="切回原厂，重新选 M"></a><figcaption><b>切回原厂，重新选 M</b>1/100 · F5.6 · ISO 100</figcaption></figure></div>
+<p>已校验本项目 CPIO、nflasha15 分区和 appFw.so 三种导入路径。每个镜像的数据独立存放。<a href="imports.json">导入与拒绝用例</a></p></section>
+<section id="record"><h2><em>05</em>通信核对与范围</h2>
+<p>主测试首次开机共记录 6,850 组显示参数，处理其中的曝光控件。新增的 35 条协处理器状态通知分别核对了发送、传输回执和原厂应用处理分支。表中数字仅统计这组状态通知。</p>
+<div class="scroll"><table><thead><tr><th>阶段</th><th>本机会话</th><th>发送</th><th>回执</th><th>应用读取</th></tr></thead><tbody><tr><td>原厂首设</td><td>r5_261224_160334_d22d2a</td><td>35</td><td>35</td><td>35</td></tr><tr><td>社区构建</td><td>r5_261224_160703_fb8397</td><td>6</td><td>6</td><td>6</td></tr><tr><td>切回原厂</td><td>r5_261224_160809_adfcb9</td><td>7</td><td>7</td><td>7</td></tr><tr><td>取景画幅</td><td>r5_261224_161038_4ba1b8</td><td>13</td><td>13</td><td>13</td></tr><tr><td>画幅冷启动</td><td>r5_261224_161300_346f53</td><td>6</td><td>6</td><td>6</td></tr></tbody></table></div>
+<p>同一首次开机还有 1,240 条消息只完成传输，其他显示条目也未完全覆盖。当前采用有限的虚拟协处理器模型，尚未运行完整原厂协处理器程序。没有真实自动对焦、照片写卡或视频录制。未启用电脑摄像头。NO CARD 为预期状态。</p>
+<p><a href="checks.json">完整测试数据与摘要</a>　<a href="../../v0.6.md">操作与复测说明</a>　<a href="selector.png">固件选择窗口</a></p></section>
+</main>
+</html>

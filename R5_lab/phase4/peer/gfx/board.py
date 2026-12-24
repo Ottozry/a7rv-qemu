@@ -7,7 +7,8 @@ OUT=G.parent/'out'
 Q=Path('/opt/r5/qemu-11.1.2')
 B=Q/'build'
 variant=sys.argv[1] if len(sys.argv)>1 else 'ring'
-portable=variant=='v5'
+live=variant=='v6'
+portable=variant in ('v5','v6')
 if portable:variant='link'
 board='body' if variant in ('controllers','ports','link') else variant
 pci_board=board in ('vlink','station','pll','scu','engine','body')
@@ -18,6 +19,7 @@ slotted=kind in ('fifo','route','reset','apcore') or draws
 if kind not in ('ring','words','scan','io','alias','ldec') and not slotted:raise ValueError(kind)
 dest=OUT/('qemu-r5-'+variant)
 if portable:dest=OUT/'qemu-r5-v5'
+if live:dest=OUT/'qemu-r5-v6'
 def compile():
     table=json.loads(sp.check_output(['ninja','-t','compdb','-x'],cwd=B))
     def command(target):
@@ -103,6 +105,7 @@ def compile():
         if variant in ('controllers','ports','link'):cc+=['-DR5_DDRC']
         if variant in ('ports','link'):cc+=['-DR5_USB_OFFLINE']
         if variant=='link':cc+=['-DR5_TRANSPORT','-iquote',str(G.parent/'transport')]
+        if live:cc+=['-DR5_LIVE','-iquote',str(G.parent/'v6')]
         sp.run(cc,cwd=B,check=True,stdout=sp.PIPE,stderr=sp.PIPE)
         if link.count(old)!=1:raise ValueError('link input')
         link[link.index(old)]=str(t/'virt-r5.o')
@@ -141,7 +144,11 @@ def compile():
         link[link.index('-o')+1]=str(t/dest.name)
         sp.run(link,cwd=B,check=True,stdout=sp.PIPE,stderr=sp.PIPE)
         import shutil
-        shutil.copyfile(t/dest.name,dest)
+        if live:
+            temp_board=dest.with_suffix('.next')
+            shutil.copyfile(t/dest.name,temp_board)
+            temp_board.replace(dest)
+        else:shutil.copyfile(t/dest.name,dest)
         import os
         if not os.access(dest,os.X_OK):dest.chmod(0o755)
     print(dest.name,hashlib.sha256(dest.read_bytes()).hexdigest())

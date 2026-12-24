@@ -1,0 +1,104 @@
+"""Scripted native AP diagnostics. This script only uses uniquely named disposable bodies."""
+from camera import Camera, Guide, BOOT
+from v6.firmware import choose
+from body_store import directory,commit,decode
+from pathlib import Path
+import json,struct,sys,secrets,os,time
+args=sys.argv[1:]
+fw=choose(args.pop(0))
+inst='q6_'+fw.sha[:8]+'_'+secrets.token_hex(4)
+reload_body=args and args[0].startswith('again:')
+if reload_body:
+    inst=args.pop(0)[6:]
+    fw.check_body(inst)
+    assert inst.startswith('q6_')
+root=directory(inst)
+if not reload_body:root.mkdir()
+else:assert (root/'body.bin').is_file()
+if args and args[0].startswith('seed'):
+    key=args.pop(0)
+    source='qa_414532e4' if key=='seed' else key.split(':',1)[1]
+    assert source=='qa_414532e4' or source.startswith('q6_'+fw.sha[:8]+'_')
+    commit(root/'body.bin',decode((directory(source)/'body.bin').read_bytes()))
+a=Camera('v5',firmware=fw,instance=inst)
+print(a.name,inst,flush=True)
+results=[]
+t0=time.monotonic()
+def tick():
+    a.poll()
+    if not a.running or a.fault:
+        raise RuntimeError((a.name,a.screen,a.fault,(a.folder/'launcher.log').read_text('utf8',errors='ignore')[-700:]))
+    time.sleep(.035)
+def delay(t):
+    end=time.monotonic()+t
+    while time.monotonic()<end:tick()
+def shot(label):
+    if a.frame:
+        item=dict(label=label,seconds=round(time.monotonic()-t0,2),frame=a.code,screen=a.screen,capture=a.save().name)
+        f=a.preview.latest
+        item.update(fps=round(a.preview.fps,1),frames=a.preview.frames,bad=a.preview.bad,
+                    error=a.preview.error,params=a.preview.flags)
+        if f and time.monotonic()-f.at<1:
+            from PIL import Image
+            (a.folder/'lcd').mkdir(exist_ok=True)
+            item.update(lcd=f'{len(results):02}.png',words=f.words)
+            Image.frombytes('RGB',(640,480),f.rgb).save(a.folder/'lcd'/item['lcd'])
+        print(label,a.screen,a.code,item['fps'],f and f.exposure,item['error'],flush=True)
+        results.append(item)
+        (a.folder/'steps.json').write_text(json.dumps(results,indent=2))
+def run(k):
+    if k=='guide':
+        a.guiding=True
+        g=Guide('cn',True)
+        while not g.landed(a.code,time.monotonic()):
+            tick()
+            ch=g.advance(a.code,time.monotonic())
+            if ch:assert a.key(ch)
+        a.guiding=False
+    elif k.startswith('w:'):delay(float(k[2:]))
+    elif k.startswith('iso:'):
+        a.preview.configure(iso=int(k[4:]))
+        delay(1.2)
+    elif k.startswith('r:'):
+        wheel,count=map(int,k[2:].split(','))
+        for _ in range(abs(count)):
+            assert a.event(1,wheel,1 if count>0 else -1)
+            delay(.32)
+        delay(1.05)
+    elif k.startswith('s:'):
+        assert a.event(2,int(k[2:]))
+        delay(1.2)
+    elif k.startswith('t:'):
+        x,y=map(int,k[2:].split(','))
+        assert a.event(3,1,x,y)
+        delay(.15)
+        assert a.event(3,0,x,y)
+        delay(1.3)
+    elif k=='live':
+        path=a.folder/'orders'
+        path.touch()
+        with path.open('r') as f:
+            while time.monotonic()-t0<640:
+                line=f.readline().strip()
+                if line=='end':return
+                elif line:
+                    for v in line.split():run(v)
+                tick()
+    elif k!='snap':
+        for ch in k:
+            assert a.key(ch)
+            delay(1.5)
+    shot(k)
+try:
+    a.start()
+    a.guard(False)
+    while not a.ready and time.monotonic()-t0<130:tick()
+    delay(2)
+    shot('first')
+    for k in args:run(k)
+    a.power_off()
+    while a.running and time.monotonic()-t0<770:a.poll();time.sleep(.05)
+    assert a.committed and not a.save_error
+    print('PASS',a.name,flush=True)
+finally:
+    if a.running:a.stop();a.proc.wait(30)

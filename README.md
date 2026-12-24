@@ -1,45 +1,38 @@
-# α7R V 虚拟相机 · v0.5
+# α7R V 虚拟相机 · v0.6
 
-本项目在 Windows 和 WSL 中用定制 QEMU 运行 ILCE-7RM5 4.00 的原厂内核与相机应用，用于离线测试菜单、设置和机身交互。v0.5 是虚拟机版本。
+在 Windows 与 WSL 中通过定制 QEMU 运行 ILCE-7RM5 4.00 的原厂内核与相机应用。v0.6 重点测试实时取景、曝光交互和应用版本切换。
 
-[v0.5 发布页](https://github.com/Ottozry/a7rv-qemu/releases/tag/v0.5) · [下载源码和图册](https://github.com/Ottozry/a7rv-qemu/releases/download/v0.5/a7rv-qemu-v0.5.zip) · [SHA-256 校验](https://github.com/Ottozry/a7rv-qemu/releases/download/v0.5/SHA256SUMS.txt) · [操作手册](R5_lab/phase4/peer/v0.5.md) · [验收数据](checks.json)
+[发布页](https://github.com/Ottozry/a7rv-qemu/releases/tag/v0.6) · [源码包](https://github.com/Ottozry/a7rv-qemu/releases/download/v0.6/a7rv-qemu-v0.6.zip) · [取景实录](https://github.com/Ottozry/a7rv-qemu/releases/download/v0.6/live.webm) · [操作手册](R5_lab/phase4/peer/v0.6.md) · [验收记录](checks.json) · [阶段计划](R5_lab/ROADMAP.md)
 
-![虚拟相机实测窗口](window.png)
+![原厂应用与虚拟取景窗口](window.png)
 
-## 当前进度
+## 可以验证什么
 
-| 模块 | v0.5 本机验收 |
+| 场景 | 本机结果 |
 | --- | --- |
-| 启动与菜单 | 从原厂内核启动，显示和操作原厂菜单，验证照片、视频、S&Q 与五种曝光模式的 15 种组合 |
-| 机身设置 | 完成日期和语言首设后，连续三次冷启动保持 26M，恢复出厂后回到 60M |
-| 电源与重启 | 原厂关机请求、备份同步、主机校验及再次开机。手动 OFF/ON 验证 NTSC 与 PAL 双向切换 |
-| 拨轮和快门 | 四轮独立正反步进，曝光补偿从 0 到 +0.3 再回到 0，验证半按、全按、释放及半按加拨轮 |
-| 单点触摸 | 鼠标点按进入菜单，拖动使列表上移 216 像素 |
+| 实时取景 | 94 秒内显示 2,183 帧，平均 23.22 fps，CRC 错误为 0 |
+| M 档曝光 | 固定 ISO 100、1/125 秒，F4 改为 F5.6 后场景变暗，原厂 M.M. 显示 −1.0 |
+| 镜像和存档 | 三种兼容输入格式，原厂 → 社区应用 → 原厂后恢复曝光设置 |
+| 机身交互 | 保留四拨轮、快门触点、单点拖动、关机保存和冷启动。附带 [v0.5 操作说明](R5_lab/phase4/peer/v0.5.md) |
 
-本次归档收录 13 次运行的验收摘要与 31 张实测画面。解压后打开 `R5_lab/phase4/peer/proof/v5/index.html` 浏览。原始会话日志与机身存档留在本地，完整证据复核脚本需要这些文件。
+原厂屏显与虚拟成像层可分开查看。协处理器目前由有限模型模拟，尚无实际对焦、照片写卡或录像。Hearts-Ace 4.83 是兼容应用版本，所有配置共用 4.00 内核。测试未使用实体摄像头。详见[更新说明](docs/releases/v0.6.md)。
 
-## 获取源码和参与开发
+## 获取和运行
 
-`main` 保存已验收的版本，日常开发从 `dev` 开始。完成回归测试后将改动合并到 `main`，在对应提交上打版本标签并发布 GitHub Release。可通过下面的命令查看和切换版本。
+- 下载 Release 附件或克隆仓库。用 PowerShell 执行 `Get-FileHash .\a7rv-qemu-v0.6.zip -Algorithm SHA256`，与同页的 SHA256SUMS.txt 对照。校验值仅适用于同名附件。
+- 无需启动相机即可在解压后打开 `R5_lab/phase4/peer/proof/v6/index.html`，查看 35 张画面、实录与测试数据。窗口计数和测试端采样独立，frames.tsv 记录 2,181 次采样。
+- 运行依赖自备的同级 `固件解包_A7R5_4.00`、Windows Python（PyQt5、NumPy、Pillow、OpenCV）、A7RV-Research WSL、QEMU 11.1.2 构建树和已生成的 v5.cpio、配套清单、qemu-r5-v6 与 cp-observer.so。虚拟板构建还依赖本机固定版本的参考解码头文件。尚未验证在全新电脑上从零构建。
+- 在配齐依赖的工作区运行 `& '.\R5_lab\启动 A7R V v0.6.cmd' --check`，通过后双击启动，选择原厂 4.00。完成首设后按 H 进入取景。只导入可信的本地兼容构建。
+
+## 开发与版本
 
 ```sh
 git clone https://github.com/Ottozry/a7rv-qemu.git
 cd a7rv-qemu
 git switch dev
-git diff v0.5..dev --stat
+git diff v0.6..dev --stat
 ```
 
-要单独复现本版，请在仓库中运行 `git switch --detach v0.5`。请将原厂固件、个人机身设置、运行日志和本机编译产物留在本地。
-
-## 运行条件和下载校验
-
-1. 使用 Release 附件时，下载 `a7rv-qemu-v0.5.zip` 和 `SHA256SUMS.txt`。在 PowerShell 运行 `Get-FileHash .\a7rv-qemu-v0.5.zip -Algorithm SHA256`，对照校验值。GitHub 自动生成的 Source code 压缩包有独立的打包格式。
-2. 解压后查看 `R5_lab/phase4/peer/v0.5.md`。窗口控制在 `viewer5.py`，电源与设置在 `camera.py`、`body_store.py` 和 `body.c`，虚拟板与输入设备在 `gfx`、`device` 和 `transport`。
-3. 此包供开发和版本备份。运行需要自行准备同级的 `固件解包_A7R5_4.00`、Windows Python 环境（PyQt5、NumPy、Pillow）、专用 WSL 环境、QEMU 11.1.2 构建树和前期生成的启动组件。手册中的构建命令针对已有开发环境，尚未验证空白电脑从零构建。
-4. 在配齐依赖的原工程中执行 `& '.\R5_lab\启动 A7R V v0.5.cmd' --check`，通过后再启动。请保留自己的机身备份。
-
-## 已知限制与后续方向
-
-首次开机直接切换制式有过保存失败。先正常关机并重开一次，再按手册操作。当前模拟部分协处理器业务，仍有 PCIe 停顿和 UIPC 超时。没有持续走时的电池时钟、可靠的光圈和快门速度数值回读、实时取景、自动对焦、实际拍照、写卡或录像。
+日常开发使用 dev，验收后合入 main 并打标签。[v0.5 发布页](https://github.com/Ottozry/a7rv-qemu/releases/tag/v0.5) 保留原版源码和测试快照。
 
 包内排除了原厂固件、启动镜像、编译产物、原始日志、个人设置及第三方工具安装目录。第三方代码保留原文件声明和随附许可。项目使用ChatGPT制作，仅用于个人测试和调试，参考项目包括 [α7C II QEMU](https://github.com/chocotan/a7c2-qemu)。

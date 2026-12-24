@@ -9,7 +9,13 @@
 #define R5_LANE_SIZE 0x20000u
 #define R5_RING_SIZE 62u
 #define R5_LINK_PAYLOAD 0x4000u
+#ifdef R5_LIVE
+#define R5_LINK_SLOT 256u
+#define R5_TX_CAPACITY 256u
+#else
 #define R5_LINK_SLOT 128u
+#define R5_TX_CAPACITY 64u
+#endif
 #define R5_CLASSES 1024u
 struct r5_traffic {
     uint32_t destination,source,code,length,action;
@@ -23,7 +29,7 @@ struct r5_msg {
 };
 struct r5_tx {
     struct r5_msg msg;
-    uint8_t payload[64];
+    uint8_t payload[R5_TX_CAPACITY];
 };
 struct r5_queue {
     uint32_t ap_read, cp_write, cp_free;
@@ -44,4 +50,10 @@ struct r5_peer {
 };
 int r5_peer_process(struct r5_peer *p,unsigned channel);
 void r5_peer_totals(struct r5_peer *p);
+#ifdef R5_LIVE
+void r5_imaging_display(const uint8_t *packet);
+void r5_imaging_attach(uint8_t *buf);
+void r5_imaging_mode(int key);
+void r5_imaging_tick(struct r5_peer *p);
+#endif
 #endif

@@ -59,8 +59,10 @@ class BodyPower(Lifecycle):
             self.mem[65536:65536+len(data)]=data
             fd=control.fileno()
             args+=['-chardev',f'socket,id=standby,fd={fd}','-object','monitor-qmp,id=power_control,chardev=standby']
-            process=subprocess.Popen(args,pass_fds=(fd,ram.fileno()),stdin=subprocess.DEVNULL,stdout=target,
-                stderr=subprocess.STDOUT,env=dict(os.environ,R5_BODY_FD=str(ram.fileno())))
+            ports=getattr(self,'board_fds',{})
+            process=subprocess.Popen(args,pass_fds=(fd,ram.fileno(),*ports.values()),stdin=subprocess.DEVNULL,stdout=target,
+                stderr=subprocess.STDOUT,env=dict(os.environ,R5_BODY_FD=str(ram.fileno()),
+                    **{k:str(v) for k,v in ports.items()}))
         self.stream.setblocking(False)
         self.mark('loaded '+(hashlib.sha256(data).hexdigest() if data else 'factory'))
         return process

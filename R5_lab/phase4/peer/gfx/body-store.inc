@@ -20,5 +20,20 @@ static void r5_body_store(MemoryRegion *sysmem, Object *owner)
     close(fd);
     MemoryRegion *mr = g_new0(MemoryRegion, 1);
     memory_region_init_ram_ptr(mr, owner, "r5-body-store", 0x400000, buf);
+#ifdef R5_LIVE
+    const char *camera_port=g_getenv("R5_VIEW_FD");
+    int camera=camera_port?atoi(camera_port):-1;
+    if(camera<3 || fstat(camera,&st) || st.st_size!=0x400000 ||
+       !S_ISREG(st.st_mode) || st.st_nlink){
+        error_report("missing virtual CMOS memory");
+        exit(1);
+    }
+    void *bridge=mmap(NULL,0x400000,PROT_READ|PROT_WRITE,MAP_SHARED,camera,0);
+    if(bridge==MAP_FAILED){
+        error_report("virtual CMOS memory unavailable");
+        exit(1);
+    }
+    r5_imaging_attach(bridge);
+#endif
     memory_region_add_subregion_overlap(sysmem, UINT64_C(0x5e0000000), mr, 4);
 }

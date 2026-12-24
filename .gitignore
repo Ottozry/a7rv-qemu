@@ -20,3 +20,9 @@
 *.log
 .env
 .env.*
+
+/R5_lab/phase4/peer/v6/images/
+/R5_lab/phase4/peer/proof/v6/trials/
+*.webm.tmp
+*.img
+*.ext2
