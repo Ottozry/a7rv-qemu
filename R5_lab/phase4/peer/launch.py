@@ -64,6 +64,7 @@ class Peer(base.Menu):
         self.output=Path('phase4/peer/runs')/name
         if (self.output/'guest.json').is_file():self.output=Path('phase4/peer/latest')/name
         self.archive=Path('phase4/peer/build')/(profile+'.cpio')
+        self.card8=False
         self.interactive=False
         self.heartbeat=False
         self.last_beat=None
@@ -100,8 +101,12 @@ class Peer(base.Menu):
             # Explicitly separate AP-only lab bodies from the normal v0.5 body.
             instance=(self.output/'instance').read_text('ascii')
             if (self.output/'firmware.json').is_file():
-                self.native_cp=instance.startswith(('v7_','q7_'))
-                if self.native_cp:
+                self.card8=instance.startswith(('v8_','q8_'))
+                self.native_cp=self.card8 or instance.startswith(('v7_','q7_'))
+                if self.card8:
+                    from v8.firmware import selected
+                    from v8.power import CardPower as ImagingPower
+                elif self.native_cp:
                     from v7.firmware import selected
                     from v7.power import ArmPower as ImagingPower
                 else:
@@ -113,7 +118,8 @@ class Peer(base.Menu):
                 self.lifecycle=ImagingPower(self.output,os.dup(1))
                 os.dup2(2,1)
                 base.run.q='phase4/peer/out/qemu-r5-v7' if self.native_cp else 'phase4/peer/out/qemu-r5-v6'
-            elif instance.startswith(('v6_','q6_','v7_','q7_')):
+                if self.card8:base.run.q='phase4/peer/out/qemu-r5-v8'
+            elif instance.startswith(('v6_','q6_','v7_','q7_','v8_','q8_')):
                 raise ValueError('missing firmware selection')
             elif re.fullmatch('ha483_[a-z0-9_]{1,18}',instance):
                 from community.images import select
@@ -185,10 +191,11 @@ class Peer(base.Menu):
             if self.profile=='v5':required='qemu-r5-v5'
             if self.selected:
                 required='qemu-r5-v7' if self.native_cp else 'qemu-r5-v6'
+                if self.card8:required='qemu-r5-v8'
                 info=self.selected.record()
                 if info['sha256']!=meta['ramfs'] or info['kernel']!=meta['kernel']:
                     raise ValueError('selected firmware differs from boot bytes')
-                self.version='v7' if self.native_cp else 'v6'
+                self.version='v8' if self.card8 else ('v7' if self.native_cp else 'v6')
                 meta[self.version]=dict(info,board=base.run.digest(Path(base.run.q)))
             if self.profile in OS and (left or self.usb!='full' or not str(base.run.q).endswith(required)):
                 raise ValueError('incomplete virtual board')
@@ -226,11 +233,33 @@ class Peer(base.Menu):
                 raise ValueError('DMM extent')
             desc.append(dict(origin=filename,sha256=base.run.firmware(f),unit=hex(unit),extent=hex(extent)))
         start=0x41e000000
-        size=0x100000
+        if self.card8:
+            # Five guest-local, 640x480 4:2:2 prefetch buffers, independent
+            # of the CP's 1920x1088 decode surfaces and LCD scanout.
+            if (struct.unpack_from('<4I',data,0xfde0)!=(0x64d,0,0x71c,0xffffffff) or
+                any(struct.unpack_from('<2I',data,0x85b4+i*20)!=(0x71c,0x96000) for i in range(5))):
+                raise ValueError('AP prefetch DMM layout')
+        size=0x2000000 if self.card8 else 0x100000
+        if self.card8:
+            cp=(base.run.fw/files[0]).read_bytes()
+            for i,n in enumerate((0x64000,0xc800,0xd100)):
+                if (struct.unpack_from('<4I',cp,0x9a34+i*16)!=(0x1d9+i,0,0x223+i,0xffffffff)
+                    or struct.unpack_from('<2I',cp,0x260+i*20)!=(0x223+i,n)):
+                    raise ValueError('mode transition DMM layout')
+            for tag,at,kind,off,amount in ((0x50b3f,0x96a4,0xed,0x2330,0x4fb000),
+                                          (0xe0b00,0x9624,0xe4,0xe18,0xf80)):
+                if (struct.unpack_from('<4I',cp,at)!=(tag,0,kind,0xffffffff) or
+                    any(struct.unpack_from('<2I',cp,off+i*20)!=(kind,amount) for i in range(6))):
+                    raise ValueError('playback DMM layout')
+            if (struct.unpack_from('<4I',cp,0xa224)!=(0x40c,0,0x54e,0xffffffff) or
+                    struct.unpack_from('<2I',cp,0x52ec)!=(0x54e,0x4fb000) or
+                    struct.unpack_from('<4I',cp,0xa234)!=(0x40d,0,0x54f,0xffffffff) or
+                    struct.unpack_from('<2I',cp,0x4f90)!=(0x54f,0x4e00000)):
+                raise ValueError('SDF DMM layout')
         for length,addr in re.findall(r'memrsv=(0x[0-9a-f]+)@(0x[0-9a-f]+)',line,re.I):
             if start+size>int(addr,16) and int(addr,16)+int(length,16)>start:raise ValueError('memory conflict')
         meta['media_pool']=dict(address=hex(start),size=size,checks=desc)
-        return line+' memrsv=0x00100000@0x41e000000:uc'
+        return line+f' memrsv=0x{size:08X}@0x41e000000:uc'
     def configure(self,args,meta):
         os.environ.pop('R5_PANEL_STREAM',None)
         os.environ.pop('R5_AP_ALIAS',None)
@@ -248,6 +277,12 @@ class Peer(base.Menu):
                 meta['axi_alias']=dict(low=hex(0x440000000),high=hex(0x540000000),size=hex(0x80000000))
                 os.environ['R5_AP_ALIAS']='1'
             size=self.archive.stat().st_size
+            if self.card8:
+                extra=HERE/'out/sd8.cpio'
+                if size%512 or not extra.is_file():raise ValueError('missing or misaligned card device')
+                meta['v8']['device']=base.run.digest(extra)
+                args[-2:-2]=['-device',f'loader,file={extra},addr={initrd+size:#x},force-raw=on']
+                size+=extra.stat().st_size
             if size>0x28000000:raise ValueError('ramdisk too large')
             ch=tree['/chosen']
             if self.profile in RECALL.values() and self.crop is not None:
@@ -334,7 +369,7 @@ class Peer(base.Menu):
             folder.mkdir(exist_ok=True)
             os.environ['R5_RAW_PATH']=str(folder)
         meta['peer_profile']=self.profile
-        if str(base.run.q).endswith(('/qemu-r5-pll','/qemu-r5-scu','/qemu-r5-engine','/qemu-r5-body','/qemu-r5-controllers','/qemu-r5-ports','/qemu-r5-link','/qemu-r5-v5','/qemu-r5-v6','/qemu-r5-v7')):
+        if str(base.run.q).endswith(('/qemu-r5-pll','/qemu-r5-scu','/qemu-r5-engine','/qemu-r5-body','/qemu-r5-controllers','/qemu-r5-ports','/qemu-r5-link','/qemu-r5-v5','/qemu-r5-v6','/qemu-r5-v7','/qemu-r5-v8')):
             meta['image_clock']=dict(address=0xf1388100,settle_ns=50000)
         if self.profile in BODY:
             meta['remote_display']=dict(profile='liro',address=0xe0000000,channel=5,capacity=0x1000000)
@@ -350,8 +385,9 @@ class Peer(base.Menu):
             meta['stream']=True
             if self.selected:
                 os.environ['R5_DIAL_LOG']=str(self.output/'dial.log')
-                args+=['-plugin',str(HERE/'out/cp-observer.so')]
-                meta[self.version]['observer']=base.run.digest(HERE/'out/cp-observer.so')
+                observer=HERE/'out'/('sd-observer.so' if self.card8 else 'cp-observer.so')
+                args+=['-plugin',str(observer)]
+                meta[self.version]['observer']=base.run.digest(observer)
             elif self.profile=='v5' and os.environ.get('R5_DIAL_TRACE')=='1':
                 os.environ['R5_DIAL_LOG']=str(self.output/'dial.log')
                 args+=['-plugin',str(HERE/'out/dial-observer.so')]

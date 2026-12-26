@@ -16,9 +16,11 @@ def prior_body(slot):
 
 def inherit(slot):
     """Run with the new slot locked. Source is a read-only committed snapshot."""
+    return copy_settings(slot,prior_body(slot))
+
+def copy_settings(slot,old):
     import hashlib
     from body_store import commit,decode
-    old=prior_body(slot)
     if not old:return False
     data=decode(old.read_bytes())
     commit(slot,data)

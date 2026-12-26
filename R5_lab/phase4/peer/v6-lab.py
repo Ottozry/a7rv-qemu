@@ -1,11 +1,15 @@
 """Scripted native AP diagnostics. This script only uses uniquely named disposable bodies."""
-from camera import Camera, Guide, BOOT
+from camera import Camera, Guide, BOOT, CLEAR
 from v6.firmware import choose
 from body_store import directory,commit,decode
 from pathlib import Path
 import json,struct,sys,secrets,os,time
 args=sys.argv[1:]
 tag='q6_'
+if args and args[0]=='--v8':
+    args.pop(0)
+    from v8.firmware import choose
+    tag='q8_'
 if args and args[0]=='--v7':
     args.pop(0)
     from v7.firmware import choose
@@ -38,6 +42,9 @@ def delay(t):
     end=time.monotonic()+t
     while time.monotonic()<end:tick()
 def shot(label):
+    if tag=='q8_' and a.code==CLEAR:
+        print('transition',label,a.screen,flush=True)
+        return
     if a.frame:
         item=dict(label=label,seconds=round(time.monotonic()-t0,2),frame=a.code,screen=a.screen,capture=a.save().name)
         f=a.preview.latest
@@ -52,7 +59,18 @@ def shot(label):
         results.append(item)
         (a.folder/'steps.json').write_text(json.dumps(results,indent=2))
 def run(k):
-    if k=='guide':
+    if k=='scene' and tag=='q8_':
+        from v6.source import Source
+        src=Source(a.preview)
+        src.epoch=a.preview.flags[1]
+        src.select(1,Path(__file__).resolve().parent/'out/scene8.png')
+        until=time.monotonic()+18
+        while time.monotonic()<until and not src.error:
+            tick()
+            if a.preview.latest and a.preview.latest.epoch==src.epoch and a.preview.latest.kind==1:break
+        else:raise RuntimeError(src.error or 'no scene received')
+        delay(1)
+    elif k=='guide':
         a.guiding=True
         g=Guide('cn',True)
         while not g.landed(a.code,time.monotonic()):
@@ -91,16 +109,26 @@ def run(k):
                 tick()
     elif k!='snap':
         for ch in k:
+            if tag=='q8_':
+                until=time.monotonic()+8
+                while not a.ready and time.monotonic()<until:tick()
             assert a.key(ch)
             delay(1.5)
     shot(k)
 try:
+    if tag=='q8_' and args and args[0]=='nocard':
+        args.pop(0)
+        a.no_card=True
     if tag=='q7_' and args and args[0]=='control':
         args.pop(0)
         a.cp_off_control=True
     a.start()
     a.guard(False)
-    while not a.ready and time.monotonic()-t0<130:tick()
+    while not a.ready and time.monotonic()-t0<130:
+        tick()
+        if tag=='q8_' and a.screen=='scr0132_0001' and time.monotonic()-t0>58:
+            raise RuntimeError('no first LCD at '+a.name)
+    if not a.ready:raise RuntimeError('startup timeout '+a.name)
     delay(2)
     shot('first')
     for k in args:run(k)

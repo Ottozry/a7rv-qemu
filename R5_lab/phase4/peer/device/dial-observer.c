@@ -13,8 +13,8 @@
 
 QEMU_PLUGIN_EXPORT int qemu_plugin_version=QEMU_PLUGIN_VERSION;
 static struct registers {
-    struct qemu_plugin_register *x[5];
-    uint8_t seen[5];
+    struct qemu_plugin_register *x[9];
+    uint8_t seen[9];
     GByteArray *buffer;
 } cpus[4];
 static GMutex gate;
@@ -49,7 +49,7 @@ static void init(unsigned cpu,void *opaque){
     (void)opaque;
     if(cpu>=G_N_ELEMENTS(cpus))return;
     struct registers *r=&cpus[cpu];
-    static const char *names[]={"x0","x1","x2","x3","x19"};
+    static const char *names[]={"x0","x1","x2","x3","x19","x4","x5","x6","x7"};
     GArray *list=qemu_plugin_get_registers();
     if(!list)return;
     for(guint i=0;i<list->len;i++){
@@ -108,11 +108,17 @@ static void record(unsigned cpu,void *opaque){
     }
     g_mutex_unlock(&gate);
 }
+#ifdef R5_CARD
+#include "observe.h"
+#endif
 static void translate(struct qemu_plugin_tb *tb,void *opaque){
     (void)opaque;
     uint64_t first=qemu_plugin_tb_vaddr(tb);
     if(first<UINT64_C(0x7c00000000)||first>=UINT64_C(0x8000000000))return;
     size_t n=qemu_plugin_tb_n_insns(tb);
+#ifdef R5_CARD
+    play_follow(tb,first,n);
+#endif
     for(unsigned k=0;k<G_N_ELEMENTS(points);k++){
         unsigned j=((points[k].off-first)&4095u)/4;
         unsigned length=k==12?3:k>=7?2:4; /* notification blocks terminate at BL */
@@ -148,6 +154,12 @@ QEMU_PLUGIN_EXPORT int qemu_plugin_install(qemu_plugin_id_t id,const qemu_info_t
     const char *file=getenv("R5_DIAL_LOG");
 #ifdef R5_LIVE
     if(!observe_init())return -1;
+#ifdef R5_CARD
+    const char *extra=getenv("R5_CARD_FD");
+    if(!extra||atoi(extra)<3)return -1;
+    media_info=mmap(NULL,4096,PROT_READ,MAP_SHARED,atoi(extra),0);
+    if(media_info==MAP_FAILED)return -1;
+#endif
 #endif
     if(!info->system_emulation||!file||!(logfile=fopen(file,"wx")))return -1;
     setvbuf(logfile,NULL,_IOLBF,0);

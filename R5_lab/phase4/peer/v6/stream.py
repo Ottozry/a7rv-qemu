@@ -49,8 +49,10 @@ def font():
     return bytes(result)
 
 class Stream:
-    def __init__(self,folder,*,native=False):
+    def __init__(self,folder,*,native=False,stills=False):
         self.folder=folder
+        self.stills=stills
+        self.original=None
         if not native:(folder/'lcd.font').write_bytes(font())
         self.error=''
         self.latest=None
@@ -74,11 +76,15 @@ class Stream:
         v=tuple(self.times)
         if len(v)<2 or time.monotonic()-v[-1]>.75 or v[-1]<=v[0]:return 0.
         return (len(v)-1)/(v[-1]-v[0])
-    def configure(self,*,kind=None,epoch=None,crop=None,iso=None,options=None,gate=None,rgb=None):
+    def configure(self,*,kind=None,epoch=None,crop=None,iso=None,options=None,gate=None,rgb=None,original=None):
         with self.cv:
             prior=self.flags
             self.flags=tuple(old if new is None else new for old,new in zip(prior,(kind,epoch,crop,iso,options,gate)))
             if kind in (0,4):self.raw=b''
+            if original is not None:
+                if not self.stills or kind!=1 or not epoch or not rgb:raise ValueError('still input')
+                self.original=(epoch,original)
+            elif kind is not None and kind!=1:self.original=None
             if rgb is not None:
                 if len(rgb)!=N:raise ValueError('CMOS needs exactly 640x480 RGB')
                 self.raw=rgb
@@ -93,7 +99,18 @@ class Stream:
                     self.cv.wait_for(lambda:self.closed or self.pending is not None)
                     if self.closed:break
                     params,data=self.pending
+                    still,self.original=self.original,None
                     self.pending=None
+                if still:
+                    from v8.scene import STILL_PACKET
+                    epoch,source=still
+                    self.proc.stdin.write(struct.pack('<8I',STILL_PACKET,1,epoch,0,0,0,0,len(source)))
+                    view=memoryview(source)
+                    while view:
+                        n=self.proc.stdin.write(view[:1048576])
+                        if not n:raise BrokenPipeError('still input')
+                        view=view[n:]
+                    del source,still
                 self.proc.stdin.write(struct.pack('<8I',0x36523549,*params,len(data)))
                 if data:self.proc.stdin.write(data)
                 self.proc.stdin.flush()

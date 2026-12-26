@@ -45,6 +45,15 @@ static int capture_request(struct cap_model *s,struct response *r,
             s->ready=1;
             r->n=0; /* init complete is a one-way notification */
             return 1;
+#ifdef R5_CARD
+        case 0x1005:
+            /* libmpr +133be0, MakeResumeCapIdTbl. Both 1003 and
+               1005 skip the reply wait at +133988. The table remains
+               leased until the subsequent update of its cursors. */
+            if(!s->active)return -5;
+            r->n=0;
+            return 1;
+#endif
         default:return -6;
         }
         r->w[0]=1;

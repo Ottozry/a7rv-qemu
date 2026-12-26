@@ -1,5 +1,11 @@
 /* Emit bounded CP notifications on the PCI endpoint, through pcie-if.ko.
  * Each notification occupies its own descriptor until the AP retires it. */
+static void r5_lens_description(uint32_t *v){
+    v[2]=1;
+    v[6]=v[8]=v[10]=v[12]=10;
+    v[9]=v[11]=350;
+    memcpy(v+13,"Virtual 35mm F4",16);
+}
 static int cp_notify(struct r5_peer *p,unsigned code)
 {
     struct r5_msg m={.destination=CAM_BACKGROUND,.source=IMAGE_CLIENT};
@@ -9,11 +15,33 @@ static int cp_notify(struct r5_peer *p,unsigned code)
     switch(code){
         case 0x2044:
             out.n=160;
-            v[2]=1;
-            v[6]=v[8]=v[10]=v[12]=10;
-            v[9]=v[11]=350;
-            memcpy(v+13,"Virtual 35mm F4",16);
+            r5_lens_description(v);
             break;
+#ifdef R5_CARD
+        case 0x2040:{
+            /* 3567520 registers an independent wait, 3555e90 copies
+             * 0x6c8 bytes. Offsets are from the AP's message base
+             * x29+0xd8, not the receiver's enclosing future object.
+             * The four AE sub-records are the actual CP7 ARM replies.
+             * Unfitted optional equipment has no readings. */
+            out.n=0x6c8;
+            v[1]=pipeline8.client;
+            uint8_t *raw=(uint8_t*)v;
+            if(r5_native_payload(0x200e,raw+0x124)!=40 ||
+               r5_native_payload(0x201b,raw+0x1c4)!=20 ||
+               r5_native_payload(0x201d,raw+0x1d8)!=16 ||
+               r5_native_payload(0x2036,raw+0x27c)!=12)return -1;
+            uint32_t *lens=v+0x2a8/4;
+            lens[0]=0x20440006;
+            r5_lens_description(lens);
+            /* X-sync is an independent shutter limit, not current Tv.
+             * +3550ef0 looks up denominator +8, numerator +12. */
+            v[0x664/4]=0x20a60006;
+            v[0x66c/4]=(lv.crop||lv.native_crop)?320:250;
+            v[0x670/4]=1;
+            break;
+        }
+#endif
         case 0x204a:
             out.n=12;v[2]=0;
             break;
@@ -54,6 +82,9 @@ void r5_imaging_tick(struct r5_peer *p)
 {
     if(!lv.mem||!cp.armed||!camera.ready||!r5_panel.presents||p->stopped)return;
     sensor_input();
+#ifdef R5_CARD
+    sdf_tick8(p);
+#endif
     service_assignments(p);
     if(!lv.initialized){
         if(!lv.visible||!lv.mp||!lv.gate)return;
@@ -65,13 +96,22 @@ void r5_imaging_tick(struct r5_peer *p)
 #endif
         fprintf(p->log,"IM_LIVE serial=%u mode=%u gate=%u\n",lv.serial,lv.mode,lv.gate);
     }
-    meter_scene(p);
+    if(lv.gate!=4)meter_scene(p);
 #ifdef R5_NATIVE_AE
     if(!r5_native_service(p))return;
 #else
     if(lv.dirty)update_optics();
 #endif
     if((++lv.cycles&1)==0)sensor_frame(p);
+#ifdef R5_CARD
+    if(pipeline8.state_sent!=pipeline8.state_request && p->queue[0].pending<8){
+        if(cp_notify(p,0x2040))return;
+        pipeline8.state_sent++;
+        p->raised[0]++;
+        p->signal_ap(0);
+        return;
+    }
+#endif
     if(!cp.pending||p->queue[0].pending>=8)return;
     static const uint32_t codes[]={0x2044,0x201b,0x200e,0x2036,0x204a,0x201d};
     unsigned i=(unsigned)__builtin_ctz(cp.pending);

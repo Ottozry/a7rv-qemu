@@ -1,920 +1,299 @@
 {
-  "release": "0.7",
-  "passed": true,
-  "selection": {
-    "main": "0b4c4dc6",
-    "optics": "49fd7895",
-    "wake": "73523d18",
-    "enabled": "r5_261224_172402_46b35d",
-    "disabled": "r5_261224_172511_fb86d8",
-    "legacy": "r5_261224_175656_ac7556"
+  "firmware": {
+    "key": "stock",
+    "sha256": "5eeab473ef2aa9270034006a4e3d1fdbcf85d515ffb0a567529ebb34e20c9092",
+    "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
+    "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
+    "cp": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+    "cpImg": "3b1ecf5bd0ee8359eb9c592a2802967b8f3427b89e1715fb286c82cb8071b098",
+    "version": "0.8"
   },
-  "version": {
-    "release": "0.7",
-    "unicorn-2.1.4-wheel": "9d6e6dea140560de4ebd8446661f7ef84a357d428c14a3ef09dacd306ec8c239",
-    "qemu-r5-v7": "34d8b2bb9c3173ce6948ea6eb9abbfd05c1bcaeb08d4379cc7854e16fee0e3ff",
-    "qemu-r5-cp7": "d7692772be22ed0d3ab0aba45c8e7380f302b8872ef5aa200442354eaa6a46d3",
-    "cp-observer.so": "366d31a913b98395eb78eb2b89a6d81720eea4c860cae31dea17d12a10e0d7b3",
-    "libunicorn.so.2": "ddb196ec82b52e502c18e4a34478bf7b9f61c83c2ebaa95c74d8ded45a95da9c",
-    "cpapp-b.bin": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
-    "cpImg.dat": "3b1ecf5bd0ee8359eb9c592a2802967b8f3427b89e1715fb286c82cb8071b098"
-  },
-  "boards": {
-    "signatures": {
-      "qemu-r5-v6": {
-        "mp_label": true,
-        "update_optics": true,
-        "ISO AUTO": true,
-        "CP7_APPLY": false,
-        "CP7_OSD": false
+  "sizes": {
+    "test": "LMS",
+    "source": {
+      "size": 955973,
+      "sha256": "e65e2de6c37e2938ed8ffb4ae21aad3536e86113cc9b25c93fb217043a46fea5",
+      "crc": 2909379937
+    },
+    "periods": [
+      24,
+      12,
+      8
+    ],
+    "original_bars": [
+      175,
+      175,
+      175
+    ],
+    "sensor": {
+      "crc": 1114022150,
+      "sha256": "1d2b484df7db0ae447a85cc820c7c254821dce539750775364935d228b704fe8",
+      "size": 921600
+    },
+    "files": [
+      {
+        "selection": "L",
+        "size": [
+          9504,
+          6336
+        ],
+        "file": "/DCIM/100MSDCF/DSC00001.JPG",
+        "bytes": 3898669,
+        "sha256": "afd5cfb1602eabbd715f6b9f3f56d3bdae2c70303c5e97552b3b191722ab70f8",
+        "rgb_max_error": 3,
+        "bars": [
+          176.25,
+          176.65,
+          175.3
+        ],
+        "preview_bars": [
+          2.79,
+          -0.01,
+          -0.0
+        ],
+        "quality": 88
       },
-      "qemu-r5-v7": {
-        "mp_label": false,
-        "update_optics": false,
-        "ISO AUTO": false,
-        "CP7_APPLY": true,
-        "CP7_OSD": true
+      {
+        "selection": "M",
+        "size": [
+          6240,
+          4160
+        ],
+        "file": "/DCIM/100MSDCF/DSC00002.JPG",
+        "bytes": 2254539,
+        "sha256": "0da98992965893492955bf78c4a85789451b3a1fb7787cec3701b064719ef119",
+        "rgb_max_error": 3,
+        "bars": [
+          176.13,
+          169.87,
+          150.05
+        ],
+        "preview_bars": [
+          2.81,
+          -0.02,
+          0.02
+        ],
+        "quality": 92
+      },
+      {
+        "selection": "S",
+        "size": [
+          4752,
+          3168
+        ],
+        "file": "/DCIM/100MSDCF/DSC00003.JPG",
+        "bytes": 1471352,
+        "sha256": "56228e72610782a245e7b83b91e35f26759b28240e91aba46e02dcc3fa5eb5fa",
+        "rgb_max_error": 3,
+        "bars": [
+          176.33,
+          175.04,
+          101.95
+        ],
+        "preview_bars": [
+          2.79,
+          0.02,
+          -0.01
+        ],
+        "quality": 92
       }
-    },
-    "v6_font": "Arial Narrow Bold",
-    "v6_font_sha256": "2a062feccdff163e538ff105d1e1a3b23ad74d47ab2923f13c31b3ffef4d9d0d",
-    "v7_font_file": false,
-    "same_ap_png_sha256": "e9ff218ff24aed01f62b22cf34ee7700a3fb40e59575a671184052b61fbe9b79",
-    "old_frame": "07.png",
-    "current_frame": "06.png"
+    ]
   },
-  "tests": {
-    "jobs": 100,
-    "reads": 112,
-    "blits": 1111,
-    "sessions": 9,
-    "messages": 130
-  },
-  "runs": [
-    {
-      "id": "r5_261224_173635_69a05c",
-      "firmware": "stock",
-      "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
-      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
-      "boot": {
-        "irq": [
-          1327,
-          2,
-          2,
-          2
-        ],
-        "seconds": 3.767,
-        "translated": 13418,
-        "idle_samples": 2
-      },
-      "stats": {
-        "sent": 34,
-        "ack": 34,
-        "ap_read": 34,
-        "fail": 0,
-        "frames": 3104,
-        "commits": 909,
-        "params": 14,
-        "turns": 4,
-        "drops": 0,
-        "warnings": 0,
-        "pending": 0
-      },
-      "jobs": 34,
-      "reads": 32,
-      "blits": 392,
-      "widgets": [
-        "89 M  Draw Widget <ISO Sensitivity>",
-        "89 M  Draw Widget <Aperture>",
-        "89 M  Draw Widget <ShutterSpeed>"
-      ]
-    },
-    {
-      "id": "r5_261224_174003_4d3fa7",
-      "firmware": "ha483fix",
-      "ap": "ed01a7f330d939ab8f7956a46fab7be321674a8a391c1e45b01eb88940e15d03",
-      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
-      "boot": {
-        "irq": [
-          2603,
-          2,
-          2,
-          2
-        ],
-        "seconds": 4.188,
-        "translated": 13424,
-        "idle_samples": 2
-      },
-      "stats": {
-        "sent": 6,
-        "ack": 6,
-        "ap_read": 6,
-        "fail": 0,
-        "frames": 47,
-        "commits": 51,
-        "params": 14,
-        "turns": 0,
-        "drops": 0,
-        "warnings": 0,
-        "pending": 0
-      },
-      "jobs": 2,
-      "reads": 4,
-      "blits": 22,
-      "widgets": [
-        "89 M  Draw Widget <ISO Sensitivity>",
-        "89 M  Draw Widget <Aperture>",
-        "89 M  Draw Widget <ShutterSpeed>"
-      ]
-    },
-    {
-      "id": "r5_261224_174107_b0b6f8",
-      "firmware": "stock",
-      "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
-      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
-      "boot": {
-        "irq": [
-          431,
-          2,
-          2,
-          2
-        ],
-        "seconds": 3.542,
-        "translated": 13416,
-        "idle_samples": 2
-      },
-      "stats": {
-        "sent": 8,
-        "ack": 8,
-        "ap_read": 8,
-        "fail": 0,
-        "frames": 58,
-        "commits": 17,
-        "params": 15,
-        "turns": 0,
-        "drops": 0,
-        "warnings": 0,
-        "pending": 0
-      },
-      "jobs": 3,
-      "reads": 6,
-      "blits": 32,
-      "widgets": [
-        "89 M  Draw Widget <ISO Sensitivity>",
-        "89 M  Draw Widget <Aperture>",
-        "89 M  Draw Widget <ShutterSpeed>"
-      ]
-    },
-    {
-      "id": "r5_261224_174511_2411b1",
-      "firmware": "stock",
-      "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
-      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
-      "boot": {
-        "irq": [
-          1336,
-          2,
-          2,
-          2
-        ],
-        "seconds": 3.812,
-        "translated": 13422,
-        "idle_samples": 2
-      },
-      "stats": {
-        "sent": 14,
-        "ack": 14,
-        "ap_read": 14,
-        "fail": 0,
-        "frames": 261,
-        "commits": 167,
-        "params": 14,
-        "turns": 0,
-        "drops": 0,
-        "warnings": 0,
-        "pending": 0
-      },
-      "jobs": 19,
-      "reads": 12,
-      "blits": 200,
-      "widgets": [
-        "89 M  Draw Widget <ISO Sensitivity>",
-        "89 M  Draw Widget <Aperture>",
-        "89 M  Draw Widget <ShutterSpeed>"
-      ]
-    },
-    {
-      "id": "r5_261224_174735_12f85c",
-      "firmware": "stock",
-      "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
-      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
-      "boot": {
-        "irq": [
-          872,
-          2,
-          2,
-          2
-        ],
-        "seconds": 3.267,
-        "translated": 13452,
-        "idle_samples": 2
-      },
-      "stats": {
-        "sent": 6,
-        "ack": 6,
-        "ap_read": 6,
-        "fail": 0,
-        "frames": 53,
-        "commits": 20,
-        "params": 15,
-        "turns": 0,
-        "drops": 0,
-        "warnings": 0,
-        "pending": 0
-      },
-      "jobs": 1,
-      "reads": 4,
-      "blits": 10,
-      "widgets": [
-        "89 M  Draw Widget <ISO Sensitivity>",
-        "89 M  Draw Widget <Aperture>",
-        "89 M  Draw Widget <ShutterSpeed>"
-      ]
-    },
-    {
-      "id": "r5_261224_174823_785caf",
-      "firmware": "stock",
-      "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
-      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
-      "boot": {
-        "irq": [
-          1266,
-          2,
-          2,
-          2
-        ],
-        "seconds": 3.973,
-        "translated": 13413,
-        "idle_samples": 2
-      },
-      "stats": {
-        "sent": 23,
-        "ack": 23,
-        "ap_read": 23,
-        "fail": 0,
-        "frames": 1962,
-        "commits": 525,
-        "params": 21,
-        "turns": 4,
-        "drops": 0,
-        "warnings": 0,
-        "pending": 0
-      },
-      "jobs": 21,
-      "reads": 21,
-      "blits": 238,
-      "widgets": [
-        "89 M  Draw Widget <ISO Sensitivity>",
-        "89 M  Draw Widget <Aperture>",
-        "89 M  Draw Widget <ShutterSpeed>"
-      ]
-    },
-    {
-      "id": "r5_261224_175033_edabdf",
-      "firmware": "stock",
-      "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
-      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
-      "boot": {
-        "irq": [
-          325,
-          2,
-          2,
-          2
-        ],
-        "seconds": 3.725,
-        "translated": 13424,
-        "idle_samples": 2
-      },
-      "stats": {
-        "sent": 6,
-        "ack": 6,
-        "ap_read": 6,
-        "fail": 0,
-        "frames": 1499,
-        "commits": 402,
-        "params": 15,
-        "turns": 0,
-        "drops": 0,
-        "warnings": 0,
-        "pending": 0
-      },
-      "jobs": 2,
-      "reads": 4,
-      "blits": 22,
-      "widgets": [
-        "89 M  Draw Widget <ISO Sensitivity>",
-        "89 M  Draw Widget <Aperture>",
-        "89 M  Draw Widget <ShutterSpeed>"
-      ]
-    },
-    {
-      "id": "r5_261224_175218_101199",
-      "firmware": "stock",
-      "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
-      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
-      "boot": {
-        "irq": [
-          2065,
-          2,
-          2,
-          2
-        ],
-        "seconds": 3.815,
-        "translated": 13414,
-        "idle_samples": 2
-      },
-      "stats": {
-        "sent": 8,
-        "ack": 8,
-        "ap_read": 8,
-        "fail": 0,
-        "frames": 62,
-        "commits": 22,
-        "params": 15,
-        "turns": 0,
-        "drops": 0,
-        "warnings": 0,
-        "pending": 0
-      },
-      "jobs": 3,
-      "reads": 6,
-      "blits": 32,
-      "widgets": [
-        "89 M  Draw Widget <ISO Sensitivity>",
-        "89 M  Draw Widget <Aperture>",
-        "89 M  Draw Widget <ShutterSpeed>"
-      ]
-    }
-  ],
-  "manual": {
-    "enabled": {
-      "id": "r5_261224_172402_46b35d",
-      "firmware": "stock",
-      "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
-      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
-      "boot": {
-        "irq": [
-          2034,
-          2,
-          2,
-          2
-        ],
-        "seconds": 4.048,
-        "translated": 13426,
-        "idle_samples": 2
-      },
-      "stats": {
-        "sent": 25,
-        "ack": 25,
-        "ap_read": 25,
-        "fail": 0,
-        "frames": 553,
-        "commits": 149,
-        "params": 15,
-        "turns": 6,
-        "drops": 0,
-        "warnings": 0,
-        "pending": 0
-      },
-      "jobs": 15,
-      "reads": 23,
-      "blits": 163,
-      "widgets": [
-        "89 M  Draw Widget <ISO Sensitivity>",
-        "89 M  Draw Widget <Aperture>",
-        "89 M  Draw Widget <ShutterSpeed>"
-      ],
-      "meter": [
-        "155f7e6cacbd8bb58f959917d6688d836b32f1cd3b2eb271607bbe5cfb554696",
-        "14e4898562e61ddc2403092034252344031b486cdffc86784ce49b29d7b27f80",
-        "155f7e6cacbd8bb58f959917d6688d836b32f1cd3b2eb271607bbe5cfb554696"
-      ],
-      "steps": [
-        "first",
-        "5",
-        "r",
-        "dddd",
-        "e",
-        "w:2",
-        "r:0,3",
-        "w:2",
-        "r:1,-3",
-        "w:2"
-      ],
-      "keys": "5rdddde",
-      "controls": "56e96e21d99ec1af827e42f2d119c7b2f5f898e5d77142f0bb80c2f28063dd19",
-      "initial": "4f54005aaef6e3195054bc178adc5531fecb5a14bc4a53daac1d526b5710ec86"
-    },
-    "disabled": {
-      "id": "r5_261224_172511_fb86d8",
-      "firmware": "stock",
-      "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
-      "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
-      "boot": {
-        "irq": [
-          1298,
-          2,
-          2,
-          2
-        ],
-        "seconds": 3.63,
-        "translated": 13399,
-        "idle_samples": 2
-      },
-      "stats": {
-        "sent": 0,
-        "ack": 0,
-        "ap_read": 0,
-        "fail": 0,
-        "frames": 0,
-        "commits": 164,
-        "params": 15,
-        "turns": 6,
-        "drops": 0,
-        "warnings": 0,
-        "pending": 17
-      },
-      "jobs": 0,
-      "reads": 0,
-      "meter": [
-        "155f7e6cacbd8bb58f959917d6688d836b32f1cd3b2eb271607bbe5cfb554696",
-        "155f7e6cacbd8bb58f959917d6688d836b32f1cd3b2eb271607bbe5cfb554696",
-        "155f7e6cacbd8bb58f959917d6688d836b32f1cd3b2eb271607bbe5cfb554696"
-      ],
-      "steps": [
-        "first",
-        "5",
-        "r",
-        "dddd",
-        "e",
-        "w:2",
-        "r:0,3",
-        "w:2",
-        "r:1,-3",
-        "w:2"
-      ],
-      "keys": "5rdddde",
-      "controls": "56e96e21d99ec1af827e42f2d119c7b2f5f898e5d77142f0bb80c2f28063dd19",
-      "initial": "4f54005aaef6e3195054bc178adc5531fecb5a14bc4a53daac1d526b5710ec86"
-    },
-    "pixels": [
+  "lms_playback": {
+    "body": "q8_5eeab473_33eaacef",
+    "capture": "r5_261226_152140_e5b811",
+    "reboot": "r5_261226_152954_7dd7c3",
+    "digest": "709489a574fa4fa5e4ac7a8efd792253bcb8f1a8f0715946825166abc9116b61",
+    "pages": [
       {
-        "frame": "00.png",
-        "seq": 1,
-        "iso": 160,
-        "av": 560,
-        "tv": 100,
-        "mm": 0,
-        "auto": true,
-        "opaque": [
-          1204,
-          972,
-          1114
+        "file": "/DCIM/100MSDCF/DSC00003.JPG",
+        "source": "JPEG",
+        "bytes": 1471352,
+        "sha256": "56228e72610782a245e7b83b91e35f26759b28240e91aba46e02dcc3fa5eb5fa",
+        "size": [
+          4752,
+          3168
         ],
-        "wrong": [
-          0,
-          0,
-          0
-        ],
-        "op_crc": "a66990e2",
-        "crc": "27cacf30",
-        "frame_crc": "448c5e73"
+        "job": 1,
+        "handle": "0x8406",
+        "panel_crc": "dde7904d",
+        "lcd_crc": "52156fa8",
+        "screen": "scr7102_0001",
+        "frame": "03.png"
       },
       {
-        "frame": "04.png",
-        "seq": 8,
-        "iso": 100,
-        "av": 400,
-        "tv": 125,
-        "mm": 0,
-        "auto": false,
-        "opaque": [
-          1083,
-          902,
-          1106
+        "file": "/DCIM/100MSDCF/DSC00002.JPG",
+        "source": "JPEG",
+        "bytes": 2254539,
+        "sha256": "0da98992965893492955bf78c4a85789451b3a1fb7787cec3701b064719ef119",
+        "size": [
+          6240,
+          4160
         ],
-        "wrong": [
-          0,
-          0,
-          0
-        ],
-        "op_crc": "74c909c5",
-        "crc": "76aa4be2",
-        "frame_crc": "79317160"
+        "job": 3,
+        "handle": "0x840a",
+        "panel_crc": "d322764d",
+        "lcd_crc": "9bf18ed0",
+        "screen": "scr7102_0001",
+        "frame": "05.png"
       },
       {
-        "frame": "05.png",
-        "seq": 8,
-        "iso": 100,
-        "av": 400,
-        "tv": 125,
-        "mm": 0,
-        "auto": false,
-        "opaque": [
-          1083,
-          902,
-          1106
+        "file": "/DCIM/100MSDCF/DSC00001.JPG",
+        "source": "JPEG",
+        "bytes": 3898669,
+        "sha256": "afd5cfb1602eabbd715f6b9f3f56d3bdae2c70303c5e97552b3b191722ab70f8",
+        "size": [
+          9504,
+          6336
         ],
-        "wrong": [
-          0,
-          0,
-          0
-        ],
-        "op_crc": "74c909c5",
-        "crc": "76aa4be2",
-        "frame_crc": "fe6a9c2e"
-      },
-      {
-        "frame": "06.png",
-        "seq": 10,
-        "iso": 100,
-        "av": 560,
-        "tv": 125,
-        "mm": -3,
-        "auto": false,
-        "opaque": [
-          1083,
-          978,
-          1106
-        ],
-        "wrong": [
-          0,
-          0,
-          0
-        ],
-        "op_crc": "caba9fbc",
-        "crc": "fc51b565",
-        "frame_crc": "46f9e7fb"
-      },
-      {
-        "frame": "07.png",
-        "seq": 10,
-        "iso": 100,
-        "av": 560,
-        "tv": 125,
-        "mm": -3,
-        "auto": false,
-        "opaque": [
-          1083,
-          978,
-          1106
-        ],
-        "wrong": [
-          0,
-          0,
-          0
-        ],
-        "op_crc": "caba9fbc",
-        "crc": "fc51b565",
-        "frame_crc": "e865d83c"
-      },
-      {
-        "frame": "08.png",
-        "seq": 14,
-        "iso": 100,
-        "av": 560,
-        "tv": 60,
-        "mm": 0,
-        "auto": false,
-        "opaque": [
-          1083,
-          972,
-          913
-        ],
-        "wrong": [
-          0,
-          0,
-          0
-        ],
-        "op_crc": "02f4f784",
-        "crc": "45e11ba8",
-        "frame_crc": "6ae1aece"
-      },
-      {
-        "frame": "09.png",
-        "seq": 15,
-        "iso": 100,
-        "av": 560,
-        "tv": 60,
-        "mm": 0,
-        "auto": false,
-        "opaque": [
-          1083,
-          972,
-          913
-        ],
-        "wrong": [
-          0,
-          0,
-          0
-        ],
-        "op_crc": "89ebc396",
-        "crc": "45e11ba8",
-        "frame_crc": "b91737be"
+        "job": 4,
+        "handle": "0x840c",
+        "panel_crc": "9c55ad13",
+        "lcd_crc": "03737b4b",
+        "screen": "scr7102_0001",
+        "frame": "07.png"
       }
     ],
-    "opaque": 21742,
-    "differences": 0
+    "other_declines": []
   },
-  "automatic": [
-    {
-      "input": 55,
-      "av": 400,
-      "tv": 100,
-      "iso": 400,
-      "gain": 5.0,
-      "mean": 121.0,
-      "seq": 17,
-      "input_q16": 13870,
-      "crc": "3264f6a7",
-      "iso_code": 17
-    },
-    {
-      "input": 176,
-      "av": 400,
-      "tv": 320,
-      "iso": 100,
-      "gain": 0.391,
-      "mean": 114.0,
-      "seq": 18,
-      "input_q16": 158083,
-      "crc": "d5a07792",
-      "iso_code": 11
-    }
-  ],
-  "sweep": [
-    {
-      "boot": {
-        "irq": [
-          1556,
-          2,
-          2,
-          2
+  "raw": {
+    "files": [
+      {
+        "session": "r5_261226_153301_517853",
+        "mode": "RAW + JPEG",
+        "file": "/DCIM/100MSDCF/DSC00001.ARW",
+        "arw": {
+          "size": 122644480,
+          "sha256": "f29f46d7f32ac44c4c9bbead7c0912f5a9e86ed4dc26dd66e3472e154e1eca84",
+          "crc": 1332164624
+        },
+        "preview": {
+          "size": 214511,
+          "sha256": "b6171c78714e91d93946bcf2714c33b4671c098a5da9c0b260e1edf0df1d5f3f",
+          "crc": 4278117717
+        },
+        "crop": [
+          9504,
+          6336
         ],
-        "seconds": 3.538,
-        "translated": 13425,
-        "idle_samples": 2
-      },
-      "count": 562,
-      "invalid_inputs_rejected": 7,
-      "missing_devices_rejected": 3,
-      "lcd_jobs": 562,
-      "bitmaps": 6270,
-      "unique_bitmaps": [
-        10,
-        11,
-        11
-      ],
-      "lcd_sha256": "a4a021fc39690c86eb3c9620a7852259a0ee3215f27c50fc2bd9e252f71f6ef2",
-      "median_ms": 4.866,
-      "p95_ms": 5.714,
-      "sha256": "8d4a9e43c6d49236d97ea1bddfc31a16bdc8749e20c9088c31c7407651b5ee96",
-      "pc": [
-        "0xb0e026",
-        "0x851b28",
-        "0x84c30e",
-        "0x85f910",
-        "0x865438",
-        "0x85f9c4",
-        "0x33aa30",
-        "0x85a0a2",
-        "0x30e314",
-        "0x31a970",
-        "0x31b3ac",
-        "0x95f430",
-        "0x893636",
-        "0x892f4a",
-        "0x893f12",
-        "0x89392c"
-      ],
-      "duplicates_suppressed": 562
-    },
-    {
-      "boot": {
-        "irq": [
-          775,
-          2,
-          2,
-          2
+        "raw": [
+          9600,
+          6376
         ],
-        "seconds": 3.719,
-        "translated": 13424,
-        "idle_samples": 2
+        "effective_rggb14": {
+          "size": 120434688,
+          "sha256": "2fef8e51ef107efb38c279921a9409c39646b3fb4cea8c72c2149d65ac994816",
+          "crc": 3324072317
+        },
+        "half_size": [
+          3188,
+          4784,
+          3
+        ],
+        "developed": {
+          "size": 45754176,
+          "sha256": "b7e80864761c518a110fb13afe46d37fafd32ae02241fd1bd7fce9af06a1d085",
+          "crc": 945349421
+        },
+        "jpeg": {
+          "size": 4609483,
+          "sha256": "92b13ffb6d49a3575b41b496486aa84c897b9a716d1de569289710f075e584e8",
+          "crc": 2310718971
+        }
       },
-      "count": 562,
-      "invalid_inputs_rejected": 7,
-      "missing_devices_rejected": 3,
-      "lcd_jobs": 562,
-      "bitmaps": 6270,
-      "unique_bitmaps": [
-        10,
-        11,
-        11
-      ],
-      "lcd_sha256": "a4a021fc39690c86eb3c9620a7852259a0ee3215f27c50fc2bd9e252f71f6ef2",
-      "median_ms": 5.134,
-      "p95_ms": 6.166,
-      "sha256": "8d4a9e43c6d49236d97ea1bddfc31a16bdc8749e20c9088c31c7407651b5ee96",
-      "pc": [
-        "0xb0e026",
-        "0x851b28",
-        "0x84c30e",
-        "0x85f910",
-        "0x865438",
-        "0x85f9c4",
-        "0x33aa30",
-        "0x85a0a2",
-        "0x30e314",
-        "0x31a970",
-        "0x31b3ac",
-        "0x95f430",
-        "0x893636",
-        "0x892f4a",
-        "0x893f12",
-        "0x89392c"
-      ],
-      "duplicates_suppressed": 562
-    }
-  ],
-  "stream": {
-    "seconds": 94.0,
-    "device": 2302,
-    "host": 2302,
-    "shown": 2267,
-    "host_fps": 24.49,
-    "display_fps": 24.12,
-    "max_gap": 0.079,
-    "distinct": 2248,
-    "crc_errors": 0,
-    "gate": 1,
-    "sleep": 0,
-    "missing_samples": 0
-  },
-  "webm_frames": 140,
-  "visibility": {
-    "tv_av_iso_mm": [
-      1204,
-      1013,
-      1166,
-      0
+      {
+        "session": "r5_261226_154032_059f87",
+        "mode": "RAW",
+        "file": "/DCIM/100MSDCF/DSC00002.ARW",
+        "arw": {
+          "size": 122644480,
+          "sha256": "1f7835ed8663a916ebe56c4389de3b6fe1db6ea89acdcc8f8278a30ea0251581",
+          "crc": 1782172398
+        },
+        "preview": {
+          "size": 214487,
+          "sha256": "ce8dd84f667fd335fb1bf5cff93b166a861c88d94b4958717d97ac8da30f9d96",
+          "crc": 109562531
+        },
+        "crop": [
+          9504,
+          6336
+        ],
+        "raw": [
+          9600,
+          6376
+        ],
+        "effective_rggb14": {
+          "size": 120434688,
+          "sha256": "2fef8e51ef107efb38c279921a9409c39646b3fb4cea8c72c2149d65ac994816",
+          "crc": 3324072317
+        },
+        "half_size": [
+          3188,
+          4784,
+          3
+        ],
+        "developed": {
+          "size": 45754176,
+          "sha256": "b7e80864761c518a110fb13afe46d37fafd32ae02241fd1bd7fce9af06a1d085",
+          "crc": 945349421
+        },
+        "off_seconds": {
+          "drain": 42.974,
+          "commit": 54.161,
+          "synced": 58.318,
+          "shutdown": 58.84
+        }
+      }
     ],
-    "restored": true
+    "rawpy": "0.25.1",
+    "libraw": [
+      0,
+      21,
+      4
+    ]
   },
-  "wake": [
-    {
-      "before": "r5_261224_174823_785caf",
-      "after": "r5_261224_175033_edabdf",
-      "trigger": "H",
-      "wait": 18.8,
-      "seconds": 42.58,
-      "exposure": [
-        560,
-        100,
-        100,
-        15
-      ],
-      "dial": [
-        "i",
-        "5"
-      ],
-      "frames": 29,
-      "body": "q7_5eeab473_73523d18"
-    },
-    {
-      "before": "r5_261224_175033_edabdf",
-      "after": "r5_261224_175218_101199",
-      "trigger": "lcd",
-      "wait": 59.22,
-      "seconds": 38.08,
-      "exposure": [
-        560,
-        100,
-        100,
-        15
-      ],
-      "dial": [
-        "i",
-        "5"
-      ],
-      "frames": 28,
-      "body": "q7_5eeab473_73523d18"
-    }
-  ],
-  "standby": {
-    "session": "r5_261224_174823_785caf",
-    "idle": 37.55,
-    "resume": 0.375,
-    "before": 1474,
-    "after": 1482
-  },
-  "modes": [
-    {
-      "title": "square",
-      "active": [
-        426,
-        426
-      ],
-      "black": 77342,
-      "crop": 0
-    },
-    {
-      "title": "four-three",
-      "active": [
-        568,
-        426
-      ],
-      "black": 24844,
-      "crop": 0
-    },
-    {
-      "title": "wide",
-      "active": [
-        640,
-        360
-      ],
-      "black": 20686,
-      "crop": 0
-    },
-    {
-      "title": "full",
-      "active": [
-        640,
-        426
-      ],
-      "black": 0,
-      "crop": 0
-    },
-    {
-      "title": "aps",
-      "active": [
-        640,
-        426
-      ],
-      "black": 0,
-      "crop": 1
-    },
-    {
-      "title": "aps-loaded",
-      "active": [
-        640,
-        426
-      ],
-      "black": 0,
-      "crop": 1
-    }
-  ],
-  "adc": {
-    "simulated_missing_adc": "r5_261224_174653_606580",
-    "recovered": "r5_261224_174735_12f85c",
-    "body_unchanged": true
-  },
-  "switch": [
-    {
-      "key": "stock",
-      "body": "q7_5eeab473_0b4c4dc6",
-      "saved": "8c247fca3a6fc1c5cd87bcfc7a07f83292e15f25df78082871ae9dd6b142c679"
-    },
-    {
-      "key": "ha483fix",
-      "body": "q7_b4ee8560_0b4c4dc6",
-      "saved": "ae4588f946004cdd34f094d29568d9bb29410a0c30e3b0006439d5a69291c6a9"
-    },
-    {
-      "key": "stock",
-      "body": "q7_5eeab473_0b4c4dc6",
-      "saved": "0dc0adec9638f9cd7196ff9fc884576123e97d47fc71ecd719589374a558499b"
-    }
-  ],
-  "scope": {
-    "full_cp": false,
-    "isolated_arm_services": true,
-    "virtual_sensor": true,
-    "simulated_lens": true,
-    "storage_card": false,
-    "deep_wake": "same-body cold boot"
-  },
-  "standalone_copy_check": {
-    "passed": true,
-    "copy_only": true,
-    "old_unchanged": true,
-    "new_slot_unchanged": true,
-    "restored": true,
-    "button_seconds": 37.53,
-    "temporary_slot_removed": true
-  },
-  "imports": {
-    "profiles": 4,
-    "formats": 3,
-    "stock_unchanged": true
+  "raw_playback": {
+    "body": "q8_5eeab473_84e63cfb",
+    "capture": "r5_261226_154032_059f87",
+    "reboot": "r5_261226_154146_5d951b",
+    "digest": "435600b43d12c1b045d3f0de2a291d02e8792ef95ec9abbdd96133131b9d511e",
+    "pages": [
+      {
+        "file": "/DCIM/100MSDCF/DSC00002.ARW",
+        "source": "ARW IFD0",
+        "bytes": 214487,
+        "sha256": "ce8dd84f667fd335fb1bf5cff93b166a861c88d94b4958717d97ac8da30f9d96",
+        "size": [
+          1620,
+          1080
+        ],
+        "job": 1,
+        "handle": "0x8406",
+        "panel_crc": "b0204e7f",
+        "lcd_crc": "1080ca0c",
+        "screen": "scr7102_0001",
+        "frame": "play-2.png"
+      },
+      {
+        "file": "/DCIM/100MSDCF/DSC00001.JPG",
+        "source": "JPEG",
+        "bytes": 4609483,
+        "sha256": "92b13ffb6d49a3575b41b496486aa84c897b9a716d1de569289710f075e584e8",
+        "size": [
+          9504,
+          6336
+        ],
+        "job": 3,
+        "handle": "0x840a",
+        "panel_crc": "44026c9a",
+        "lcd_crc": "6e82a2b9",
+        "screen": "scr7102_0001",
+        "frame": "play-1.png"
+      }
+    ],
+    "other_declines": [
+      "LINK_DECLINED n=1767 dst=9004015e src=803061d0 rc=-6"
+    ]
   }
 }

@@ -31,3 +31,12 @@
 /R5_lab/phase4/peer/v7/wheels/
 /R5_lab/phase4/peer/proof/v7/trials/
 /R5_lab/phase4/peer/proof/v7/layout/
+
+**/bodies/
+**/sessions/
+**/replay-data/
+*.r5sd*
+*.ARW
+**/v8/_linux/
+**/v8/wheels/
+**/v8/_check/

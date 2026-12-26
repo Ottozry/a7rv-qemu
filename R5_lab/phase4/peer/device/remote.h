@@ -10,7 +10,11 @@
  * icdt.ko +0x2c8 distinguishes remote handles by bit 15 then calls
  * DMM 0x2a with a temporary queue in group 0x282 for a 64-bit extent. */
 #define PANEL_ID     0x8402u
+#ifdef R5_CARD
+#define PANEL_CAP    0x200000u /* Other BAR offsets belong to ICDT and SDF. */
+#else
 #define PANEL_CAP    0x1000000u
+#endif
 #ifdef R5_LIRO_DISPLAY
 /* OSAL delivery is serialized by the caller's queue lock. Only one
  * outstanding lease. Presentation is distinct from PCI completion. */

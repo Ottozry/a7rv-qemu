@@ -226,6 +226,11 @@ class CameraWindow(BodyWindow):
             if not self.mismatch:self.mismatch=now
             if now-self.mismatch>.16:f=None
         else:self.mismatch=0.
+        # Keep the last complete panel while the native playback OSD and
+        # photo DMA catch up. Never replace a photo with an empty UI layer.
+        if (not f and gate==4 and self.shown and self.shown.words[15]==4
+                and not stream.error and now-self.shown.at<.8):
+            return
         if f is not None:
             if self.shown is not f:
                 self.display.picture=G.QImage(f.rgb,640,480,1920,G.QImage.Format_RGB888).copy()

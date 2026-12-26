@@ -7,9 +7,10 @@ OUT=G.parent/'out'
 Q=Path('/opt/r5/qemu-11.1.2')
 B=Q/'build'
 variant=sys.argv[1] if len(sys.argv)>1 else 'ring'
-native=variant=='v7'
-live=variant in ('v6','v7')
-portable=variant in ('v5','v6','v7')
+card=variant=='v8'
+native=variant in ('v7','v8')
+live=variant=='v6' or native
+portable=variant=='v5' or live
 if portable:variant='link'
 board='body' if variant in ('controllers','ports','link') else variant
 pci_board=board in ('vlink','station','pll','scu','engine','body')
@@ -22,6 +23,7 @@ dest=OUT/('qemu-r5-'+variant)
 if portable:dest=OUT/'qemu-r5-v5'
 if live:dest=OUT/'qemu-r5-v6'
 if native:dest=OUT/'qemu-r5-v7'
+if card:dest=OUT/'qemu-r5-v8'
 def compile():
     table=json.loads(sp.check_output(['ninja','-t','compdb','-x'],cwd=B))
     def command(target):
@@ -109,6 +111,7 @@ def compile():
         if variant=='link':cc+=['-DR5_TRANSPORT','-iquote',str(G.parent/'transport')]
         if live:cc+=['-DR5_LIVE','-iquote',str(G.parent/'v6')]
         if native:cc+=['-DR5_NATIVE_AE','-iquote',str(G.parent/'v7')]
+        if card:cc+=['-DR5_CARD','-iquote',str(G.parent/'v8')]
         sp.run(cc,cwd=B,check=True,stdout=sp.PIPE,stderr=sp.PIPE)
         if link.count(old)!=1:raise ValueError('link input')
         link[link.index(old)]=str(t/'virt-r5.o')

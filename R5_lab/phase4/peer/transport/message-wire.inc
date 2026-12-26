@@ -2,6 +2,9 @@
  * The simulated endpoint has only RAM and sideband pins. These are not
  * host PCI bindings. QEMU executes the guest's own DMA controller model.
  */
+#ifdef R5_CARD
+#include "limits8.h"
+#endif
 #include "message-peer.h"
 #include "system/address-spaces.h"
 typedef struct R5LinkEngine {
@@ -9,6 +12,9 @@ typedef struct R5LinkEngine {
     uint32_t latch;
     unsigned requests;
     MemoryRegion queue, pins;
+#ifdef R5_CARD
+    MemoryRegion yc,jpeg;
+#endif
     QEMUTimer *tick;
     unsigned scheduled[2];
     uint64_t write[8],read[8],fault;
@@ -127,7 +133,17 @@ static void r5_link_connect(VirtMachineState *vms,MemoryRegion *sysmem,PCIDevice
     R5LinkEngine *s=r5_link=g_new0(R5LinkEngine,1);
     memory_region_init_ram(&s->queue,OBJECT(ep),"r5-queue-ram",R5_LINK_RAM,&error_fatal);
     memory_region_add_subregion(vms->bus->address_space_mem,R5_LINK_BASE,&s->queue);
+#ifdef R5_CARD
+    memory_region_init_ram(&s->jpeg,OBJECT(ep),"r5-sdf-jpeg",2u*JPEG_BANK8,&error_fatal);
+    memory_region_add_subregion(vms->bus->address_space_mem,JPEG_BUS8,&s->jpeg);
+    /* PCI channel 4 reads the decoder surfaces in the remote domain. */
+    memory_region_init_ram(&s->yc,OBJECT(ep),"r5-sdf-yc",6u*0x4fb000,&error_fatal);
+    memory_region_add_subregion(vms->bus->address_space_mem,0x1e100000,&s->yc);
+#endif
     s->peer=(struct r5_peer){
+#ifdef R5_CARD
+        .yc=memory_region_get_ram_ptr(&s->yc),
+#endif
         .remote=memory_region_get_ram_ptr(&s->queue),.read_ap=r5_link_read,.post_ap=r5_link_post,
         .signal_ap=r5_link_signal,.ticket=r5_link_ticket,.log=r5_gfx->trace,
     };

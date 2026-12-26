@@ -67,6 +67,17 @@ class Source:
     def _decode(self,stop,kind,path):
         capture=None
         try:
+            if kind==1 and getattr(self.stream,'stills',False):
+                from v8.scene import preview,MAX_BYTES
+                if path.stat().st_size>MAX_BYTES:raise ValueError('输入图片文件过大')
+                with path.open('rb') as f:data=f.read(MAX_BYTES+1)
+                image=preview(data)
+                with self.lock:
+                    if stop.is_set() or self.closed:return
+                    self.stream.configure(kind=kind,epoch=self.epoch,rgb=image,original=data)
+                    self.count+=1
+                    self.last=time.monotonic()
+                return
             import cv2
             import numpy as np
             if stop.is_set():return

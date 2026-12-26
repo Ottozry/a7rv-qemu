@@ -121,6 +121,7 @@ class Camera:
         self.instance=instance
         self.factory=factory
         self.off_at=0.
+        self.drain_sd=False
         self.sync_at=0.
         self.committed=False
         self.commit_digest=None
@@ -180,7 +181,9 @@ class Camera:
         if self.profile in OS:board='ports'
         if self.profile in ENDPOINT:board='link'
         if self.profile=='v5':board='v5'
-        if self.firmware:board='v7' if self.instance.startswith(('v7_','q7_')) else 'v6'
+        if self.firmware:
+            board='v7' if self.instance.startswith(('v7_','q7_')) else 'v6'
+            if self.instance.startswith(('v8_','q8_')):board='v8'
         for f in (f'build/{self.profile}.cpio',f'build/{self.profile}.json',f'out/qemu-r5-{board}','launch.py'):
             if not (HERE/f).is_file():raise FileNotFoundError(f)
         for f in ('fs/nflasha3/vmlinux.bin','fs/nflasha3/av-cam.bin','fs/nflasha15/lib/appFw.so'):
@@ -194,6 +197,13 @@ class Camera:
             if self.firmware:
                 import json
                 (self.folder/'firmware.json').write_text(json.dumps(self.firmware.record()),encoding='ascii')
+                if board=='v8':
+                    import datetime
+                    minutes=int(datetime.datetime.now().astimezone().utcoffset().total_seconds()//60)
+                    (self.folder/'clock-zone').write_text(str(minutes),encoding='ascii')
+                    if getattr(self,'no_card',False):
+                        if not self.instance.startswith('q8_'):raise ValueError('需要独立的测试机身')
+                        (self.folder/'no-card').touch()
                 if getattr(self,'wake_body',None):
                     (self.folder/'wake-body').write_text(self.wake_body,encoding='ascii')
                 if getattr(self,'cp_off_control',False):
@@ -208,7 +218,7 @@ class Camera:
         with (self.folder/'launcher.log').open('wb') as log:
             if self.firmware:
                 from v6.stream import Stream
-                self.preview=Stream(self.folder,native=board=='v7')
+                self.preview=Stream(self.folder,native=board in ('v7','v8'),stills=board=='v8')
             self.proc=sp.Popen(cmd,cwd=ROOT,stdin=sp.PIPE if self.preview else sp.DEVNULL,
                                stdout=sp.PIPE if self.preview else log,stderr=log if self.preview else sp.STDOUT,
                                creationflags=getattr(sp,'CREATE_NO_WINDOW',0))
@@ -222,7 +232,11 @@ class Camera:
         return self.proc is not None and self.proc.poll() is None
     @property
     def ready(self):
-        return self.running and bool(self.code) and self.code!=CLEAR and not (
+        # A clear OSD is legitimate while DISP switches overlays. The
+        # independent image plane remains active and keys must still work.
+        playing=(self.armed and self.preview and self.instance.startswith(('q8_','v8_'))
+                 and self.screen in ('scr7102_0001','scr7102_0002','scr7102_0003'))
+        return self.running and bool(self.code) and (self.code!=CLEAR or bool(playing)) and not (
             self.stopping or self.shutting or self.fault)
     def read_lines(self,name):
         path=self.folder/name
@@ -238,6 +252,8 @@ class Camera:
         return [line.decode('utf8','replace').rstrip('\r') for line in a]
     def read_signals(self):
         for s in self.read_lines('power.tsv'):
+            if s.endswith('card failed'):
+                self.fault='存储卡同步失败，请查看 card-fault.log。已保留上次有效存档。'
             if s.endswith('cp7 failed'):
                 self.fault='原厂协处理器未就绪，本次未使用模型代答。详见 cp-fault.log。'
             if self.preview and (m:=re.search(r'power-save ([0-5])$',s)):self.power_save=int(m[1])
@@ -311,7 +327,10 @@ class Camera:
                 if m:=re.fullmatch(r'AP_PREFERENCE key=2cf0050 value=([0-5])',s):self.power_save=int(m[1])
             gate={'scr0132_0001':1,'scr0135_0001':2}.get(self.screen,0)
             if self.screen.startswith('scr7036_'):gate=3
-            self.preview.configure(gate=0 if self.guiding or self.shutting or self.off_at else gate)
+            if self.instance.startswith(('q8_','v8_')) and self.screen in ('scr7102_0001','scr7102_0002','scr7102_0003'):
+                gate=4
+            self.preview.configure(gate=0 if self.guiding or self.shutting or
+                                   (self.off_at and not self.drain_sd) else gate)
     def poll(self):
         """Return a new complete frame or None. Never substitute demo content."""
         if not self.proc:return
@@ -379,7 +398,7 @@ class Camera:
         import struct
         if self.profile!='v5' or not self.running or self.stopping:return False
         if op not in (1,2,3,4,5,6):return False
-        if self.off_at and op!=5:return False
+        if self.off_at and op not in (4,5):return False
         if not self.ready and op not in (4,5,6):return False
         if self.paused or (self.folder/'pause').exists():self.resume()
         path=self.folder/'controls.bin'
@@ -393,12 +412,24 @@ class Camera:
         self.guard(False)
         self.resume()
         self.wait_switch=self.screen in ('scr0203_0006','scr0203_0004')
+        self.drain_sd=self.instance.startswith(('v8_','q8_'))
         (self.folder/'off').touch()
-        if not self.shutting:self.event(4)
+        if not self.shutting and not self.drain_sd:self.event(4)
         self.off_at=time.monotonic()
     def poll_shutdown(self):
         now=time.monotonic()
         elapsed=now-self.off_at
+        if self.drain_sd:
+            # Keep the AP, still imager and Fsys alive until every preceding
+            # contact and the last snapshot have been acknowledged.
+            if (self.folder/'sd-synced').is_file():
+                self.drain_sd=False
+                self.off_at=now
+                if not self.shutting:self.event(4)
+            elif elapsed>120 or (self.folder/'save-failed').is_file():
+                self.save_error='存储卡同步未完成，请检查本次 power.tsv 和 card-fault.log。'
+                self.stop()
+            return
         if not self.sync_at and elapsed>=2.4 and (self.shutting or elapsed>=(60 if self.wait_switch else 9)):
             if not self.shutting:
                 self.power_warning='未观察到原厂关机画面，已单独同步设置。请在开机后复核。'
@@ -412,7 +443,7 @@ class Camera:
                 sig=commit.read_text('ascii')
                 if re.fullmatch('[a-f0-9]{64}',sig):self.commit_digest=sig
             except (OSError,ValueError):pass
-        if self.commit_digest:
+        if self.commit_digest and (not self.instance.startswith(('v8_','q8_')) or (self.folder/'sd-synced').exists()):
             self.committed=True
             self.stop()
         elif (self.folder/'save-failed').is_file() or (self.sync_at and now-self.sync_at>42):

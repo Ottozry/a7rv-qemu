@@ -1,0 +1,102 @@
+r5_261226_154146_5d951b
+
+[power.tsv]
+0.480	slot1 loaded 435600b43d12c1b045d3f0de2a291d02e8792ef95ec9abbdd96133131b9d511e
+0.505	loaded c390d835ad6322362d6b1173b32c2755ddcea77b44527aa1c7c96375c2dea32b
+6.125	cp7 RTOS initialized, ARM jobs ready
+46.193	slot1 draining
+52.665	slot1 saved 435600b43d12c1b045d3f0de2a291d02e8792ef95ec9abbdd96133131b9d511e photos=1
+52.913	slot1 synced
+56.600	saved 6b14fcf3fff612a14dc4dba3e8297d474bb844dbe6233ec3b72d4fee5f564128
+
+[events.tsv]
+29.85	open screen: scr0039_boot -> rep_boot
+30.36	open screen: rep_boot -> rep_shooting
+30.36	open screen: rep_shooting -> scr0132_0001
+37.27	open screen: scr0132_0001 -> rep_playback
+37.52	open screen: rep_playback -> rep_single_playback
+38.30	open screen: rep_single_playback -> scr7102_0001_still
+41.11	open screen: scr7102_0001_still -> scr7102_0001_still
+42.38	open screen: scr7102_0001_still -> rep_shooting
+42.38	open screen: rep_shooting -> scr0132_0001
+53.43	open screen: scr0132_0001 -> scr0039_shutdown
+53.69	open screen: scr0039_shutdown -> scr0039_boot
+55.72	open screen: scr0039_boot -> rep_boot
+55.97	open screen: rep_boot -> rep_shooting
+55.97	open screen: rep_shooting -> scr0132_0001
+
+[guest.log]
+R5_SD8 476 RTC read=2 2026-12-26 15:42 zone=480
+R5_SD8 476 RTC read=2 2026-12-26 15:42 zone=480
+R5_SD8 476 RTC read=2 2026-12-26 15:42 zone=480
+R5_SD8 476 RTC read=2 2026-12-26 15:42 zone=480
+R5_SD8 476 Fsys_Mount /nondev/rm3 0x300 drive=0x41 rc=0
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback ReadStillImage index=1
+R5_SD8 476 playback select media=0xffffffff uid=0x41020005 caller=0xa118640 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 ARW view source=A:/DCIM/100MSDCF/DSC00002.ARW offset=10752 bytes=214487 rc=0
+R5_SD8 476 ARW view playback A:/DCIM/100MSDCF/DSC00002.ARW rc=0
+R5_SD8 476 playback read returns 0
+R5_SD8 476 playback select media=0xffffffff uid=0x41020005 caller=0xa11ad34 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback ReadStillImage index=0
+R5_SD8 476 playback select media=0xffffffff uid=0x41020005 caller=0xa118640 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 ARW view playback A:/DCIM/100MSDCF/DSC00002.ARW rc=0
+R5_SD8 476 playback read returns 0
+R5_SD8 476 playback select media=0xffffffff uid=0x41020005 caller=0xa11ad34 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback ReadStillImage index=0
+R5_SD8 476 playback select media=0xffffffff uid=0x41020005 caller=0xa118640 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 ARW view playback A:/DCIM/100MSDCF/DSC00002.ARW rc=0
+R5_SD8 476 playback read returns 0
+R5_SD8 476 playback select media=0xffffffff uid=0x41020005 caller=0xa11ad34 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020005 caller=0x3579f94 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020001 caller=0x3579f94 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=A:/DCIM/100MSDCF/DSC00001.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020001 caller=0x3579f94 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=A:/DCIM/100MSDCF/DSC00001.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020001 caller=0x3579f94 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=A:/DCIM/100MSDCF/DSC00001.ARW
+R5_SD8 476 playback ReadStillImage index=0
+R5_SD8 476 playback select media=0xffffffff uid=0x41020001 caller=0xa118640 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=A:/DCIM/100MSDCF/DSC00001.ARW
+R5_SD8 476 playback read returns 0
+R5_SD8 476 playback select media=0xffffffff uid=0x41020001 caller=0xa11ad34 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=A:/DCIM/100MSDCF/DSC00001.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020001 caller=0x3579f94 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=A:/DCIM/100MSDCF/DSC00001.ARW
+R5_SD8 476 snapshot bytes=250720256 reason=1 rc=0
+R5_SD8 476 Fsys_Mount /nondev/rm3 0x300 drive=0 rc=0x80000021
+
+[dial.log]
+AP8 capture_inhibit=1
+AP8 read_still_result=0
+AP8 capture_inhibit=0
+AP8 capture_inhibit=1
+AP8 read_still_result=0
+AP8 read_still_result=0
+AP8 read_still_result=0
+AP8 capture_inhibit=0
+AP8 capture_inhibit=1
+AP8 capture_inhibit=0
+
+[gpe.log]
+SD8_POOL op=20 unit=40c opt=10017 rc=1 handle=8412 bytes=5222400
+SD8_JPEG input=8412 output=8406 n=214487 dma=1048576 wh=4380654 route=805661d0
+SD8_POOL op=20 unit=40c opt=10032 rc=1 handle=8413 bytes=5222400
+SD8_JPEG input=8413 output=8408 n=214487 dma=1048576 wh=4380654 route=805661d2
+SD8_JPEG_DONE output=8406 seq=1 crc=b0204e7f err=0
+SD8_JPEG_DONE output=8408 seq=2 crc=b0204e7f err=0
+SD8_VDF handle=8406 seq=1 image=b0204e7f status=0
+SD8_REPLAY seq=1 handle=8406 image=b0204e7f serial=21 layout=1 visible=1
+SD8_POOL op=20 unit=40d opt=10078 rc=1 handle=8414 bytes=81788928
+SD8_JPEG input=8414 output=840a n=4609483 dma=5242880 wh=18c02520 route=805661cd
+SD8_JPEG_DONE output=840a seq=3 crc=44026c9a err=0
+SD8_VDF handle=840a seq=3 image=44026c9a status=0
+SD8_REPLAY seq=3 handle=840a image=44026c9a serial=23 layout=1 visible=1
+LINK_DECLINED n=1767 dst=9004015e src=803061d0 rc=-6
+LINK_DMA_SUM w0=2813 r0=748 r4=2 w5=113 fault=0
+IM_SUM sent=9 ack=9 ap_read=6 fail=0 frames=273 commits=101 params=43 turns=0 drops=0 warnings=0 pending=0
+LINK_SUM accepted=2065 handled=1668 unmodeled=397 done=748 negative=0 bells=2813 irq=2016/0 presents=101 stopped=0

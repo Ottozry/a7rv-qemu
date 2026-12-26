@@ -10,3 +10,6 @@
 
 *.webm binary
 *.tsv -text
+
+*.JPG binary
+R5_lab/phase4/peer/v6/imager-state.h -text

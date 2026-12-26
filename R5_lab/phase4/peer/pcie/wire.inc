@@ -2,6 +2,9 @@
  * AP-only harness for ILCE-7RM5. All three devices live in QEMU.
  * No VFIO, real PCI bridge, host image or persistent flash storage.
  * Models in reference/a372.../pci are separately pinned A7C II sources. */
+#ifdef R5_CARD
+#include "limits8.h"
+#endif
 #include "hw/pci/pci_bridge.h"
 static GICState *r5_dma_gic;
 static PCIDevice *r5_record_peer;
@@ -166,7 +169,13 @@ static void r5_pcie_wire(VirtMachineState *vms, MemoryRegion *sysmem)
                                0x154375,&error_fatal);
         memcpy(memory_region_get_ram_ptr(record),data+0xef000,0x154375);
         memory_region_add_subregion(vms->bus->address_space_mem,0x404000000ULL,record);
+#ifdef R5_CARD
+        /* One complete compressed SDF lease. The backup ROM and
+           LIRO readback remain independently bounded at their own sizes. */
+        qdev_prop_set_uint64(dma,"max-bytes",JPEG_CAP8);
+#else
         qdev_prop_set_uint64(dma,"max-bytes",0x154375);
+#endif
         if(pci_get_long(ep->used+0xe0)||pci_get_long(ep->w1cmask+0xe0)||
            pci_get_long(ep->config+0xe0)) {
             error_report("R5 diagnostic status slot not vacant");

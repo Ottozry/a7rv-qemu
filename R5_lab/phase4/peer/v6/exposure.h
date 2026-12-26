@@ -151,7 +151,12 @@ static void sensor_input(void)
     uint32_t stamp=__atomic_load_n(s,__ATOMIC_ACQUIRE);
     if(!stamp || stamp&1 || stamp==lv.rx)return;
     uint32_t h[8];memcpy(h,s,sizeof(h));
-    if(h[1]>4||h[3]>1||h[4]>25||h[6]>3||(h[7]&&h[7]!=LC_BYTES))return;
+#ifdef R5_CARD
+    const unsigned last_gate=4; /* AP single-photo replay */
+#else
+    const unsigned last_gate=3;
+#endif
+    if(h[1]>4||h[3]>1||h[4]>25||h[6]>last_gate||(h[7]&&h[7]!=LC_BYTES))return;
     if(h[7])memcpy(lv.raw,lv.mem+0x100000,LC_BYTES);
     __atomic_thread_fence(__ATOMIC_ACQUIRE);
     if(__atomic_load_n(s,__ATOMIC_ACQUIRE)!=stamp){

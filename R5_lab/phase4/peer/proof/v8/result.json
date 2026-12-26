@@ -1,0 +1,299 @@
+{
+  "firmware": {
+    "key": "stock",
+    "sha256": "5eeab473ef2aa9270034006a4e3d1fdbcf85d515ffb0a567529ebb34e20c9092",
+    "ap": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
+    "kernel": "bdb129ad6806e3e33f1a1b9c094c0c97c4940bdea7aa9c09cef18f02e4012e66",
+    "cp": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+    "cpImg": "3b1ecf5bd0ee8359eb9c592a2802967b8f3427b89e1715fb286c82cb8071b098",
+    "version": "0.8"
+  },
+  "sizes": {
+    "test": "LMS",
+    "source": {
+      "size": 955973,
+      "sha256": "e65e2de6c37e2938ed8ffb4ae21aad3536e86113cc9b25c93fb217043a46fea5",
+      "crc": 2909379937
+    },
+    "periods": [
+      24,
+      12,
+      8
+    ],
+    "original_bars": [
+      175,
+      175,
+      175
+    ],
+    "sensor": {
+      "crc": 1114022150,
+      "sha256": "1d2b484df7db0ae447a85cc820c7c254821dce539750775364935d228b704fe8",
+      "size": 921600
+    },
+    "files": [
+      {
+        "selection": "L",
+        "size": [
+          9504,
+          6336
+        ],
+        "file": "/DCIM/100MSDCF/DSC00001.JPG",
+        "bytes": 3898669,
+        "sha256": "afd5cfb1602eabbd715f6b9f3f56d3bdae2c70303c5e97552b3b191722ab70f8",
+        "rgb_max_error": 3,
+        "bars": [
+          176.25,
+          176.65,
+          175.3
+        ],
+        "preview_bars": [
+          2.79,
+          -0.01,
+          -0.0
+        ],
+        "quality": 88
+      },
+      {
+        "selection": "M",
+        "size": [
+          6240,
+          4160
+        ],
+        "file": "/DCIM/100MSDCF/DSC00002.JPG",
+        "bytes": 2254539,
+        "sha256": "0da98992965893492955bf78c4a85789451b3a1fb7787cec3701b064719ef119",
+        "rgb_max_error": 3,
+        "bars": [
+          176.13,
+          169.87,
+          150.05
+        ],
+        "preview_bars": [
+          2.81,
+          -0.02,
+          0.02
+        ],
+        "quality": 92
+      },
+      {
+        "selection": "S",
+        "size": [
+          4752,
+          3168
+        ],
+        "file": "/DCIM/100MSDCF/DSC00003.JPG",
+        "bytes": 1471352,
+        "sha256": "56228e72610782a245e7b83b91e35f26759b28240e91aba46e02dcc3fa5eb5fa",
+        "rgb_max_error": 3,
+        "bars": [
+          176.33,
+          175.04,
+          101.95
+        ],
+        "preview_bars": [
+          2.79,
+          0.02,
+          -0.01
+        ],
+        "quality": 92
+      }
+    ]
+  },
+  "lms_playback": {
+    "body": "q8_5eeab473_33eaacef",
+    "capture": "r5_261226_152140_e5b811",
+    "reboot": "r5_261226_152954_7dd7c3",
+    "digest": "709489a574fa4fa5e4ac7a8efd792253bcb8f1a8f0715946825166abc9116b61",
+    "pages": [
+      {
+        "file": "/DCIM/100MSDCF/DSC00003.JPG",
+        "source": "JPEG",
+        "bytes": 1471352,
+        "sha256": "56228e72610782a245e7b83b91e35f26759b28240e91aba46e02dcc3fa5eb5fa",
+        "size": [
+          4752,
+          3168
+        ],
+        "job": 1,
+        "handle": "0x8406",
+        "panel_crc": "dde7904d",
+        "lcd_crc": "52156fa8",
+        "screen": "scr7102_0001",
+        "frame": "03.png"
+      },
+      {
+        "file": "/DCIM/100MSDCF/DSC00002.JPG",
+        "source": "JPEG",
+        "bytes": 2254539,
+        "sha256": "0da98992965893492955bf78c4a85789451b3a1fb7787cec3701b064719ef119",
+        "size": [
+          6240,
+          4160
+        ],
+        "job": 3,
+        "handle": "0x840a",
+        "panel_crc": "d322764d",
+        "lcd_crc": "9bf18ed0",
+        "screen": "scr7102_0001",
+        "frame": "05.png"
+      },
+      {
+        "file": "/DCIM/100MSDCF/DSC00001.JPG",
+        "source": "JPEG",
+        "bytes": 3898669,
+        "sha256": "afd5cfb1602eabbd715f6b9f3f56d3bdae2c70303c5e97552b3b191722ab70f8",
+        "size": [
+          9504,
+          6336
+        ],
+        "job": 4,
+        "handle": "0x840c",
+        "panel_crc": "9c55ad13",
+        "lcd_crc": "03737b4b",
+        "screen": "scr7102_0001",
+        "frame": "07.png"
+      }
+    ],
+    "other_declines": []
+  },
+  "raw": {
+    "files": [
+      {
+        "session": "r5_261226_153301_517853",
+        "mode": "RAW + JPEG",
+        "file": "/DCIM/100MSDCF/DSC00001.ARW",
+        "arw": {
+          "size": 122644480,
+          "sha256": "f29f46d7f32ac44c4c9bbead7c0912f5a9e86ed4dc26dd66e3472e154e1eca84",
+          "crc": 1332164624
+        },
+        "preview": {
+          "size": 214511,
+          "sha256": "b6171c78714e91d93946bcf2714c33b4671c098a5da9c0b260e1edf0df1d5f3f",
+          "crc": 4278117717
+        },
+        "crop": [
+          9504,
+          6336
+        ],
+        "raw": [
+          9600,
+          6376
+        ],
+        "effective_rggb14": {
+          "size": 120434688,
+          "sha256": "2fef8e51ef107efb38c279921a9409c39646b3fb4cea8c72c2149d65ac994816",
+          "crc": 3324072317
+        },
+        "half_size": [
+          3188,
+          4784,
+          3
+        ],
+        "developed": {
+          "size": 45754176,
+          "sha256": "b7e80864761c518a110fb13afe46d37fafd32ae02241fd1bd7fce9af06a1d085",
+          "crc": 945349421
+        },
+        "jpeg": {
+          "size": 4609483,
+          "sha256": "92b13ffb6d49a3575b41b496486aa84c897b9a716d1de569289710f075e584e8",
+          "crc": 2310718971
+        }
+      },
+      {
+        "session": "r5_261226_154032_059f87",
+        "mode": "RAW",
+        "file": "/DCIM/100MSDCF/DSC00002.ARW",
+        "arw": {
+          "size": 122644480,
+          "sha256": "1f7835ed8663a916ebe56c4389de3b6fe1db6ea89acdcc8f8278a30ea0251581",
+          "crc": 1782172398
+        },
+        "preview": {
+          "size": 214487,
+          "sha256": "ce8dd84f667fd335fb1bf5cff93b166a861c88d94b4958717d97ac8da30f9d96",
+          "crc": 109562531
+        },
+        "crop": [
+          9504,
+          6336
+        ],
+        "raw": [
+          9600,
+          6376
+        ],
+        "effective_rggb14": {
+          "size": 120434688,
+          "sha256": "2fef8e51ef107efb38c279921a9409c39646b3fb4cea8c72c2149d65ac994816",
+          "crc": 3324072317
+        },
+        "half_size": [
+          3188,
+          4784,
+          3
+        ],
+        "developed": {
+          "size": 45754176,
+          "sha256": "b7e80864761c518a110fb13afe46d37fafd32ae02241fd1bd7fce9af06a1d085",
+          "crc": 945349421
+        },
+        "off_seconds": {
+          "drain": 42.974,
+          "commit": 54.161,
+          "synced": 58.318,
+          "shutdown": 58.84
+        }
+      }
+    ],
+    "rawpy": "0.25.1",
+    "libraw": [
+      0,
+      21,
+      4
+    ]
+  },
+  "raw_playback": {
+    "body": "q8_5eeab473_84e63cfb",
+    "capture": "r5_261226_154032_059f87",
+    "reboot": "r5_261226_154146_5d951b",
+    "digest": "435600b43d12c1b045d3f0de2a291d02e8792ef95ec9abbdd96133131b9d511e",
+    "pages": [
+      {
+        "file": "/DCIM/100MSDCF/DSC00002.ARW",
+        "source": "ARW IFD0",
+        "bytes": 214487,
+        "sha256": "ce8dd84f667fd335fb1bf5cff93b166a861c88d94b4958717d97ac8da30f9d96",
+        "size": [
+          1620,
+          1080
+        ],
+        "job": 1,
+        "handle": "0x8406",
+        "panel_crc": "b0204e7f",
+        "lcd_crc": "1080ca0c",
+        "screen": "scr7102_0001",
+        "frame": "play-2.png"
+      },
+      {
+        "file": "/DCIM/100MSDCF/DSC00001.JPG",
+        "source": "JPEG",
+        "bytes": 4609483,
+        "sha256": "92b13ffb6d49a3575b41b496486aa84c897b9a716d1de569289710f075e584e8",
+        "size": [
+          9504,
+          6336
+        ],
+        "job": 3,
+        "handle": "0x840a",
+        "panel_crc": "44026c9a",
+        "lcd_crc": "6e82a2b9",
+        "screen": "scr7102_0001",
+        "frame": "play-1.png"
+      }
+    ],
+    "other_declines": [
+      "LINK_DECLINED n=1767 dst=9004015e src=803061d0 rc=-6"
+    ]
+  }
+}

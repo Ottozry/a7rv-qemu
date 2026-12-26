@@ -24,6 +24,13 @@ typedef uint8_t u8;
 #error This host interface requires little-endian scalar fields
 #endif
 _Static_assert(sizeof(struct r5_msg)==32,"4.00 pcie-if queue");
+_Static_assert(R5_LINK_PAYLOAD+R5_RING_SIZE*R5_LINK_SLOT<=R5_LANE_SIZE,"reply ring fits");
+_Static_assert(sizeof(((struct response*)0)->w)<=R5_TX_CAPACITY,"reply payload fits");
+#ifdef R5_CARD
+_Static_assert(R5_HIST8+R5_TX_CAPACITY<=R5_LANE_SIZE,"one DISP notification per lane");
+#else
+_Static_assert(R5_TX_CAPACITY<=R5_LINK_SLOT,"slot capacity");
+#endif
 enum { R5_AP_DONE=0x1ce8, R5_AP_INPUT=0x3ce8, R5_AP_RX=0x2000 };
 static struct r5_reader record_owner;
 #ifdef R5_LIVE
@@ -101,6 +108,9 @@ static void classify(struct r5_peer *p,const struct r5_msg *m,uint32_t op,unsign
         struct r5_traffic *v=&p->traffic[i];
         if(i==p->classes){
             *v=(struct r5_traffic){m->destination,src,op,m->size,action,0,0};
+#ifdef R5_CARD_TRACE
+            if(!action)fprintf(p->log,"SD8_UNHANDLED dst=%x src=%x op=%x len=%u\n",m->destination,src,op,m->size);
+#endif
             p->classes++;
         }
         if(v->destination==m->destination && v->source==src && v->code==op &&
@@ -124,6 +134,31 @@ static int answer(struct r5_peer *p,unsigned lane,const struct r5_msg *m,struct 
 #ifdef R5_LIVE
     rc=cp_accept(p,m,data,op,rc,reply);
 #endif
+#ifdef R5_CARD
+    if(!rc && m->destination==ADF_QUEUE)
+        rc=vdf_request8(p,lane,m,data,reply);
+    if(!rc && m->destination==SDF_QUEUE8)
+        rc=sdf_request8(p,lane,m,data,reply);
+    if(m->destination==POOL_QUEUE && m->size==40 && op==0x20 && get32(data+4)==0x50b3f){
+        unsigned count=0;
+        for(unsigned i=0;i<POOL_COUNT;i++)if(pool_layout[i].unit==0x50b3f&&slots[i].live)count++;
+        fprintf(p->log,"SD8_LEASE id=%x live=%u\n",reply->w[3],count);
+    }
+    if(rc<0 && m->destination==CAP_CTL && m->size==24)
+        fprintf(p->log,"SD8_CONTROL op=%x rc=%d\n",get32(data+4),rc);
+    if(m->destination==POOL_QUEUE && m->size==40 && (int16_t)(reply->w[0]>>16))
+        fprintf(p->log,"SD8_DMM_FAILED op=%x unit=%x handle=%x result=%x\n",op,get32(data+4),get32(data+8),reply->w[0]);
+    if(m->destination==POOL_QUEUE && m->size==40 && (rc<0 ||
+       (op==0x20 && (m->source&0xfffff000u)==0x82836000u)))
+        fprintf(p->log,"SD8_POOL op=%x unit=%x opt=%x rc=%d handle=%x bytes=%u\n",
+             op,get32(data+4),get32(data+20),rc,reply->w[3],reply->w[8]);
+#ifdef R5_CARD_TRACE
+    if(m->destination==ADF_QUEUE && sdf8_next && m->size>=40)
+        fprintf(p->log,"SD8_VIEW op=%x size=%u %x %x %x %x %x %x %x %x\n",op,m->size,
+            get32(data+8),get32(data+12),get32(data+16),get32(data+20),
+            get32(data+24),get32(data+28),get32(data+32),get32(data+36));
+#endif
+#endif
     p->presents=r5_panel.presents;
     if(rc==1 && m->destination==CP_BACKUP_Q && reply->n==40 && reply->op==0x30){
         unsigned phase=reply->w[8],ticket=p->ticket();
@@ -132,6 +167,19 @@ static int answer(struct r5_peer *p,unsigned lane,const struct r5_msg *m,struct 
         fprintf(p->log,"LINK_SNAPSHOT phase=%u ticket=%x status=%d\n",phase,ticket,(int32_t)reply->w[1]);
     }
     classify(p,m,op,rc>0?(reply->n?2:1):0);
+#ifdef R5_CARD_TRACE
+    if(rc==0 && m->size>=32 && m->size<=384 && get32(data)==m->source && get32(data+12)==24){
+        fprintf(p->log,"SD8_FLOW dst=%x src=%x words=",m->destination,m->source);
+        for(unsigned j=0;j+4<=m->size;j+=4)fprintf(p->log,"%x,",get32(data+j));
+        fputc('\n',p->log);
+    }
+    if(rc<0 && (m->destination==ADF_QUEUE||m->destination==HDMI_QUEUE) && m->size>=10)
+        fprintf(p->log,"SD8_DISPLAY code=%x size=%u type=%x select=%x,%x\n",
+            op,m->size,get32(data+4),data[8],data[9]);
+    if(m->destination==POOL_QUEUE && m->size==40 && (op!=0x2a || get32(data+8)!=PANEL_ID))
+        fprintf(p->log,"SD8_DMM op=%x unit=%x id=%x opt=%x handler=%d response=%x len=%u\n",
+            op,get32(data+4),get32(data+8),get32(data+20),rc,reply->w[0],reply->n);
+#endif
     if(rc>0){
         p->handled++;
         if(p->handled<=200 || m->destination==IDLE_QUEUE ||
@@ -154,6 +202,12 @@ static int post_response(struct r5_peer *p,unsigned lane,const struct r5_msg *ms
     if(q->pending>=R5_RING_SIZE-1||reply->n>sizeof(reply->w)||!reply->n||
        (msg->source&0x70000000u)||!(msg->source&0x7fffu))return malformed(p,lane,21);
     unsigned off=R5_LINK_PAYLOAD+index*R5_LINK_SLOT;
+#ifdef R5_CARD
+    if(reply->n>R5_LINK_SLOT){
+        if(reply->op!=0x210c)return malformed(p,lane,23);
+        off=R5_HIST8;
+    }
+#endif
     struct r5_tx *r=&q->tx[index];
     r->msg=(struct r5_msg){addr+off,reply->n,msg->source,msg->destination,1,0};
     memcpy(r->payload,reply->w,reply->n);
@@ -168,6 +222,58 @@ static int post_response(struct r5_peer *p,unsigned lane,const struct r5_msg *ms
 }
 
 #ifdef R5_LIVE
+#ifdef R5_CARD
+static void sdf_tick8(struct r5_peer *p){
+    for(unsigned lane=0;lane<4;lane++){
+        struct r5_queue *q=&p->queue[lane];
+        if(!hist8[lane].source||q->pending>=R5_RING_SIZE-2)continue;
+        unsigned busy=0;
+        for(unsigned i=q->cp_free;i!=q->cp_write;i=next_slot(i))
+            if(q->tx[i].msg.size>R5_LINK_SLOT)busy=1;
+        if(busy)continue;
+        struct response reply={0};
+        histogram8(&reply);
+        if(post_response(p,lane,hist8+lane,&reply))return;
+        hist8[lane].source=0;
+        p->raised[lane/2]++;
+        p->signal_ap(lane/2);
+    }
+    for(unsigned i=0;i<4;i++){
+        struct sdf8_job *t=transforms8+i;
+        if(!t->issued||p->queue[t->lane].pending>=R5_RING_SIZE-2)continue;
+        struct response reply={0};
+        struct plane8 *a=plane8(t->output);
+        unsigned err=!a||a->seq!=t->seq;
+        if(!err)yc_store8(p,a,t->wh,t->xy);
+        sdf_response8(&reply,3,1,err,t->cookie);
+        if(post_response(p,t->lane,&t->origin,&reply))return;
+        t->issued=0;
+        p->raised[t->lane/2]++;
+        p->signal_ap(t->lane/2);
+    }
+    for(unsigned i=0;i<2;i++){
+        struct sdf8_job *j=&sdf8[i];
+        uint32_t *q=sdf_stat8(i);
+        if(!j->issued || __atomic_load_n(q+1,__ATOMIC_ACQUIRE)!=j->seq ||
+           p->queue[j->lane].pending>=R5_RING_SIZE-2)continue;
+        uint32_t crc=crc32(0,sdf_mem8(i)+JPEG_CAP8,LC_BYTES);
+        struct plane8 *plane=plane8(j->output);
+        unsigned err=q[4] || q[5]!=crc || !plane;
+        if(!err){
+            plane->handle=j->output;plane->seq=j->seq;plane->crc=crc;
+            memcpy(plane->rgb,sdf_mem8(i)+JPEG_CAP8,LC_BYTES);
+            yc_store8(p,plane,j->wh,j->xy);
+        }
+        fprintf(p->log,"SD8_JPEG_DONE output=%x seq=%u crc=%x err=%u\n",j->output,j->seq,crc,err);
+        struct response r={0};
+        sdf_response8(&r,5,1,err,j->cookie);
+        if(post_response(p,j->lane,&j->origin,&r))return;
+        j->issued=0;
+        p->raised[j->lane/2]++;
+        p->signal_ap(j->lane/2);
+    }
+}
+#endif
 #include "imager-tick.h"
 #endif
 static int consume(struct r5_peer *p,unsigned lane)

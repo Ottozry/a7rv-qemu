@@ -13,6 +13,10 @@ static struct imager {
     uint32_t settings[11],focus_y;
 } cp;
 #include "exposure.h"
+#ifdef R5_CARD
+static uint8_t *card_port;
+void r5_card_attach(uint8_t *buf){card_port=buf;}
+#endif
 #include "sensor.h"
 /* AP mp_distributor, message 0x9088076b. Consume a complete, bounded set
  * of the three exposure controls, not a copy of the entire display list.
@@ -94,6 +98,13 @@ static int cp_accept(struct r5_peer *p,const struct r5_msg *m,const uint8_t *dat
         if(++lv.params<201)fprintf(p->log,"IM_SETTING n=%u op=%x value=%x y=%u\n",
                    lv.params,op>>16,cp.settings[i],i==2?cp.focus_y:0);
         cp.armed=1;
+#ifdef R5_CARD
+        if(registers[i].id==0x402d){
+            /* +3566a38..+3566a54 waits for a 12-byte reply. */
+            memcpy(pipeline8.area,data+8,16);
+            return mode_completed8(reply,data,op);
+        }
+#endif
         reply->n=0;reply->op=op>>16;
         return 1;
     }

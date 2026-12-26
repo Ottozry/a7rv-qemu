@@ -24,6 +24,7 @@ def send(fd,data):
         buf=buf[n:]
 
 class ImagingPower(BodyPower):
+    max_gate=3
     native_widgets=False
     def __init__(self,path,output):
         super().__init__(path)
@@ -35,7 +36,7 @@ class ImagingPower(BodyPower):
         with os.fdopen(os.memfd_create('r5-private-cmos'),'r+b') as f:
             f.truncate(0x400000)
             self.video=mmap.mmap(f.fileno(),0x400000)
-            self.board_fds={'R5_VIEW_FD':f.fileno()}
+            self.board_fds=dict(getattr(self,'board_fds',{}),R5_VIEW_FD=f.fileno())
             if not self.native_widgets:
                 glyphs=(self.path/'lcd.font').read_bytes()
                 if len(glyphs)!=128*18*32:raise ValueError('unexpected MP font size')
@@ -98,8 +99,11 @@ class ImagingPower(BodyPower):
         while not self.finished.is_set():
             packet=self._read(32)
             magic,kind,epoch,crop,iso,options,gate,count=struct.unpack('<8I',packet)
+            if magic!=0x36523549 and hasattr(self,'upload_original'):
+                self.upload_original(packet)
+                continue
             if (magic!=0x36523549 or kind>4 or crop>1 or iso>25 or options>15 or
-                    gate>3 or count not in (0,N)):raise ValueError('invalid sensor packet')
+                    gate>self.max_gate or count not in (0,N)):raise ValueError('invalid sensor packet')
             raw=self._read(count)
             self.lcd_rx+=1
             seq=(2*self.lcd_rx)&0xffffffff

@@ -260,6 +260,9 @@ static unsigned overlay_panel(void)
         if(t&15)alpha_pixel(sensor.rgb+3*i,17*(t>>12),17*((t>>8)&15),
                             17*((t>>4)&15),17*(t&15));
     }
+#ifdef R5_CARD
+    if(lv.gate==4)return 0;
+#endif
     if(!(lv.options&1))return 0;
 #ifdef R5_NATIVE_AE
     return r5_blit_widgets();
@@ -284,11 +287,25 @@ static unsigned overlay_panel(void)
     return lv.mp;
 #endif
 }
+#ifdef R5_CARD
+#include "shot.h"
+#endif
 static void sensor_frame(struct r5_peer *p)
 {
-    if(!lv.mem||!lv.initialized||!lv.visible||!lv.valid||!lv.gate||lv.source==4)return;
-    sample_sensor();
+#ifdef R5_CARD
+    r5_shot_gate();
+    if(lv.gate==4){
+        if(!lv.mem||!lv.initialized||!lv.visible||!r5_replay(p))return;
+    }else
+#endif
+    {
+        if(!lv.mem||!lv.initialized||!lv.visible||!lv.valid||!lv.gate||lv.source==4)return;
+        sample_sensor();
+    }
     uint32_t crc=crc32(0,sensor.rgb,LC_BYTES);
+#ifdef R5_CARD
+    r5_expose(p,crc);
+#endif
     unsigned mp=overlay_panel();
     uint32_t *h=(uint32_t *)lv.mem;
     unsigned k=++cp.frames;

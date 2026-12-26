@@ -19,9 +19,15 @@ static int snapshot_request(struct response *r,u32 task,u32 src,const u8 *p,u32 
     r->w[1]=(u32)-19;
     return 1;
 }
+#ifdef R5_CARD
+#include "mode.h"
+#endif
 static int imager_request(struct response *r,u32 task,u32 src,const u8 *p,u32 len){
     if(!task||!p||len<4)return 0;
     u32 head=get32(p),op=head>>16;
+#ifdef R5_CARD
+    if(src==IMAGE_CLIENT)return mode_register8(r,p,len,head);
+#endif
     /* 7RM5 libObj calls the same function at 0xea6e8 and 0xeaa1c.
        Only the first byte and the 16-bit opcode are initialized. */
     int supported=op==0x3007;

@@ -34,6 +34,27 @@ static void r5_body_store(MemoryRegion *sysmem, Object *owner)
         exit(1);
     }
     r5_imaging_attach(bridge);
+#ifdef R5_CARD
+#include "limits8.h"
+    const char *port=g_getenv("R5_CARD_FD");
+    int media=port?atoi(port):-1;
+    if(media<3 || fstat(media,&st) || st.st_size!=CARD_PORT8 ||
+       !S_ISREG(st.st_mode) || st.st_nlink){
+        error_report("missing virtual media port");
+        exit(1);
+    }
+    /* Only the first 8 MiB are guest-visible. Two private decode buffers
+       follow in the host mapping. */
+    void *card=mmap(NULL,CARD_PORT8,PROT_READ|PROT_WRITE,MAP_SHARED,media,0);
+    if(card==MAP_FAILED){
+        error_report("virtual media port unavailable");
+        exit(1);
+    }
+    MemoryRegion *port_ram=g_new0(MemoryRegion,1);
+    memory_region_init_ram_ptr(port_ram,owner,"r5-media-port",0x800000,card);
+    memory_region_add_subregion_overlap(sysmem,UINT64_C(0x5e1000000),port_ram,4);
+    r5_card_attach(card);
+#endif
 #endif
     memory_region_add_subregion_overlap(sysmem, UINT64_C(0x5e0000000), mr, 4);
 }

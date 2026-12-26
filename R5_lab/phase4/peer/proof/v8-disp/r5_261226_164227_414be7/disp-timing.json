@@ -1,0 +1,178 @@
+[
+  {
+    "step": 0,
+    "key": "u",
+    "screen": "scr7102_0001",
+    "page": 0.156,
+    "lcd": 0.156,
+    "blank_samples": 0,
+    "layer": 2110896454,
+    "photo": 3923122374,
+    "output": 3595075588
+  },
+  {
+    "step": 1,
+    "key": "l",
+    "screen": "scr7102_0001",
+    "page": null,
+    "lcd": 0.703,
+    "blank_samples": 0,
+    "layer": 2454106753,
+    "photo": 4052860307,
+    "output": 3032204857
+  },
+  {
+    "step": 2,
+    "key": "r",
+    "screen": "scr7102_0001",
+    "page": null,
+    "lcd": 0.531,
+    "blank_samples": 0,
+    "layer": 2889886542,
+    "photo": 3923122374,
+    "output": 842115900
+  },
+  {
+    "step": 3,
+    "key": "u",
+    "screen": "scr7102_0003",
+    "page": 0.906,
+    "lcd": 2.031,
+    "blank_samples": 0,
+    "layer": 4173987939,
+    "photo": 3104392351,
+    "output": 81483586
+  },
+  {
+    "step": 4,
+    "key": "r",
+    "screen": "scr7102_0003",
+    "page": null,
+    "lcd": 0.765,
+    "blank_samples": 0,
+    "layer": 3949780573,
+    "photo": 372108118,
+    "output": 3441304423
+  },
+  {
+    "step": 5,
+    "key": "u",
+    "screen": "scr7102_0002",
+    "page": 1.031,
+    "lcd": 1.281,
+    "blank_samples": 0,
+    "layer": 2110896454,
+    "photo": 3036762699,
+    "output": 3773748244
+  },
+  {
+    "step": 6,
+    "key": "l",
+    "screen": "scr7102_0002",
+    "page": null,
+    "lcd": 0.578,
+    "blank_samples": 0,
+    "layer": 2110896454,
+    "photo": 3923122374,
+    "output": 3595075588
+  },
+  {
+    "step": 7,
+    "key": "l",
+    "screen": "scr7102_0002",
+    "page": null,
+    "lcd": 0.547,
+    "blank_samples": 0,
+    "layer": 2110896454,
+    "photo": 4052860307,
+    "output": 52664196
+  },
+  {
+    "step": 8,
+    "key": "r",
+    "screen": "scr7102_0002",
+    "page": null,
+    "lcd": 0.516,
+    "blank_samples": 0,
+    "layer": 2110896454,
+    "photo": 3923122374,
+    "output": 3595075588
+  },
+  {
+    "step": 9,
+    "key": "r",
+    "screen": "scr7102_0002",
+    "page": null,
+    "lcd": 0.531,
+    "blank_samples": 0,
+    "layer": 2110896454,
+    "photo": 3036762699,
+    "output": 3773748244
+  },
+  {
+    "step": 10,
+    "key": "u",
+    "screen": "scr7102_0001",
+    "page": 0.062,
+    "lcd": 0.172,
+    "blank_samples": 0,
+    "layer": 1631573826,
+    "photo": 3036762699,
+    "output": 1661539140
+  },
+  {
+    "step": 11,
+    "key": "u",
+    "screen": "scr7102_0003",
+    "page": 0.797,
+    "lcd": 1.563,
+    "blank_samples": 0,
+    "layer": 495018322,
+    "photo": 372108118,
+    "output": 3864592798
+  },
+  {
+    "step": 12,
+    "key": "u",
+    "screen": "scr7102_0002",
+    "page": 0.828,
+    "lcd": 0.828,
+    "blank_samples": 0,
+    "layer": 3949780573,
+    "photo": 3036762699,
+    "output": 857550238
+  },
+  {
+    "step": 13,
+    "key": "l",
+    "screen": "scr7102_0002",
+    "page": null,
+    "lcd": 0.688,
+    "blank_samples": 0,
+    "layer": 2110896454,
+    "photo": 3923122374,
+    "output": 3595075588
+  },
+  {
+    "step": 14,
+    "key": "r",
+    "screen": "scr7102_0002",
+    "page": null,
+    "lcd": 0.547,
+    "blank_samples": 0,
+    "layer": 2110896454,
+    "photo": 3036762699,
+    "output": 3773748244
+  },
+  {
+    "step": 15,
+    "key": "u",
+    "screen": "scr7102_0001",
+    "page": 0.094,
+    "lcd": 0.203,
+    "blank_samples": 0,
+    "layer": 1631573826,
+    "photo": 3036762699,
+    "output": 1661539140
+  }
+]
