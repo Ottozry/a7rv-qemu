@@ -1,0 +1,358 @@
+{
+  "boots": 16,
+  "elapsed_s": 728.486,
+  "evidence": [
+    {
+      "ae": 101,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 47.1592,
+      "boot_utc": "2026-12-26T18:45:35+00:00",
+      "cp": "839bd72a448f53518d8c2df3ce95244c5476d9f5e944a78d71a845a38fd39022",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 49.75392,
+      "faults": [
+        "DFAR 0xf3c99004"
+      ],
+      "id": "129-rc-dst",
+      "menu_events": 0,
+      "novel": true,
+      "result": "目标端 +24=0x10001 已接受，三帧传输正常。驱动 b67834 对选择器配置组进行分段写入，首个新故障为 +9004=8，尚未启动 AIF。",
+      "sha256": "8b94ba01ae2207556d9c40b35d98d5899d544a1b0957e1ab66278942750374bd",
+      "tcb": 259,
+      "vd": 101
+    },
+    {
+      "ae": 108,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 47.4827,
+      "boot_utc": "2026-12-26T18:47:22+00:00",
+      "cp": "c6ab98410f1bd5ff189c940a74fe0f50123ba3af4c45a5719c17f57bf8368140",
+      "dst_starts": [
+        1,
+        1
+      ],
+      "elapsed_s": 50.06103,
+      "faults": [
+        "DFAR 0xf3c30810"
+      ],
+      "id": "130-dst-pair",
+      "menu_events": 0,
+      "novel": true,
+      "result": "双路 DSTLV R0 自主装载 2680/2600 B，W1 分别配置 fe1ef000/+0x320、宽 800/768 B。两路有效行宽共 1568 B，步长均 1600 B，行尾空 32 B。第 4 帧 TDLLV 停在片内路由，下次 CAM_HS 在 74b6f4 写 f3c30810 中止。双路均见描述符，数据和完成尚未证实。",
+      "sha256": "9d7472f2af286de2661e4440fb7e35bb8d6a183afbd200aa11476d5669d513c4",
+      "tcb": 259,
+      "vd": 108
+    },
+    {
+      "ae": 100,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 47.615,
+      "boot_utc": "2026-12-26T18:54:48+00:00",
+      "cp": "0f5cce31ceed95133b6490282d367be599194a1392963f67c42b4c7e19f58ada",
+      "dst_starts": [
+        2,
+        2
+      ],
+      "elapsed_s": 50.19055,
+      "faults": [
+        "DFAR 0xf35a0108"
+      ],
+      "id": "131-dst-lv-fg",
+      "menu_events": 0,
+      "novel": true,
+      "result": "第 98 帧写入两段 800/768×904，输入摘要 78bbaedd，输出 f0ea0844/9c6fe102。两组原厂 ISR 读 1001 清到 0，两次取景回调 4b2168→49f954。无 49f890/49f99a、未证实像素消费。CPU2 19d9bfc 77814c 读 f35a0108 中止。短测脚本覆盖拨轮为 +，实收 1c，FG 未执行。",
+      "sha256": "a46d7aff819a38b0927aaca6cd92a3ee853a586ce5d52a213ac988a07da0c7e9",
+      "tcb": 259,
+      "vd": 100
+    },
+    {
+      "ae": 100,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 47.35,
+      "boot_utc": "2026-12-26T18:58:58+00:00",
+      "cp": "b943a8ba3f1dc80a4480ffac042db0915b5b9f74d985dbcf6212dc42cb45c290",
+      "dst_starts": [
+        1,
+        1
+      ],
+      "elapsed_s": 49.92748,
+      "faults": [
+        "DFAR 0xf3c30810"
+      ],
+      "id": "132-cdc-prc",
+      "menu_events": 5,
+      "novel": true,
+      "result": "CDC 23/25 驱动 4b8760、4b85b8 和 49f8c8，待完成数按原厂置 2。帧 99 开始后约 160 ms 宿主时间，b6f490/4a0/4a8/4ac 把 TDLLV 从同步改至手动，帧尾误用新门值停住。FG +1 原厂 13→10000013→528→tv_m，尚无新快门参数。MENU 0201000f 被页消费，未切换。",
+      "sha256": "11bb222b6c2dab07adad22fd8eb424f872179bca8ebe6b0c510b50eb58bc6108",
+      "tcb": 259,
+      "vd": 100
+    },
+    {
+      "ae": 103,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 47.1357,
+      "boot_utc": "2026-12-26T19:02:18+00:00",
+      "cp": "22b362ab94229b45e6b806dd464b6f2402f221bef299bcda46215eeeb5b02937",
+      "dst_starts": [
+        2,
+        2
+      ],
+      "elapsed_s": 49.30643,
+      "faults": [
+        "DFAR 0xf35a012c"
+      ],
+      "id": "133-latched-split",
+      "menu_events": 0,
+      "novel": true,
+      "result": "首行锁存后连续 101/102 帧分别写 fe1ef000、fe9e9000，4 端读清，4 次 4b2168，2 次待完成 2→1→0 后 49f99a。FG 仍进入 tv_m。原厂 CAM_HS 在 PRC 配置 426×1280、地址 333be200 后写 +12c 中止。尚无 SRAM 像素消费证据。",
+      "sha256": "95114ce88557115d489f3219472267c55186fa871cdd32cce2aa4c19f5c861ec",
+      "tcb": 259,
+      "vd": 103
+    },
+    {
+      "ae": 101,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 48.1777,
+      "boot_utc": "2026-12-26T19:10:52+00:00",
+      "cp": "9d9811f6cc50f317976475972615d971184b28c3b89a322b8d1bfdaeaab6cd75",
+      "dst_starts": [
+        3,
+        3
+      ],
+      "elapsed_s": 50.75523,
+      "faults": [
+        "DFAR 0xf3581580"
+      ],
+      "id": "134-prc-planes",
+      "menu_events": 5,
+      "novel": true,
+      "result": "帧 99、100 两块有效区各 1,417,472 B 与独立计算逐字节相同。原厂 PRC 启动 R0 每行共 0x85200 及 5 层地址 mask 1f，W0 未装。首次到 CAM_HS_SMP 配置 FOPD f3581580。tv_m 入口 tv_block、av_block 均为 1，未收到快门申请。",
+      "sha256": "e50f48a262a1e8b329469fcfa67cd3956a2b15fc280d871ed1b15c1563dd70ee",
+      "tcb": 259,
+      "vd": 101
+    },
+    {
+      "ae": 161,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 93.4271,
+      "boot_utc": "2026-12-26T19:13:53+00:00",
+      "cp": "2dcf583454fba058a71d1c23fd03f1080199752a81e21068581086732ca9b548",
+      "dst_starts": [
+        63,
+        63
+      ],
+      "elapsed_s": 96.00251,
+      "faults": [],
+      "id": "135-syncyc",
+      "menu_events": 5,
+      "novel": true,
+      "result": "首次完整驻留至 96 s 截止。两路各 63 次自主装载与 GIC 66/68，63 组 2→1→0；首 32 帧记录变化输入、64 次完整 W1C，后段摘要限流。SyncYCOut 原厂地址与 W1 对应，未见 CP 像素读。7090/f000004 重复消失。MENU 的首个拒绝条件 g1=1，目标 4cf。快门仍禁止。",
+      "sha256": "e5ef59ddaa53775539bf4088080d2528174ed69f6dcbba662168c5599eea0e89",
+      "tcb": 259,
+      "vd": 161
+    },
+    {
+      "ae": 136,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 69.4307,
+      "boot_utc": "2026-12-26T19:17:04+00:00",
+      "cp": "18b800e4f3eb386a3e465ad17af50b20de4025bb42a6728c3395e3f6b1cb9563",
+      "dst_starts": [
+        33,
+        33
+      ],
+      "elapsed_s": 72.0028,
+      "faults": [],
+      "id": "136-shutter-idle",
+      "menu_events": 0,
+      "novel": true,
+      "result": "S1/S2 高电平后原厂拍摄层 38f634e64298bc2c、633deb892754e318 改为 M。旧图像守卫未发 ]/m。原厂 PIN 18ff66c 和 66176e 给出 9284074a。双路 32 对，3003 仍未完，屏障目标 323、回读 320。",
+      "sha256": "35dda91b7004df099aeb9a8858e97be2ce536c443ed173d522e0e03390183ae7",
+      "tcb": 259,
+      "vd": 136
+    },
+    {
+      "ae": 130,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 71.4298,
+      "boot_utc": "2026-12-26T19:20:18+00:00",
+      "cp": "c4d151ffe75813e9d52296ec98616764e7ed5d32586d25dc476a265661ea1cf7",
+      "dst_starts": [
+        34,
+        34
+      ],
+      "elapsed_s": 74.00219,
+      "faults": [],
+      "id": "137-recv-field",
+      "menu_events": 5,
+      "novel": true,
+      "result": "MTG 场标志由周期驱动，原厂 209dc2、bee5fa、1f5c3c 和 1f5fcc 开始执行，bank2 捕获使能 7d，未到 ba2186。M 处理 selector=4，tv_block/av_block 均为0。MENU eligible=1、目标354 开启，实拍摄 APP 菜单 2/57 显示 Shutter Speed，未确认快门数值。",
+      "sha256": "735e33896e7f6b43d507caa000d164061aa6fa2679711e8f419d8f16bc555bac",
+      "tcb": 259,
+      "vd": 130
+    },
+    {
+      "ae": 0,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 1.2491,
+      "boot_utc": "2026-12-26T19:25:14+00:00",
+      "cp": "8c442a32d0be8297cef69a0e6e82a7c2fa93cec60b99581cc3a3658258e752a4",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 3.82995,
+      "faults": [
+        "DFAR 0xf42a1294"
+      ],
+      "id": "138-panel-vd",
+      "menu_events": 0,
+      "novel": true,
+      "result": "24 号输入经原厂 bank2 slot2→ba2186→ba70d6 自主唤醒 VPH，529510 读取 233 号图像端口 f42a1294 时中止，显示配置区遮挡了原表。138 构建期 AP 观察头签名切换，AP 尚未进入输入探针。光学图已成功装载，尚未运行到采集。",
+      "sha256": "07843f723e9c6e4724f8364d80b273c2076f63cad4f0e4c5f58ea2bfd1f737fc",
+      "tcb": 256,
+      "vd": 0
+    },
+    {
+      "ae": 0,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 1.1053,
+      "boot_utc": "2026-12-26T19:27:06+00:00",
+      "cp": "c5fdcd9e300b1d2500e09581538b49000a3587fa60486f0c63187e43ec772e65",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 3.68638,
+      "faults": [
+        "DFAR 0xf42a1004"
+      ],
+      "id": "139-panel-ports",
+      "menu_events": 0,
+      "novel": true,
+      "result": "VPH 19da17c 已通过前八个地址表端口初始化，4091ms b837aa 读取 F42A1004 未映射。首个诊断序列还包含 1520/24/28、0460/64 和间接表 2004、3004；AP 已上电，未到拍摄。",
+      "sha256": "08e824cd1bca9bb52426b1181ebb5154b37ac9f717a6b0c7820a53f7b54a45fd",
+      "tcb": 256,
+      "vd": 0
+    },
+    {
+      "ae": 2,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 2.6718,
+      "boot_utc": "2026-12-26T19:30:27+00:00",
+      "cp": "71c2514f0c8b3a1cc4a3d69de29a06ebbd2a9ed4f158fe4b939dcc435e8df376",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 5.2436,
+      "faults": [
+        "DFAR 0xf125006c"
+      ],
+      "id": "140-vph-diag",
+      "menu_events": 0,
+      "novel": true,
+      "result": "原厂 VPH 5327e2 进入主循环，经输入24启动 0x104a 周期的七次比较，526a10→526c32 收到面板请求。PANEL 19d7684 设置 1024×682 后于 5670ms 首次向 DSI F125006C 发送包头被拒绝。另锁定 316c46 是 CP 模式许可字段的生产者。",
+      "sha256": "3f7d6d94754e6705c525435c6963a7bdf184399468ec6e1ed40f60e2a78885bc",
+      "tcb": 259,
+      "vd": 2
+    },
+    {
+      "ae": 49,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 17.2316,
+      "boot_utc": "2026-12-26T19:32:37+00:00",
+      "cp": "ce423e5117844841bb6ce256eda7af904ded73541b865432e019294f5a14d034",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 20.20682,
+      "faults": [
+        "DFAR 0xf42a7400"
+      ],
+      "id": "141-dsi-tx",
+      "menu_events": 0,
+      "novel": true,
+      "result": "原厂发送18个 DSI 包，704bea 确认空闲，DCS 11 和 29 唤醒并点亮面板。6a602c→6a63f6 收尾，1f45fa 进入开机序列，20617ms VPH 首次读取 F42A7400 的三组 49 项 LUT 时中止。316c44 实际读取 016372f2=0。",
+      "sha256": "2b0311ac1a1221b10b6016f665ac0655b37e8a8366e1e7448093cc3be0b25cf9",
+      "tcb": 259,
+      "vd": 49
+    },
+    {
+      "ae": 236,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 74.4295,
+      "boot_utc": "2026-12-26T19:34:42+00:00",
+      "cp": "d8d85ee3a8ce3d17e79765b7e7195239dd9d7a1a37d1501150497b4166abdf3c",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 77.00072,
+      "faults": [],
+      "id": "142-panel-lut",
+      "menu_events": 0,
+      "novel": true,
+      "result": "双板 77s 未异常中止。AP 该次在初期 UIPC 返回 -1020 后只见定期 92b4086f，未触发第二次面板请求，DSI 只收到前两包。故 LUT 未覆盖。独立观测 16372f2 经 a491b2 清零，后有 144 次 5f51f0 覆盖头部且 316c44 持续取零，转追该拷贝来源。",
+      "sha256": "78bf82c3899afef0b27332e9657feba08c066a0f078fbd9534a51a475bd11280",
+      "tcb": 259,
+      "vd": 236
+    },
+    {
+      "ae": 81,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 34.1833,
+      "boot_utc": "2026-12-26T19:38:10+00:00",
+      "cp": "2aae51d978efd7fcb72b386eb63a654b302327eb23f9b8f22f9572eeb466a8a8",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 37.16206,
+      "faults": [
+        "DFAR 0xf5541004"
+      ],
+      "id": "143-ready-source",
+      "menu_events": 0,
+      "novel": true,
+      "result": "AP 恢复，原厂 FBM 配置 1024×682，DSI 24 包。VPH LUT 分别写入98次，PANEL 到 1。81 帧 16372f0 均由 10a030c 复制，核对 a4b4cc 长 528。VDF_DEV_PANEL 在 37609ms b6fd5a 首次写 F5541004 异常。未观察到 EB 真实源址。",
+      "sha256": "06e33558bd1167668e827fa718b0dd353dc4029cb8aeca8275f7bc2aa23dfd2d",
+      "tcb": 259,
+      "vd": 81
+    },
+    {
+      "ae": 77,
+      "ap": "9e91ae3e13b32424a1928cfce66c7dc38deb0658acbfcdb6a68675448d1ed7db",
+      "ap_s": 36.3785,
+      "boot_utc": "2026-12-26T19:40:47+00:00",
+      "cp": "ad916045c9fc347f8dc3eb8acbca36626c0eaf36d852be1999b9d067b932e078",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 39.35479,
+      "faults": [
+        "DFAR 0xf5540268"
+      ],
+      "id": "144-panel-cfg",
+      "menu_events": 0,
+      "novel": true,
+      "result": "VDF_DEV_PANEL 经过六个控制字、原厂开启面板并进入 VFXMIX 通道0，39799ms b2a0e4 写 F5540268 中止，通用端口只保留至+64。78次拷贝前 3e9864 直接写 10a030e=0，a66390 与 3e9848 命中。未到达本组曝光输入。",
+      "sha256": "7dfc3be0813f44978a87c1a138563bd7c5f3828041859a79718ad6c9929df3db",
+      "tcb": 259,
+      "vd": 77
+    }
+  ],
+  "first_plan_utc": "2026-12-26T18:45:21+00:00",
+  "last_record_utc": "2026-12-26T19:41:42+00:00",
+  "range": [
+    129,
+    144
+  ],
+  "remaining_at_review": 184,
+  "scope": "individual runs only, no merged acceptance"
+}

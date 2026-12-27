@@ -1,0 +1,3950 @@
+{
+  "run": "166-stock-tour",
+  "build": "a30bfaf7044fdfcdb61987c8d6778de223b493481cc8103fd7090fdc9c6c20c9",
+  "inputs": {
+    "name": "cpImg.dat",
+    "bytes": 1739136,
+    "digest": "3b1ecf5bd0ee8359eb9c592a2802967b8f3427b89e1715fb286c82cb8071b098"
+  },
+  "source": "49cc899174c03909116b87d4084bfa5473d6a0760f9f73e0d65c7f6070297aa2",
+  "sizes": [
+    1024,
+    682,
+    3
+  ],
+  "packing": "RGB888",
+  "fields": 777,
+  "observations": {
+    "5": 26,
+    "45": 517,
+    "4": 234
+  },
+  "segments": [
+    {
+      "kind": "before",
+      "first": 1,
+      "first_us": 47984180,
+      "osd": 13,
+      "changes": 0,
+      "last": 26,
+      "last_us": 70337616,
+      "valid_images": 0,
+      "distinct": 0,
+      "head": []
+    },
+    {
+      "kind": "open",
+      "first": 27,
+      "first_us": 71250402,
+      "osd": 19,
+      "changes": 31,
+      "last": 102,
+      "last_us": 137804992,
+      "valid_images": 76,
+      "distinct": 31,
+      "head": [
+        "1304b392",
+        "1304b392",
+        "1304b392",
+        "1304b392"
+      ]
+    },
+    {
+      "kind": "opaque",
+      "first": 103,
+      "first_us": 138691185,
+      "osd": 21,
+      "changes": 0,
+      "last": 136,
+      "last_us": 165942211,
+      "valid_images": 0,
+      "distinct": 0,
+      "head": []
+    },
+    {
+      "kind": "open",
+      "first": 137,
+      "first_us": 166876899,
+      "osd": 4,
+      "changes": 296,
+      "last": 777,
+      "last_us": 709547097,
+      "valid_images": 641,
+      "distinct": 17,
+      "head": [
+        "ed905fd2",
+        "ed905fd2",
+        "14c3a05e",
+        "14c3a05e"
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "file": "lcd-000000.bin",
+      "n": 777,
+      "field": 1650,
+      "line": 37232,
+      "digest": "d115f670bcc4f4eacf3175b86e111570660b41d42f4d732c8ff16bc797555d17",
+      "center": "474d1f9a7d1547e36d04cb5474b102e9c22ad8309f4d1ce50bef628e779d2167",
+      "host": 709547097,
+      "open": 648226,
+      "r4": "ed905fd2",
+      "r5": "921df9bb",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-0.png",
+      "png_sha256": "e43a9d03ab3a05c4cd02086d5cb2c3dcb5f19601ae6abe6765dfa67022ec5a85"
+    },
+    {
+      "file": "lcd-000001.bin",
+      "n": 1,
+      "field": 98,
+      "line": 2168,
+      "digest": "fa2cd14c24cfbc00088844c5d93bb8af80af9a79cffc23da29639cd30e933c30",
+      "center": "9ba0ee878d22cc2e3b50d140822884de099c824a3f26f5573faeecac84c88581",
+      "host": 47984180,
+      "open": 0,
+      "r4": "00000000",
+      "r5": "1a806adf",
+      "observed_planes": [
+        "5"
+      ]
+    },
+    {
+      "file": "lcd-000002.bin",
+      "n": 2,
+      "field": 100,
+      "line": 2224,
+      "digest": "3b602fbdf06d17b282b351ef285979095a03d68093c41ee2ec3cadfdcb8c771d",
+      "center": "0419334d948194b42295d2d235b917fdfaa711976810ff680b643e418ca66373",
+      "host": 48883425,
+      "open": 0,
+      "r4": "00000000",
+      "r5": "26ae6954",
+      "observed_planes": [
+        "5"
+      ]
+    },
+    {
+      "file": "lcd-000003.bin",
+      "n": 3,
+      "field": 102,
+      "line": 2277,
+      "digest": "3b602fbdf06d17b282b351ef285979095a03d68093c41ee2ec3cadfdcb8c771d",
+      "center": "0419334d948194b42295d2d235b917fdfaa711976810ff680b643e418ca66373",
+      "host": 49779081,
+      "open": 0,
+      "r4": "00000000",
+      "r5": "26ae6954",
+      "observed_planes": [
+        "5"
+      ]
+    },
+    {
+      "file": "lcd-000027.bin",
+      "n": 27,
+      "field": 150,
+      "line": 4337,
+      "digest": "0a35071eef6efae02eeeb07a75324eb4d453af4adad3399e0e3481343aa1b04b",
+      "center": "ca4c2da141a664d3dd89347549042d027be74a4b2dd5197743624a84c8100643",
+      "host": 71250402,
+      "open": 671039,
+      "r4": "1304b392",
+      "r5": "c56e793c",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-27.png",
+      "png_sha256": "518d7323afc941ce80b6e7b12d78ef220825b46bcd6d695d275cd10cf8ae1136"
+    },
+    {
+      "file": "lcd-000028.bin",
+      "n": 28,
+      "field": 152,
+      "line": 4459,
+      "digest": "0a35071eef6efae02eeeb07a75324eb4d453af4adad3399e0e3481343aa1b04b",
+      "center": "ca4c2da141a664d3dd89347549042d027be74a4b2dd5197743624a84c8100643",
+      "host": 72148655,
+      "open": 671039,
+      "r4": "1304b392",
+      "r5": "c56e793c",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-28.png",
+      "png_sha256": "518d7323afc941ce80b6e7b12d78ef220825b46bcd6d695d275cd10cf8ae1136"
+    },
+    {
+      "file": "lcd-000029.bin",
+      "n": 29,
+      "field": 154,
+      "line": 4572,
+      "digest": "fcf7273e920dc6d8bb52cbc2a0c0c0b5cff9434b1d4af288af897f93040a14dc",
+      "center": "ca4c2da141a664d3dd89347549042d027be74a4b2dd5197743624a84c8100643",
+      "host": 73077663,
+      "open": 673498,
+      "r4": "1304b392",
+      "r5": "9f9de704",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-29.png",
+      "png_sha256": "e181c441dddb134842598f65edf129798c7ea1e4b2548d13245f6caa704436e1"
+    },
+    {
+      "file": "lcd-000030.bin",
+      "n": 30,
+      "field": 156,
+      "line": 4682,
+      "digest": "fcf7273e920dc6d8bb52cbc2a0c0c0b5cff9434b1d4af288af897f93040a14dc",
+      "center": "ca4c2da141a664d3dd89347549042d027be74a4b2dd5197743624a84c8100643",
+      "host": 73952315,
+      "open": 673498,
+      "r4": "1304b392",
+      "r5": "9f9de704",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-30.png",
+      "png_sha256": "e181c441dddb134842598f65edf129798c7ea1e4b2548d13245f6caa704436e1"
+    },
+    {
+      "file": "lcd-000031.bin",
+      "n": 31,
+      "field": 158,
+      "line": 4823,
+      "digest": "17ca3b59001e291e9c395184dc0bd80c5f6caa59147d272d9477284587eea438",
+      "center": "46646c23f4aaae1496078a248940aeccef0469fe865537ceef2e474fd3231474",
+      "host": 74889763,
+      "open": 671039,
+      "r4": "733eb164",
+      "r5": "c56e793c",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-31.png",
+      "png_sha256": "b68f54ad8ce5438a24364784f9ddb98bea265e133ffb24f8e1e57420c8817638"
+    },
+    {
+      "file": "lcd-000032.bin",
+      "n": 32,
+      "field": 160,
+      "line": 4976,
+      "digest": "bebce2833c4b353c4609da50a1e725720ba1c3505906427a3bb69b8b83ec0696",
+      "center": "b25842f98e4d97fbbf5f0a061b03659233df80a925da653685066dc4c25c673d",
+      "host": 75777385,
+      "open": 667428,
+      "r4": "acdebfcb",
+      "r5": "86be2fc8",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-32.png",
+      "png_sha256": "ebbe62330eb59a4d2d242d2d8a2bd58c11c7546dcf2bd18e89ef2168d50df996"
+    },
+    {
+      "file": "lcd-000033.bin",
+      "n": 33,
+      "field": 162,
+      "line": 5114,
+      "digest": "1b2245f9198de69f76c27452107651fdb45901c2a86f0835299e2132b644f823",
+      "center": "b25842f98e4d97fbbf5f0a061b03659233df80a925da653685066dc4c25c673d",
+      "host": 76703015,
+      "open": 669887,
+      "r4": "acdebfcb",
+      "r5": "37f823d0",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-33.png",
+      "png_sha256": "782eb5954cbaee1ec96c91f7c1b25c21db2460962e10d4b8f92c21831ab48ffa"
+    },
+    {
+      "file": "lcd-000034.bin",
+      "n": 34,
+      "field": 164,
+      "line": 5245,
+      "digest": "ee2eea7d7c75abfbc3a009b24469d90b70127ca6912e906444acc4d1daf8ac24",
+      "center": "b25842f98e4d97fbbf5f0a061b03659233df80a925da653685066dc4c25c673d",
+      "host": 77614437,
+      "open": 668935,
+      "r4": "acdebfcb",
+      "r5": "d4c893ed",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-34.png",
+      "png_sha256": "811a4a3f47301986caf7a1aeafa76470397f0cfd8583c4bdffbe08881d82b4e7"
+    },
+    {
+      "file": "lcd-000035.bin",
+      "n": 35,
+      "field": 166,
+      "line": 5448,
+      "digest": "9e59adcbb318e8f78b5aa135e3769324be4cf671ac18eb60676c1240590d8c9b",
+      "center": "b25842f98e4d97fbbf5f0a061b03659233df80a925da653685066dc4c25c673d",
+      "host": 78511433,
+      "open": 669203,
+      "r4": "acdebfcb",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-35.png",
+      "png_sha256": "23898528bc896754b178c62fa2810c1c4f71edab740d4088716d32def9989c4e"
+    },
+    {
+      "file": "lcd-000036.bin",
+      "n": 36,
+      "field": 168,
+      "line": 5591,
+      "digest": "4dff49f675c897a6006c79797f4a20b2a5eb9a4a6bc159e51f70cd939cfa803b",
+      "center": "b25842f98e4d97fbbf5f0a061b03659233df80a925da653685066dc4c25c673d",
+      "host": 79445080,
+      "open": 671662,
+      "r4": "acdebfcb",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-36.png",
+      "png_sha256": "37f8ebdb32147250f3b67116cf3f0f9427c36f02b1814fc7a10f2d3e0aaca72b"
+    },
+    {
+      "file": "lcd-000037.bin",
+      "n": 37,
+      "field": 170,
+      "line": 5727,
+      "digest": "4dff49f675c897a6006c79797f4a20b2a5eb9a4a6bc159e51f70cd939cfa803b",
+      "center": "b25842f98e4d97fbbf5f0a061b03659233df80a925da653685066dc4c25c673d",
+      "host": 80340914,
+      "open": 671662,
+      "r4": "acdebfcb",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-37.png",
+      "png_sha256": "37f8ebdb32147250f3b67116cf3f0f9427c36f02b1814fc7a10f2d3e0aaca72b"
+    },
+    {
+      "file": "lcd-000038.bin",
+      "n": 38,
+      "field": 172,
+      "line": 5832,
+      "digest": "4dff49f675c897a6006c79797f4a20b2a5eb9a4a6bc159e51f70cd939cfa803b",
+      "center": "b25842f98e4d97fbbf5f0a061b03659233df80a925da653685066dc4c25c673d",
+      "host": 81194793,
+      "open": 671662,
+      "r4": "acdebfcb",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-38.png",
+      "png_sha256": "37f8ebdb32147250f3b67116cf3f0f9427c36f02b1814fc7a10f2d3e0aaca72b"
+    },
+    {
+      "file": "lcd-000039.bin",
+      "n": 39,
+      "field": 174,
+      "line": 5935,
+      "digest": "ccd807434342d4f6efdec543b632a0f2907d85f7bf0471b9a73345e5de0c7625",
+      "center": "b23c5610537012148b01f5b161e36e8c03c40a3749133766b52b2c3418841f29",
+      "host": 82079625,
+      "open": 669203,
+      "r4": "8f987ee2",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-39.png",
+      "png_sha256": "c2105d433e3a4da63be65d41f879b8ff87ab5b7b69e57e1e6ecec4f3303bb79d"
+    },
+    {
+      "file": "lcd-000040.bin",
+      "n": 40,
+      "field": 176,
+      "line": 6020,
+      "digest": "ccd807434342d4f6efdec543b632a0f2907d85f7bf0471b9a73345e5de0c7625",
+      "center": "b23c5610537012148b01f5b161e36e8c03c40a3749133766b52b2c3418841f29",
+      "host": 82939417,
+      "open": 669203,
+      "r4": "8f987ee2",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-40.png",
+      "png_sha256": "c2105d433e3a4da63be65d41f879b8ff87ab5b7b69e57e1e6ecec4f3303bb79d"
+    },
+    {
+      "file": "lcd-000041.bin",
+      "n": 41,
+      "field": 178,
+      "line": 6140,
+      "digest": "01d2cdcef26b78f0b7a9d7340aefadca2509cf5f28e696a7e9634c27b737032d",
+      "center": "2f41eea09ec486bf011f4e1ed342924dafa08ee87deae162a0ccb309a2a34fc4",
+      "host": 83807920,
+      "open": 669203,
+      "r4": "1de7b789",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-41.png",
+      "png_sha256": "169cab3ee5e1ecffc27d5712f00ff342694fb9ba59a5799e0febc5d27146f58a"
+    },
+    {
+      "file": "lcd-000042.bin",
+      "n": 42,
+      "field": 180,
+      "line": 6199,
+      "digest": "01d2cdcef26b78f0b7a9d7340aefadca2509cf5f28e696a7e9634c27b737032d",
+      "center": "2f41eea09ec486bf011f4e1ed342924dafa08ee87deae162a0ccb309a2a34fc4",
+      "host": 84643753,
+      "open": 669203,
+      "r4": "1de7b789",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-42.png",
+      "png_sha256": "169cab3ee5e1ecffc27d5712f00ff342694fb9ba59a5799e0febc5d27146f58a"
+    },
+    {
+      "file": "lcd-000043.bin",
+      "n": 43,
+      "field": 182,
+      "line": 6312,
+      "digest": "659cddaf54c635eb868d888b86ab28c10c04531a9661cdeffa3233aa2243fdc8",
+      "center": "2f41eea09ec486bf011f4e1ed342924dafa08ee87deae162a0ccb309a2a34fc4",
+      "host": 85545396,
+      "open": 671662,
+      "r4": "1de7b789",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-43.png",
+      "png_sha256": "bbb8fefdbd75d7c8943954f83f23a047d02263db0c5ec48682d8b6e70a32db19"
+    },
+    {
+      "file": "lcd-000044.bin",
+      "n": 44,
+      "field": 184,
+      "line": 6399,
+      "digest": "48bdd882040f4539d4792353e72ee69043520c5689b8ee31d6691c2966b4b9f8",
+      "center": "2f41eea09ec486bf011f4e1ed342924dafa08ee87deae162a0ccb309a2a34fc4",
+      "host": 86412671,
+      "open": 669042,
+      "r4": "1de7b789",
+      "r5": "f343577b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-44.png",
+      "png_sha256": "04bacb16d45de58f27ac035ab64a975aae53e68ad2eec881d51b0dfaacc79f42"
+    },
+    {
+      "file": "lcd-000045.bin",
+      "n": 45,
+      "field": 186,
+      "line": 6483,
+      "digest": "35246b6dd5948910f62b9efa9ebe2112ccd6d6b40a6d459549442f0983f81a72",
+      "center": "c1a16b49ee58c3c937d5a8e3d6aa3d17dc18644645fd7ecd002e8d8c328b7702",
+      "host": 87290493,
+      "open": 669042,
+      "r4": "f81717ff",
+      "r5": "f343577b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-45.png",
+      "png_sha256": "cb56bc5742a414d9d316935035c4054576cb9ffbe42d621df27e11c2ba8c21da"
+    },
+    {
+      "file": "lcd-000046.bin",
+      "n": 46,
+      "field": 188,
+      "line": 6566,
+      "digest": "35246b6dd5948910f62b9efa9ebe2112ccd6d6b40a6d459549442f0983f81a72",
+      "center": "c1a16b49ee58c3c937d5a8e3d6aa3d17dc18644645fd7ecd002e8d8c328b7702",
+      "host": 88178117,
+      "open": 669042,
+      "r4": "f81717ff",
+      "r5": "f343577b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-46.png",
+      "png_sha256": "cb56bc5742a414d9d316935035c4054576cb9ffbe42d621df27e11c2ba8c21da"
+    },
+    {
+      "file": "lcd-000047.bin",
+      "n": 47,
+      "field": 190,
+      "line": 6675,
+      "digest": "12a6e54bc7fc52c129a569faca5f379833e9fc184de1c3c41bc24d11624bb53d",
+      "center": "db3c1c2ae1489e9c950432defaee0657408ea98cf5324491afedacb58f9b53af",
+      "host": 89068742,
+      "open": 669042,
+      "r4": "ce79927c",
+      "r5": "f343577b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-47.png",
+      "png_sha256": "1cdacea6fbda246cbe4477da824afd5b33134b14df914cddf8c7f68648eddc4b"
+    },
+    {
+      "file": "lcd-000048.bin",
+      "n": 48,
+      "field": 192,
+      "line": 6762,
+      "digest": "cf5085d48637d0cd812527dade0ee27041ee5afda0fcb21d795a2dde23409e27",
+      "center": "db3c1c2ae1489e9c950432defaee0657408ea98cf5324491afedacb58f9b53af",
+      "host": 89928198,
+      "open": 671501,
+      "r4": "ce79927c",
+      "r5": "9e95081b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-48.png",
+      "png_sha256": "9941212a7c951f2be6b012790947ada3e8643ee4190ebc90f481ef56dbfcb7d9"
+    },
+    {
+      "file": "lcd-000049.bin",
+      "n": 49,
+      "field": 194,
+      "line": 6861,
+      "digest": "91ba7ff3ba7dbc5ec1efadd2c07fdf2e66d1a37c16a308ba866045b5fad3e0d8",
+      "center": "b60350701959a680d05e041c2ddb167b01b97e07b47cca2c80cd39a4df7c327c",
+      "host": 90856365,
+      "open": 669042,
+      "r4": "4e7cd252",
+      "r5": "f343577b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-49.png",
+      "png_sha256": "61725181d70a49dbbf07a66b1a428ce623992e1e9a56be59e998e306698c29f9"
+    },
+    {
+      "file": "lcd-000050.bin",
+      "n": 50,
+      "field": 196,
+      "line": 6945,
+      "digest": "efaea1857d705562ab8c4b1356400b913dc7a2eda380330373b5354cd5cb0898",
+      "center": "b60350701959a680d05e041c2ddb167b01b97e07b47cca2c80cd39a4df7c327c",
+      "host": 91726434,
+      "open": 671501,
+      "r4": "4e7cd252",
+      "r5": "9e95081b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-50.png",
+      "png_sha256": "5cb5bc4e3917745fd213dad8b7d33c8e69b029dcb8a65b59956ff7876c31c873"
+    },
+    {
+      "file": "lcd-000051.bin",
+      "n": 51,
+      "field": 198,
+      "line": 7040,
+      "digest": "0f0a3e48815d7240c28147484afac721ce920c37150c2a1cd815ad7324744e15",
+      "center": "efd6eb97bed319a1bec003d96e763ad99da44b7edbcef0ebc6778be62c6b9bbd",
+      "host": 92591956,
+      "open": 668599,
+      "r4": "4d7a06bc",
+      "r5": "78fc1549",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-51.png",
+      "png_sha256": "0ff68ada7bb81c617cfc137350498c324c9edd97ce4a2dc318ae826c97c07796"
+    },
+    {
+      "file": "lcd-000052.bin",
+      "n": 52,
+      "field": 200,
+      "line": 7146,
+      "digest": "0f0a3e48815d7240c28147484afac721ce920c37150c2a1cd815ad7324744e15",
+      "center": "efd6eb97bed319a1bec003d96e763ad99da44b7edbcef0ebc6778be62c6b9bbd",
+      "host": 93451291,
+      "open": 668599,
+      "r4": "4d7a06bc",
+      "r5": "78fc1549",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-52.png",
+      "png_sha256": "0ff68ada7bb81c617cfc137350498c324c9edd97ce4a2dc318ae826c97c07796"
+    },
+    {
+      "file": "lcd-000053.bin",
+      "n": 53,
+      "field": 202,
+      "line": 7230,
+      "digest": "de5de007b22097ae7cfec91af1058bb2bf9c89193b134ef8f051c9288ecb3e50",
+      "center": "629f92afe2aba29323befbbfe57643cc9fecbf88adff598e9692625953f59cae",
+      "host": 94313569,
+      "open": 668599,
+      "r4": "150bdd71",
+      "r5": "78fc1549",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-53.png",
+      "png_sha256": "1ed8f5a8b7a00d3fa901cc36046dccd52a17dd0af9bb1bc2d25d2f091e384af9"
+    },
+    {
+      "file": "lcd-000054.bin",
+      "n": 54,
+      "field": 204,
+      "line": 7342,
+      "digest": "bd5999bf2e199f610680379c4cc4fd951743878364bdb6c93a4819311a04422e",
+      "center": "629f92afe2aba29323befbbfe57643cc9fecbf88adff598e9692625953f59cae",
+      "host": 95182992,
+      "open": 671058,
+      "r4": "150bdd71",
+      "r5": "d3fe5e69",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-54.png",
+      "png_sha256": "488314d9c32a91f27529f5df1cc48a60297fb843bd2d5a90f4008d7b220c6799"
+    },
+    {
+      "file": "lcd-000055.bin",
+      "n": 55,
+      "field": 206,
+      "line": 7423,
+      "digest": "62119c884d770fecd1a1a20f20851cfcc9178f4ad9d083f7e9853212c8ec3077",
+      "center": "771673a7405f32ea7911bf2cb393c5c0e15cfe94f05331ff5aeea36798ced8f3",
+      "host": 96042276,
+      "open": 668599,
+      "r4": "fcf302bb",
+      "r5": "78fc1549",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-55.png",
+      "png_sha256": "d57e4dfabb5b7e39a29eb08cd2f3a8107b1bf16079f1d5a96d03c296411bc15b"
+    },
+    {
+      "file": "lcd-000056.bin",
+      "n": 56,
+      "field": 208,
+      "line": 7503,
+      "digest": "62119c884d770fecd1a1a20f20851cfcc9178f4ad9d083f7e9853212c8ec3077",
+      "center": "771673a7405f32ea7911bf2cb393c5c0e15cfe94f05331ff5aeea36798ced8f3",
+      "host": 96829684,
+      "open": 668599,
+      "r4": "fcf302bb",
+      "r5": "78fc1549",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-56.png",
+      "png_sha256": "d57e4dfabb5b7e39a29eb08cd2f3a8107b1bf16079f1d5a96d03c296411bc15b"
+    },
+    {
+      "file": "lcd-000057.bin",
+      "n": 57,
+      "field": 210,
+      "line": 7591,
+      "digest": "d27122c3106305c1de97f83f5c4614f2129a07bd445e813993e6a7b22bcf9056",
+      "center": "7c0287587a54d791aad61a5b2c4a68a8830b465ff7927894e500585a1ddd32f6",
+      "host": 97633345,
+      "open": 671058,
+      "r4": "8a7c663a",
+      "r5": "d3fe5e69",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-57.png",
+      "png_sha256": "4809722cf1737c3dc7d6454521493188df04ddde9421031deccb03c43cdb33e2"
+    },
+    {
+      "file": "lcd-000058.bin",
+      "n": 58,
+      "field": 212,
+      "line": 7664,
+      "digest": "5da5943d39d448daff26e101a06675d8a990a0c1ef7582c3948d79dc6b564606",
+      "center": "7c0287587a54d791aad61a5b2c4a68a8830b465ff7927894e500585a1ddd32f6",
+      "host": 98381115,
+      "open": 668599,
+      "r4": "8a7c663a",
+      "r5": "78fc1549",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-58.png",
+      "png_sha256": "4ad6e37fb00936ba4eb92545b45724ad7a17b773ae04fc41d20b3b382ddc6ba9"
+    },
+    {
+      "file": "lcd-000059.bin",
+      "n": 59,
+      "field": 214,
+      "line": 7772,
+      "digest": "0b2da625913dcf71bcad41f40c0ff82b1398dc9f514bff30390746d594b3fc37",
+      "center": "94595b841c1524ab7795b4d06ef3b2fe11123654756248b5ed335b40b38b53b8",
+      "host": 99200169,
+      "open": 671058,
+      "r4": "4be7d6a1",
+      "r5": "d3fe5e69",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-59.png",
+      "png_sha256": "cddcd10241823d2fd225d5aa95d81dde1acdafc0de6acb877cae684b18f830cc"
+    },
+    {
+      "file": "lcd-000060.bin",
+      "n": 60,
+      "field": 216,
+      "line": 7854,
+      "digest": "95c138400cf9786e4eee916ec3926f748d67adcc883428627a12de7cb7daf768",
+      "center": "94595b841c1524ab7795b4d06ef3b2fe11123654756248b5ed335b40b38b53b8",
+      "host": 99989157,
+      "open": 669203,
+      "r4": "4be7d6a1",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-60.png",
+      "png_sha256": "95d067026799749dc7fa5d175d4deb326564de1eba819a43f15302f0e7452f66"
+    },
+    {
+      "file": "lcd-000061.bin",
+      "n": 61,
+      "field": 218,
+      "line": 7958,
+      "digest": "435b1d50549732864b8adaa72003a655f7560462b2fe822be9eadf2aa2009612",
+      "center": "76fa65bcd687b41dd9c97b30da91310fbd0ec40bfc5fac4dd5a5410d4eb5a2b7",
+      "host": 100815682,
+      "open": 669203,
+      "r4": "b54cbab7",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-61.png",
+      "png_sha256": "1bb943ad14b22caeb4e5fe0bfab75fc68d6e8f03c6d888fbd53d7c140adda598"
+    },
+    {
+      "file": "lcd-000062.bin",
+      "n": 62,
+      "field": 220,
+      "line": 8046,
+      "digest": "435b1d50549732864b8adaa72003a655f7560462b2fe822be9eadf2aa2009612",
+      "center": "76fa65bcd687b41dd9c97b30da91310fbd0ec40bfc5fac4dd5a5410d4eb5a2b7",
+      "host": 101604201,
+      "open": 669203,
+      "r4": "b54cbab7",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-62.png",
+      "png_sha256": "1bb943ad14b22caeb4e5fe0bfab75fc68d6e8f03c6d888fbd53d7c140adda598"
+    },
+    {
+      "file": "lcd-000063.bin",
+      "n": 63,
+      "field": 222,
+      "line": 8158,
+      "digest": "5a30f8e26b5c741911e72d9a23550346b92923aa93cc003b7db704103788b1f7",
+      "center": "293fd40e7cc48c1ac62ada5d69e03734aeb3b151c85e54af5bf69a6f79690439",
+      "host": 102408090,
+      "open": 671662,
+      "r4": "e58afb95",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-63.png",
+      "png_sha256": "1a306c254cc603dace909185a63f4971e676ced0d90582e9bc3aec1557dab6fc"
+    },
+    {
+      "file": "lcd-000064.bin",
+      "n": 64,
+      "field": 224,
+      "line": 8238,
+      "digest": "602b814fb1ab3a9a72ffd432d30248415676ae1c57cbb8cea9a4ff9927bb9797",
+      "center": "293fd40e7cc48c1ac62ada5d69e03734aeb3b151c85e54af5bf69a6f79690439",
+      "host": 103204659,
+      "open": 669203,
+      "r4": "e58afb95",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-64.png",
+      "png_sha256": "b3ffa2621d7d1f3fa14da30d99564baeab8dc02046e51fdd526bad89c833a8fa"
+    },
+    {
+      "file": "lcd-000065.bin",
+      "n": 65,
+      "field": 226,
+      "line": 8319,
+      "digest": "537a525a4db123848996d5ccf7462640d91845996fa1b24e91a585008c5fe2c9",
+      "center": "7c0287587a54d791aad61a5b2c4a68a8830b465ff7927894e500585a1ddd32f6",
+      "host": 104099913,
+      "open": 671662,
+      "r4": "8a7c663a",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-65.png",
+      "png_sha256": "a2ae746aee5ef9ebb0e5eb3256f0222502e6c907f73de2db0b38b01b39d40d76"
+    },
+    {
+      "file": "lcd-000066.bin",
+      "n": 66,
+      "field": 228,
+      "line": 8409,
+      "digest": "537a525a4db123848996d5ccf7462640d91845996fa1b24e91a585008c5fe2c9",
+      "center": "7c0287587a54d791aad61a5b2c4a68a8830b465ff7927894e500585a1ddd32f6",
+      "host": 104953660,
+      "open": 671662,
+      "r4": "8a7c663a",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-66.png",
+      "png_sha256": "a2ae746aee5ef9ebb0e5eb3256f0222502e6c907f73de2db0b38b01b39d40d76"
+    },
+    {
+      "file": "lcd-000067.bin",
+      "n": 67,
+      "field": 230,
+      "line": 8502,
+      "digest": "cdae83f1399d56ea91cc44e3500ec280ff117d4031b7084682f29f82e30691c5",
+      "center": "02e2a04642dd0b76be57c0b9d035c997badeeff97e092dc2dc4dbb00b1f3d0ad",
+      "host": 105837138,
+      "open": 669203,
+      "r4": "944ec9c0",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-67.png",
+      "png_sha256": "c4a83c764c449115a1477aeffc4cfd15ae1924b17ba699a62128fe44bca70626"
+    },
+    {
+      "file": "lcd-000068.bin",
+      "n": 68,
+      "field": 232,
+      "line": 8576,
+      "digest": "b25324e8805a172f2565b7642fc8f6abb7216bcb4f8dddb73df94f1d84b6a343",
+      "center": "02e2a04642dd0b76be57c0b9d035c997badeeff97e092dc2dc4dbb00b1f3d0ad",
+      "host": 106744368,
+      "open": 671662,
+      "r4": "944ec9c0",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-68.png",
+      "png_sha256": "6cd66f24f8f010d639f1bb275c5f349b84a2808098765081eeb6332120f5a2e6"
+    },
+    {
+      "file": "lcd-000069.bin",
+      "n": 69,
+      "field": 234,
+      "line": 8662,
+      "digest": "3d8f324e815b272d9402c1b107b88ca0da992e6ea1d9a5c0381098ce38a9023c",
+      "center": "e0ba7c706cc753ca2d9640429b56381f494f94d384ff5b76016442b9cf61cd13",
+      "host": 107626350,
+      "open": 671662,
+      "r4": "0867b8d2",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-69.png",
+      "png_sha256": "6c05838833254eb31d5583ba4d961e2289c7241b3b7ca5ebd8e276434bcb0381"
+    },
+    {
+      "file": "lcd-000070.bin",
+      "n": 70,
+      "field": 236,
+      "line": 8750,
+      "digest": "45e9e0dd9174341eb9722ae2e48682d8f46562b5cc7ddd62bb0a2b08e2197778",
+      "center": "e0ba7c706cc753ca2d9640429b56381f494f94d384ff5b76016442b9cf61cd13",
+      "host": 108492471,
+      "open": 669203,
+      "r4": "0867b8d2",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-70.png",
+      "png_sha256": "366aedd91726e91f309e44b5351e5153ced1cae6bc4b11d737980c7359a69c8b"
+    },
+    {
+      "file": "lcd-000071.bin",
+      "n": 71,
+      "field": 238,
+      "line": 8789,
+      "digest": "3d8f324e815b272d9402c1b107b88ca0da992e6ea1d9a5c0381098ce38a9023c",
+      "center": "e0ba7c706cc753ca2d9640429b56381f494f94d384ff5b76016442b9cf61cd13",
+      "host": 109449802,
+      "open": 671662,
+      "r4": "0867b8d2",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-71.png",
+      "png_sha256": "6c05838833254eb31d5583ba4d961e2289c7241b3b7ca5ebd8e276434bcb0381"
+    },
+    {
+      "file": "lcd-000072.bin",
+      "n": 72,
+      "field": 240,
+      "line": 8831,
+      "digest": "3d8f324e815b272d9402c1b107b88ca0da992e6ea1d9a5c0381098ce38a9023c",
+      "center": "e0ba7c706cc753ca2d9640429b56381f494f94d384ff5b76016442b9cf61cd13",
+      "host": 110387701,
+      "open": 671662,
+      "r4": "0867b8d2",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-72.png",
+      "png_sha256": "6c05838833254eb31d5583ba4d961e2289c7241b3b7ca5ebd8e276434bcb0381"
+    },
+    {
+      "file": "lcd-000073.bin",
+      "n": 73,
+      "field": 242,
+      "line": 8867,
+      "digest": "7f048285a4424f2527d075418366c1453612f3ae0b9942505b3e93ea6525712b",
+      "center": "b6de3aa053c7816ac5fcf5e371b2c5ba1707a550456aa2fb9a599dc7cedb844f",
+      "host": 111320333,
+      "open": 671662,
+      "r4": "29cbd8f5",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-73.png",
+      "png_sha256": "343ed9584660f945216ccfeef484997649bf3ee75e223b41aabe18adc029130c"
+    },
+    {
+      "file": "lcd-000074.bin",
+      "n": 74,
+      "field": 244,
+      "line": 8907,
+      "digest": "7f048285a4424f2527d075418366c1453612f3ae0b9942505b3e93ea6525712b",
+      "center": "b6de3aa053c7816ac5fcf5e371b2c5ba1707a550456aa2fb9a599dc7cedb844f",
+      "host": 112223769,
+      "open": 671662,
+      "r4": "29cbd8f5",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-74.png",
+      "png_sha256": "343ed9584660f945216ccfeef484997649bf3ee75e223b41aabe18adc029130c"
+    },
+    {
+      "file": "lcd-000075.bin",
+      "n": 75,
+      "field": 246,
+      "line": 8962,
+      "digest": "a06753019632c1cbb642620e69bc5a492a6eb9d5ba20b07b5d176d1d99186ce4",
+      "center": "dbded24b6d08cc61a3e159b997eb0b38a0777edc42211d2ee1a9fd4641d4be24",
+      "host": 113275612,
+      "open": 669203,
+      "r4": "7ea01fb7",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-75.png",
+      "png_sha256": "fd9d5404fcb03263485416603b8291779a4ac5ef6cdbe2ddbbf1c805bea5a50b"
+    },
+    {
+      "file": "lcd-000076.bin",
+      "n": 76,
+      "field": 248,
+      "line": 8991,
+      "digest": "c03335a78ee742d4a2525e1a748bbdf128984208162de05e4af88da79379350a",
+      "center": "dbded24b6d08cc61a3e159b997eb0b38a0777edc42211d2ee1a9fd4641d4be24",
+      "host": 114221327,
+      "open": 671662,
+      "r4": "7ea01fb7",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-76.png",
+      "png_sha256": "6ecd6b8b4b976e83569a146884896f56a8a152f176112a0017c0fabc349eab2e"
+    },
+    {
+      "file": "lcd-000077.bin",
+      "n": 77,
+      "field": 250,
+      "line": 9057,
+      "digest": "c03335a78ee742d4a2525e1a748bbdf128984208162de05e4af88da79379350a",
+      "center": "dbded24b6d08cc61a3e159b997eb0b38a0777edc42211d2ee1a9fd4641d4be24",
+      "host": 115224282,
+      "open": 671662,
+      "r4": "7ea01fb7",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-77.png",
+      "png_sha256": "6ecd6b8b4b976e83569a146884896f56a8a152f176112a0017c0fabc349eab2e"
+    },
+    {
+      "file": "lcd-000078.bin",
+      "n": 78,
+      "field": 252,
+      "line": 9107,
+      "digest": "a06753019632c1cbb642620e69bc5a492a6eb9d5ba20b07b5d176d1d99186ce4",
+      "center": "dbded24b6d08cc61a3e159b997eb0b38a0777edc42211d2ee1a9fd4641d4be24",
+      "host": 116135658,
+      "open": 669203,
+      "r4": "7ea01fb7",
+      "r5": "2a1fdf9d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-78.png",
+      "png_sha256": "fd9d5404fcb03263485416603b8291779a4ac5ef6cdbe2ddbbf1c805bea5a50b"
+    },
+    {
+      "file": "lcd-000079.bin",
+      "n": 79,
+      "field": 254,
+      "line": 9156,
+      "digest": "2789f6b33bf658c2509d66c6cc4a634017f55c935c61c168f675d23d39192dac",
+      "center": "112b9827552cb100a045dec119d24aec4b5ff9f68424e40fca73770bbdcf5d26",
+      "host": 117080408,
+      "open": 671662,
+      "r4": "70813a4a",
+      "r5": "bda9f43d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-79.png",
+      "png_sha256": "9323dd41fa17f3a94387e3a2ca55cd371c66e30a1bfe0fa285236d1f6f2034fe"
+    },
+    {
+      "file": "lcd-000080.bin",
+      "n": 80,
+      "field": 256,
+      "line": 9224,
+      "digest": "f0ff8b775e8b42a35560ce4935948b4ee98300f4f42212637d42c1ebae55f9ac",
+      "center": "112b9827552cb100a045dec119d24aec4b5ff9f68424e40fca73770bbdcf5d26",
+      "host": 117979312,
+      "open": 648226,
+      "r4": "70813a4a",
+      "r5": "921df9bb",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-80.png",
+      "png_sha256": "665e173d54fd9b121c7bc9a3cf182bc6219728c0b2943d3011d8c2779200e934"
+    },
+    {
+      "file": "lcd-000081.bin",
+      "n": 81,
+      "field": 258,
+      "line": 9269,
+      "digest": "e5f7cbc45b071fbe4ac2d76639b6821bdebfded0249bc06331bc555c2b0b212c",
+      "center": "bfd985e0a12c9005bd020fa3e89846ae974d95897b9c9396e7bf918fe316c8b2",
+      "host": 118887443,
+      "open": 649637,
+      "r4": "96984674",
+      "r5": "daef9042",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-81.png",
+      "png_sha256": "002366c389a4146c85fe6bea79738165098f20321a06d4712177c7a18aa37882"
+    },
+    {
+      "file": "lcd-000082.bin",
+      "n": 82,
+      "field": 260,
+      "line": 9298,
+      "digest": "ad687bdb6b2f8532a7895cc83dff9b2e806ffc4c0fd8b8ac35ee3396901f97c5",
+      "center": "bfd985e0a12c9005bd020fa3e89846ae974d95897b9c9396e7bf918fe316c8b2",
+      "host": 119765555,
+      "open": 645693,
+      "r4": "96984674",
+      "r5": "df140130",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-82.png",
+      "png_sha256": "a8d83157188e8a20610879cd5de48d53358f3fdeb6e10c885e767a152b183ddf"
+    },
+    {
+      "file": "lcd-000083.bin",
+      "n": 83,
+      "field": 262,
+      "line": 9345,
+      "digest": "05b9984781aafbed409a92999d1649f7552b536078d962de93fb736c25cae347",
+      "center": "92ca035776e34b5704bf77396113adb1c1c8c2b31fe2dbca63772b6ed8b5308b",
+      "host": 120656713,
+      "open": 645693,
+      "r4": "bddc3e9b",
+      "r5": "df140130",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-83.png",
+      "png_sha256": "f452fa1e738820f2902f71ce82d4556c4f1b01a6a1c2f9e762e0aebb69f7830b"
+    },
+    {
+      "file": "lcd-000084.bin",
+      "n": 84,
+      "field": 264,
+      "line": 9380,
+      "digest": "15aea374f95dce5ca7d9482bb16fc6d4e64c1ea5e8e5379231c6e409b5d9a728",
+      "center": "92ca035776e34b5704bf77396113adb1c1c8c2b31fe2dbca63772b6ed8b5308b",
+      "host": 121568409,
+      "open": 649637,
+      "r4": "bddc3e9b",
+      "r5": "daef9042",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-84.png",
+      "png_sha256": "7c7a7952f244efb0436faecfc31f9f267ca71244b0d8c062c0fa24374b6f16ea"
+    },
+    {
+      "file": "lcd-000085.bin",
+      "n": 85,
+      "field": 266,
+      "line": 9427,
+      "digest": "8834bfdead650fa8ff7d33c9b5fab33dd69c80d98f6e57c593b90cd82335ea2b",
+      "center": "7e6e08c79141012a990e18449aeaf93c0255bac59563e0b37f4767624434ab7d",
+      "host": 122475066,
+      "open": 649637,
+      "r4": "8a9c6ec2",
+      "r5": "daef9042",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-85.png",
+      "png_sha256": "893d9f72a24020c6222e2221839a4b2fecae1440ad179c224bede4d980ada24a"
+    },
+    {
+      "file": "lcd-000086.bin",
+      "n": 86,
+      "field": 268,
+      "line": 9482,
+      "digest": "99c58655980605cc8fd24fdb70888a7bd8e6daeedeebd2cef3e29df6b30a5e4e",
+      "center": "7e6e08c79141012a990e18449aeaf93c0255bac59563e0b37f4767624434ab7d",
+      "host": 123339548,
+      "open": 645693,
+      "r4": "8a9c6ec2",
+      "r5": "df140130",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-86.png",
+      "png_sha256": "04b49a74da868025dc7534ef2ebb6bb880af01a101fcd925b94bc839cf12e1f9"
+    },
+    {
+      "file": "lcd-000087.bin",
+      "n": 87,
+      "field": 270,
+      "line": 9530,
+      "digest": "abc7f4e8d22a7f102b0253ebc75071104263aa17dd2d0bf381b58ae2f43147f9",
+      "center": "b84edd2ef09d2e1836bf3ba097d926728055a91954cf9ff21d1aa810be164541",
+      "host": 124201647,
+      "open": 649637,
+      "r4": "a1ba8c26",
+      "r5": "daef9042",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-87.png",
+      "png_sha256": "f866862b027332e7c4943a9a0f469663f096b3fc92436ec4e9b85e426cad54bd"
+    },
+    {
+      "file": "lcd-000088.bin",
+      "n": 88,
+      "field": 272,
+      "line": 9566,
+      "digest": "4a8c1de799f97f88224a58068accb6db7250ba4ca1b1d169cd24ea3d701a8f4e",
+      "center": "b84edd2ef09d2e1836bf3ba097d926728055a91954cf9ff21d1aa810be164541",
+      "host": 125120952,
+      "open": 645693,
+      "r4": "a1ba8c26",
+      "r5": "df140130",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-88.png",
+      "png_sha256": "cb867892e9493bd7d99d5e422f9a19e6f2e80a86e5b066d332a16a33da30dc6d"
+    },
+    {
+      "file": "lcd-000089.bin",
+      "n": 89,
+      "field": 274,
+      "line": 9609,
+      "digest": "afd6bd84370ea785b98ee718850f4b337b7fe913ed788f40b511a0ecea08625d",
+      "center": "621f98ec5e661dee33875ccd0269d171d5f1e34a37d79f91dc47333347be7b22",
+      "host": 126041128,
+      "open": 647178,
+      "r4": "5e9339fa",
+      "r5": "7bcd2ae2",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-89.png",
+      "png_sha256": "8bb0d563d4da0ce443d9d51c6a9314f1bd5b3af9f58626df5545e108183d0d8e"
+    },
+    {
+      "file": "lcd-000090.bin",
+      "n": 90,
+      "field": 276,
+      "line": 9644,
+      "digest": "9625709c30989decec5234f7f2bc0b8a29b7be48edea6501a533f996b2ab6b4c",
+      "center": "621f98ec5e661dee33875ccd0269d171d5f1e34a37d79f91dc47333347be7b22",
+      "host": 126909191,
+      "open": 645693,
+      "r4": "5e9339fa",
+      "r5": "df140130",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-90.png",
+      "png_sha256": "4942773f5763ae4b48067bd46a9a463f8a5cdfb825460e901e4402842126b635"
+    },
+    {
+      "file": "lcd-000091.bin",
+      "n": 91,
+      "field": 278,
+      "line": 9695,
+      "digest": "5d14d1dc0909132a84a4b2a989704935aaf2ee1656092e0e6ff75b534342d61a",
+      "center": "638a6bc816a252ae9c286f7db0e2bb60af437a3f6695b1b9d766aafa010a2154",
+      "host": 127820895,
+      "open": 649637,
+      "r4": "b1256ffe",
+      "r5": "daef9042",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-91.png",
+      "png_sha256": "6a94dfe033a631f30981ef6fec3765c06939b33b8f971888e9296f1ac0531868"
+    },
+    {
+      "file": "lcd-000092.bin",
+      "n": 92,
+      "field": 280,
+      "line": 9735,
+      "digest": "5d14d1dc0909132a84a4b2a989704935aaf2ee1656092e0e6ff75b534342d61a",
+      "center": "638a6bc816a252ae9c286f7db0e2bb60af437a3f6695b1b9d766aafa010a2154",
+      "host": 128733144,
+      "open": 649637,
+      "r4": "b1256ffe",
+      "r5": "daef9042",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-92.png",
+      "png_sha256": "6a94dfe033a631f30981ef6fec3765c06939b33b8f971888e9296f1ac0531868"
+    },
+    {
+      "file": "lcd-000093.bin",
+      "n": 93,
+      "field": 282,
+      "line": 9768,
+      "digest": "a055c4a7c07bcb304e040f3cccbe4cfdde1812456f45468357e98a8b45f845dd",
+      "center": "674dc960b44e2209d876e42c005c4ef83f619b6eb3b67fd5688b84d7d2617ad8",
+      "host": 129654596,
+      "open": 649637,
+      "r4": "45294700",
+      "r5": "daef9042",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-93.png",
+      "png_sha256": "6693273715c342ea4eeabcb42fa0afdc5a99ea0e64bafbc141c8e6abacbfc769"
+    },
+    {
+      "file": "lcd-000094.bin",
+      "n": 94,
+      "field": 284,
+      "line": 9810,
+      "digest": "bf65cf338679e638be91c9553aeff36089e294df17ba61cdea5e4f8faecd3a8a",
+      "center": "674dc960b44e2209d876e42c005c4ef83f619b6eb3b67fd5688b84d7d2617ad8",
+      "host": 130511467,
+      "open": 645746,
+      "r4": "45294700",
+      "r5": "661b6a73",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-94.png",
+      "png_sha256": "44844c85e71748513ded5a5a81c359b9f369f5e1b07cbd2ff310f63eb0b408f9"
+    },
+    {
+      "file": "lcd-000095.bin",
+      "n": 95,
+      "field": 286,
+      "line": 9858,
+      "digest": "48e580e5042a3d87fcc762e2bfaea4d59d3ec289b064c069da74c2e9fb939259",
+      "center": "375deb6e6ac496e3463a7612988f8a401052ce9efb6968450f2c510bdc4020d3",
+      "host": 131415982,
+      "open": 649690,
+      "r4": "ae2b141a",
+      "r5": "b20fb811",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-95.png",
+      "png_sha256": "fe67f6fe0cefbc2fc07aabcdf02ff0691170a3779a09f8f197caee9523383eae"
+    },
+    {
+      "file": "lcd-000096.bin",
+      "n": 96,
+      "field": 288,
+      "line": 9911,
+      "digest": "e7331141426c070aaac83fdd3c4d9e5f058e93837fd7ab8caa6acf8bee7dbe33",
+      "center": "375deb6e6ac496e3463a7612988f8a401052ce9efb6968450f2c510bdc4020d3",
+      "host": 132276820,
+      "open": 645746,
+      "r4": "ae2b141a",
+      "r5": "661b6a73",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-96.png",
+      "png_sha256": "622cad3d1095b83e450275af4ed689d467d2f9c8dd387432d016ae2ffad3de87"
+    },
+    {
+      "file": "lcd-000097.bin",
+      "n": 97,
+      "field": 290,
+      "line": 9953,
+      "digest": "325a7355a62a3d95dd2e942bc30e64e4dd876fd37ab9544de8efccd6e87936f0",
+      "center": "2bbfc0fed4c60a95d5b6a7092f45027259ee68917dd885d744116d4c83989bb8",
+      "host": 133163448,
+      "open": 649711,
+      "r4": "2362d878",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-97.png",
+      "png_sha256": "f778b29fb81c37f6b41e50a97d547af863ec3dae488ee44b7a57c485be3679e0"
+    },
+    {
+      "file": "lcd-000098.bin",
+      "n": 98,
+      "field": 292,
+      "line": 9988,
+      "digest": "325a7355a62a3d95dd2e942bc30e64e4dd876fd37ab9544de8efccd6e87936f0",
+      "center": "2bbfc0fed4c60a95d5b6a7092f45027259ee68917dd885d744116d4c83989bb8",
+      "host": 134069507,
+      "open": 649711,
+      "r4": "2362d878",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-98.png",
+      "png_sha256": "f778b29fb81c37f6b41e50a97d547af863ec3dae488ee44b7a57c485be3679e0"
+    },
+    {
+      "file": "lcd-000099.bin",
+      "n": 99,
+      "field": 294,
+      "line": 10035,
+      "digest": "050b73b1ca92dffb9add697023b736c9a3a98f674e0713db18aeb7e3c082f802",
+      "center": "5297bb8d92f1bfe61f54e3622e1df3e86c3f291d42416e818955e4d6b712e006",
+      "host": 135063941,
+      "open": 645767,
+      "r4": "a89fee11",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-99.png",
+      "png_sha256": "10ec3154e48dd0adcf200bacbfc20cf2928027da3a0bc4e78fb67ddff1740343"
+    },
+    {
+      "file": "lcd-000100.bin",
+      "n": 100,
+      "field": 296,
+      "line": 10075,
+      "digest": "050b73b1ca92dffb9add697023b736c9a3a98f674e0713db18aeb7e3c082f802",
+      "center": "5297bb8d92f1bfe61f54e3622e1df3e86c3f291d42416e818955e4d6b712e006",
+      "host": 135974365,
+      "open": 645767,
+      "r4": "a89fee11",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-100.png",
+      "png_sha256": "10ec3154e48dd0adcf200bacbfc20cf2928027da3a0bc4e78fb67ddff1740343"
+    },
+    {
+      "file": "lcd-000101.bin",
+      "n": 101,
+      "field": 298,
+      "line": 10114,
+      "digest": "1292ad912a34513a1306e356ee9ba93cb02c77018063083ac89db3176f9fda03",
+      "center": "abae9b0b7218cfd9a44915e2c348d0adc4eb8cbfced0e9718c4c556c2ac2134d",
+      "host": 136924486,
+      "open": 649711,
+      "r4": "7937b6a7",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-101.png",
+      "png_sha256": "a51a32bdb2c8aee54190db6bcac82a2c6f93bd7df3f4e925f66906279849aa12"
+    },
+    {
+      "file": "lcd-000102.bin",
+      "n": 102,
+      "field": 300,
+      "line": 10152,
+      "digest": "608c42e280a351cf132dcdcdd4dc7c9856f6d32e33e30f9fa58f3fc69267d77a",
+      "center": "abae9b0b7218cfd9a44915e2c348d0adc4eb8cbfced0e9718c4c556c2ac2134d",
+      "host": 137804992,
+      "open": 645767,
+      "r4": "7937b6a7",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-102.png",
+      "png_sha256": "70a9a2a00be16c2f4a658f212dbf294892e502ad0f68ca4a9aeb72cef8054f14"
+    },
+    {
+      "file": "lcd-000103.bin",
+      "n": 103,
+      "field": 302,
+      "line": 10205,
+      "digest": "06ce21f6e00844df06ca235aacb2d1da4e9df52a469b30c3a1816923a15b6d97",
+      "center": "a19d67e08f3a2c818c6b353940a789f709c44002a1aa9c874cb9e1a555f7f2f6",
+      "host": 138691185,
+      "open": 0,
+      "r4": "a89fee11",
+      "r5": "be1c5f74",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-103.png",
+      "png_sha256": "178397826014d6c0113d72a2a12ac020ec40d19668c15b11c2cc2f5db8ae8b26"
+    },
+    {
+      "file": "lcd-000104.bin",
+      "n": 104,
+      "field": 304,
+      "line": 10242,
+      "digest": "c59a74242552237483263bf6feabd44ad6b51756f15fb7f1c4352a7829bcae2c",
+      "center": "325976c1b869fb451c521fcc5bf7717b246f880b20684f3316493bcf7d042ff5",
+      "host": 139509765,
+      "open": 0,
+      "r4": "a89fee11",
+      "r5": "ca2d8027",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-104.png",
+      "png_sha256": "c6330ae81a2dec6163071815ff8a779d3c9d9e5af25c1f95fdabd4193f40a5e3"
+    },
+    {
+      "file": "lcd-000105.bin",
+      "n": 105,
+      "field": 306,
+      "line": 10291,
+      "digest": "06ce21f6e00844df06ca235aacb2d1da4e9df52a469b30c3a1816923a15b6d97",
+      "center": "a19d67e08f3a2c818c6b353940a789f709c44002a1aa9c874cb9e1a555f7f2f6",
+      "host": 140362028,
+      "open": 0,
+      "r4": "4698f9d5",
+      "r5": "be1c5f74",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-105.png",
+      "png_sha256": "178397826014d6c0113d72a2a12ac020ec40d19668c15b11c2cc2f5db8ae8b26"
+    },
+    {
+      "file": "lcd-000106.bin",
+      "n": 106,
+      "field": 308,
+      "line": 10329,
+      "digest": "ad6d151daf1d428e9bb0a6ca34a4cfd427a3010ded26fc2caabb44fccd7ab6e3",
+      "center": "f75af21ed09cef6a3c2bdce08599d12db763104840e5cc25a0c6d765a61acd4f",
+      "host": 141259443,
+      "open": 0,
+      "r4": "4698f9d5",
+      "r5": "d2f1395e",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-106.png",
+      "png_sha256": "dc9b3e60c6c05c07ce2827aacf9f44750f8139bd86b3b46e038637d61f5d41ef"
+    },
+    {
+      "file": "lcd-000107.bin",
+      "n": 107,
+      "field": 310,
+      "line": 10364,
+      "digest": "5cf4aff0977edd8b1444236f315d075abf6012b7b7cae0b37a11fe4d2046b9c1",
+      "center": "09ffb89dc67b62aa55d6aeb3752ded84a5cb875f8cac0af76d502bc0190f0cc2",
+      "host": 142122886,
+      "open": 0,
+      "r4": "1616d717",
+      "r5": "04049b4f",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-107.png",
+      "png_sha256": "b913288bbab46c28d360621e1c79d89c7d92813ba16a8df6ce0f9ed700c236ff"
+    },
+    {
+      "file": "lcd-000108.bin",
+      "n": 108,
+      "field": 312,
+      "line": 10407,
+      "digest": "b8536c9e7fe872d0dce197f404f8842b25349d2d0e2ec9d0c1b58976eff894eb",
+      "center": "d241a199709024637f42bd22993e79d8b248101579ca73282996bfee93010c66",
+      "host": 142987907,
+      "open": 0,
+      "r4": "1616d717",
+      "r5": "0ef747c5",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-108.png",
+      "png_sha256": "6522fbb788c2f7fe7900034f19a4e4568dbe0b34e402f5ffd4bbb6722f3061d0"
+    },
+    {
+      "file": "lcd-000109.bin",
+      "n": 109,
+      "field": 314,
+      "line": 10451,
+      "digest": "b8536c9e7fe872d0dce197f404f8842b25349d2d0e2ec9d0c1b58976eff894eb",
+      "center": "d241a199709024637f42bd22993e79d8b248101579ca73282996bfee93010c66",
+      "host": 143815062,
+      "open": 0,
+      "r4": "31e8773f",
+      "r5": "0ef747c5",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-109.png",
+      "png_sha256": "6522fbb788c2f7fe7900034f19a4e4568dbe0b34e402f5ffd4bbb6722f3061d0"
+    },
+    {
+      "file": "lcd-000110.bin",
+      "n": 110,
+      "field": 316,
+      "line": 10504,
+      "digest": "d32fae2983a6ad286d46e772984341c5d3202c6228af98655aa3c895358795c2",
+      "center": "75505f100d32e656ffc70d7cd01ae1e2f1896aad7d7f20976cc94370b0ef03f1",
+      "host": 144636185,
+      "open": 0,
+      "r4": "31e8773f",
+      "r5": "4bb18b27",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-110.png",
+      "png_sha256": "638ae2520f0507edcbbc3bdf5a11e5a1f3beec2692348330bcfdca285392ca18"
+    },
+    {
+      "file": "lcd-000111.bin",
+      "n": 111,
+      "field": 318,
+      "line": 10546,
+      "digest": "47daad0c5258130ef99eeb9c7cda6abf37ce087a1f3f4af221757ceab206781a",
+      "center": "cb81dd19e40493d541f1219658ee63dd995ff02dd44395100818707ca742433d",
+      "host": 145519640,
+      "open": 0,
+      "r4": "e40bdf94",
+      "r5": "0aac1a22",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-111.png",
+      "png_sha256": "dfec495710b56523877f66dafd37578b8ba9fc76c50e9abc7853ba705619eef2"
+    },
+    {
+      "file": "lcd-000112.bin",
+      "n": 112,
+      "field": 320,
+      "line": 10592,
+      "digest": "47daad0c5258130ef99eeb9c7cda6abf37ce087a1f3f4af221757ceab206781a",
+      "center": "cb81dd19e40493d541f1219658ee63dd995ff02dd44395100818707ca742433d",
+      "host": 146393905,
+      "open": 0,
+      "r4": "e40bdf94",
+      "r5": "0aac1a22",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-112.png",
+      "png_sha256": "dfec495710b56523877f66dafd37578b8ba9fc76c50e9abc7853ba705619eef2"
+    },
+    {
+      "file": "lcd-000113.bin",
+      "n": 113,
+      "field": 322,
+      "line": 10641,
+      "digest": "0f4662756ffac4aa715f8a652b45ec80bf76cbe04d8d5065a934709d535291c4",
+      "center": "2cd13dae81e2ea2f745abd223284fbfa792eded247fd8771f54399c9090c84b4",
+      "host": 147205663,
+      "open": 0,
+      "r4": "f3bb4788",
+      "r5": "ca2b3a58",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-113.png",
+      "png_sha256": "697cd0494561cc907347ea966d74898b5e6e6c7e1d5f90a748599407d8ec1b73"
+    },
+    {
+      "file": "lcd-000114.bin",
+      "n": 114,
+      "field": 324,
+      "line": 10669,
+      "digest": "0f4662756ffac4aa715f8a652b45ec80bf76cbe04d8d5065a934709d535291c4",
+      "center": "2cd13dae81e2ea2f745abd223284fbfa792eded247fd8771f54399c9090c84b4",
+      "host": 147996936,
+      "open": 0,
+      "r4": "f3bb4788",
+      "r5": "ca2b3a58",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-114.png",
+      "png_sha256": "697cd0494561cc907347ea966d74898b5e6e6c7e1d5f90a748599407d8ec1b73"
+    },
+    {
+      "file": "lcd-000115.bin",
+      "n": 115,
+      "field": 326,
+      "line": 10716,
+      "digest": "efe97360276b675a8e979573bee39e493a1df59a4025507fd4ba7459c16de303",
+      "center": "f3b89c912f7a4bbaf846c5a61d625e35f82497f3788ea622288e8299827678b9",
+      "host": 148803528,
+      "open": 0,
+      "r4": "50fa6e2c",
+      "r5": "9695dc55",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-115.png",
+      "png_sha256": "983891b6790491ffd30b1d1146d1055cd484b1fadbac979ef222483346ef215a"
+    },
+    {
+      "file": "lcd-000116.bin",
+      "n": 116,
+      "field": 328,
+      "line": 10752,
+      "digest": "efe97360276b675a8e979573bee39e493a1df59a4025507fd4ba7459c16de303",
+      "center": "f3b89c912f7a4bbaf846c5a61d625e35f82497f3788ea622288e8299827678b9",
+      "host": 149543152,
+      "open": 0,
+      "r4": "50fa6e2c",
+      "r5": "9695dc55",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-116.png",
+      "png_sha256": "983891b6790491ffd30b1d1146d1055cd484b1fadbac979ef222483346ef215a"
+    },
+    {
+      "file": "lcd-000117.bin",
+      "n": 117,
+      "field": 330,
+      "line": 10797,
+      "digest": "efe97360276b675a8e979573bee39e493a1df59a4025507fd4ba7459c16de303",
+      "center": "f3b89c912f7a4bbaf846c5a61d625e35f82497f3788ea622288e8299827678b9",
+      "host": 150364230,
+      "open": 0,
+      "r4": "4c9c6050",
+      "r5": "9695dc55",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-117.png",
+      "png_sha256": "983891b6790491ffd30b1d1146d1055cd484b1fadbac979ef222483346ef215a"
+    },
+    {
+      "file": "lcd-000118.bin",
+      "n": 118,
+      "field": 332,
+      "line": 10850,
+      "digest": "2ccb61db05f60713c1a8f1a000f44c97272fb3c3410f0fd0091f54ff1608c9a0",
+      "center": "9c3b6cca705e4dbe5e40969581b423261f89a5b87166eacff6872bc9dbc30b06",
+      "host": 151219559,
+      "open": 0,
+      "r4": "4c9c6050",
+      "r5": "4b6c19f6",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-118.png",
+      "png_sha256": "581e81c809847a84d448295116718a5c19ae412095a3379e2e856f005b533a96"
+    },
+    {
+      "file": "lcd-000119.bin",
+      "n": 119,
+      "field": 334,
+      "line": 10900,
+      "digest": "9f23fa94984c8e56eeda7cc0f15d272d57367d07bc4d3695fa5fd2da640a7658",
+      "center": "f7517741a479d9c07c26cc15a34cbe2572a260595cd7226d911b2888b8a08103",
+      "host": 152088318,
+      "open": 0,
+      "r4": "88ac8bb4",
+      "r5": "12668d2d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-119.png",
+      "png_sha256": "b0730c2614f2769fdbab4d5f94ab88460e7cd83ecc990794c9c343ecae85a58f"
+    },
+    {
+      "file": "lcd-000120.bin",
+      "n": 120,
+      "field": 336,
+      "line": 10935,
+      "digest": "e6c4391b207d0051a36cad2796848f2cc06f0742750f174f887ffffabcc574da",
+      "center": "8994bc9d06fac46f53d5d96296d0130e177735443df667af0fbdcba39ae05a66",
+      "host": 152875995,
+      "open": 0,
+      "r4": "88ac8bb4",
+      "r5": "dceb67fd",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-120.png",
+      "png_sha256": "297b7400e2193ca4b2354feca81476851494efa0963aee0314ffbf03656e1427"
+    },
+    {
+      "file": "lcd-000121.bin",
+      "n": 121,
+      "field": 338,
+      "line": 10978,
+      "digest": "bc74e63c3ff2efbdddd0c80a6d758aef227c01c3b5a652cfc4c68124bbdf0e02",
+      "center": "44757dae5b935972407a405d625d5b527bef0325abad3c6cfaff53239c97518a",
+      "host": 153691991,
+      "open": 0,
+      "r4": "a2866da8",
+      "r5": "f363ebe3",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-121.png",
+      "png_sha256": "cc3915e93cb8c99241ef9d54280266c374eb89d130b1fb9c8060d483aea1185f"
+    },
+    {
+      "file": "lcd-000122.bin",
+      "n": 122,
+      "field": 340,
+      "line": 11008,
+      "digest": "bc74e63c3ff2efbdddd0c80a6d758aef227c01c3b5a652cfc4c68124bbdf0e02",
+      "center": "44757dae5b935972407a405d625d5b527bef0325abad3c6cfaff53239c97518a",
+      "host": 154469332,
+      "open": 0,
+      "r4": "a2866da8",
+      "r5": "f363ebe3",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-122.png",
+      "png_sha256": "cc3915e93cb8c99241ef9d54280266c374eb89d130b1fb9c8060d483aea1185f"
+    },
+    {
+      "file": "lcd-000123.bin",
+      "n": 123,
+      "field": 342,
+      "line": 11049,
+      "digest": "2c278042484d7c8c814f866a14cf644c4a9d1129319add54206a950c17bb138a",
+      "center": "6365275c84d0db63dc7f075564b28e9beba4292cb4ee3abe9f9b14f1b2335e9a",
+      "host": 155271899,
+      "open": 0,
+      "r4": "b5147cec",
+      "r5": "935acd29",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-123.png",
+      "png_sha256": "dbf8e72682c30a91e63637a11ebb871aede225645eda8a5c7cd95feb86e37c44"
+    },
+    {
+      "file": "lcd-000124.bin",
+      "n": 124,
+      "field": 344,
+      "line": 11081,
+      "digest": "2c278042484d7c8c814f866a14cf644c4a9d1129319add54206a950c17bb138a",
+      "center": "6365275c84d0db63dc7f075564b28e9beba4292cb4ee3abe9f9b14f1b2335e9a",
+      "host": 156027280,
+      "open": 0,
+      "r4": "b5147cec",
+      "r5": "935acd29",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-124.png",
+      "png_sha256": "dbf8e72682c30a91e63637a11ebb871aede225645eda8a5c7cd95feb86e37c44"
+    },
+    {
+      "file": "lcd-000125.bin",
+      "n": 125,
+      "field": 346,
+      "line": 11126,
+      "digest": "34d271632f54237fb1c1c8d541947c889767dd57c4db8b5c9b8e55358d24167e",
+      "center": "3f67a22efa7c7b8d12358011ae0ea2bcfa4765de7b7c37238e90d62a0b16e21e",
+      "host": 156819191,
+      "open": 0,
+      "r4": "0fee3677",
+      "r5": "4b49c241",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-125.png",
+      "png_sha256": "2445249c9e3980014cd539783abef0913be7b4ebced6141e9492c2f896d9572e"
+    },
+    {
+      "file": "lcd-000126.bin",
+      "n": 126,
+      "field": 348,
+      "line": 11163,
+      "digest": "34d271632f54237fb1c1c8d541947c889767dd57c4db8b5c9b8e55358d24167e",
+      "center": "3f67a22efa7c7b8d12358011ae0ea2bcfa4765de7b7c37238e90d62a0b16e21e",
+      "host": 157632173,
+      "open": 0,
+      "r4": "0fee3677",
+      "r5": "4b49c241",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-126.png",
+      "png_sha256": "2445249c9e3980014cd539783abef0913be7b4ebced6141e9492c2f896d9572e"
+    },
+    {
+      "file": "lcd-000127.bin",
+      "n": 127,
+      "field": 350,
+      "line": 11212,
+      "digest": "fa550d19d12103caaf99a4e8aa6cb1861bfd74981ef8bd6c792baeaea62b8c50",
+      "center": "5cd1c60721914db4aeefe4f10e57ec1e016dcb83ce8dd70bbfc4403f0b0190e7",
+      "host": 158575027,
+      "open": 0,
+      "r4": "14c3a05e",
+      "r5": "cf160db1",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-127.png",
+      "png_sha256": "2b7f85111952d587e94511ff1a4a334787d4be0994f49688b4404394ff929ef8"
+    },
+    {
+      "file": "lcd-000128.bin",
+      "n": 128,
+      "field": 352,
+      "line": 11255,
+      "digest": "bd0c516b2ac3a5b6eee284303b78926b0ce2871a1daf8733339adcc76e59c558",
+      "center": "5d1c2a96d04154b7f5a2d8b9c8e6d4937ed445a7c0e4cbb07f747a5c8bdc051d",
+      "host": 159367778,
+      "open": 0,
+      "r4": "14c3a05e",
+      "r5": "781221c9",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-128.png",
+      "png_sha256": "7480ccce6412e9002ce0955369423404a01291e621a485d9358c518b44b04500"
+    },
+    {
+      "file": "lcd-000129.bin",
+      "n": 129,
+      "field": 354,
+      "line": 11292,
+      "digest": "bd0c516b2ac3a5b6eee284303b78926b0ce2871a1daf8733339adcc76e59c558",
+      "center": "5d1c2a96d04154b7f5a2d8b9c8e6d4937ed445a7c0e4cbb07f747a5c8bdc051d",
+      "host": 160289118,
+      "open": 0,
+      "r4": "ed905fd2",
+      "r5": "781221c9",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-129.png",
+      "png_sha256": "7480ccce6412e9002ce0955369423404a01291e621a485d9358c518b44b04500"
+    },
+    {
+      "file": "lcd-000130.bin",
+      "n": 130,
+      "field": 356,
+      "line": 11338,
+      "digest": "72a4299c350b892399e401429b207b2dfd7f841362066beec25c51db60c297bd",
+      "center": "53e4cb808b9cc1d97047a6f2f262335acd96e31aab9c2c9e99b844f3e3d23f78",
+      "host": 161100398,
+      "open": 0,
+      "r4": "ed905fd2",
+      "r5": "5b860a0b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-130.png",
+      "png_sha256": "431801ac038c78345388e8b6752916b741c7eb4738e334ec3eacc93c322bf248"
+    },
+    {
+      "file": "lcd-000131.bin",
+      "n": 131,
+      "field": 358,
+      "line": 11387,
+      "digest": "b674bd9f2f949be6660be0e44a970b8ae0f9d64dd8f48964ae6e8454fb826b33",
+      "center": "53e4cb808b9cc1d97047a6f2f262335acd96e31aab9c2c9e99b844f3e3d23f78",
+      "host": 161911816,
+      "open": 0,
+      "r4": "1fd9708d",
+      "r5": "5875e9df",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-131.png",
+      "png_sha256": "08060657ba77d46e82ba0acc63b7e68ed2f24dbfbd56fdafa3ed72cad15a20e0"
+    },
+    {
+      "file": "lcd-000132.bin",
+      "n": 132,
+      "field": 360,
+      "line": 11436,
+      "digest": "5e679a4ee9b96553295a16ad11368d42409ee80acb0160cda44237b8144e5ac1",
+      "center": "161fb67cb6056edcdb264d23d722681dd51bf61de528670f591029c2009e674e",
+      "host": 162648510,
+      "open": 0,
+      "r4": "1fd9708d",
+      "r5": "f9887510",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-132.png",
+      "png_sha256": "55fe253bd749885974529eda0feac117b068e3e6e83ee6fe4cb1a27fb4175475"
+    },
+    {
+      "file": "lcd-000133.bin",
+      "n": 133,
+      "field": 362,
+      "line": 11470,
+      "digest": "5e679a4ee9b96553295a16ad11368d42409ee80acb0160cda44237b8144e5ac1",
+      "center": "161fb67cb6056edcdb264d23d722681dd51bf61de528670f591029c2009e674e",
+      "host": 163466809,
+      "open": 0,
+      "r4": "a896faa3",
+      "r5": "f9887510",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-133.png",
+      "png_sha256": "55fe253bd749885974529eda0feac117b068e3e6e83ee6fe4cb1a27fb4175475"
+    },
+    {
+      "file": "lcd-000134.bin",
+      "n": 134,
+      "field": 364,
+      "line": 11514,
+      "digest": "fb8c0ba74760543647cc027f74c7b2295ff382e84d155fd85d903c6f213b50f4",
+      "center": "44757dae5b935972407a405d625d5b527bef0325abad3c6cfaff53239c97518a",
+      "host": 164222560,
+      "open": 0,
+      "r4": "a896faa3",
+      "r5": "7bca2d72",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-134.png",
+      "png_sha256": "74aa86150502ee202c4f478dfdadb210c61d0fc00af103b87fba531d25c0422c"
+    },
+    {
+      "file": "lcd-000135.bin",
+      "n": 135,
+      "field": 366,
+      "line": 11548,
+      "digest": "fb8c0ba74760543647cc027f74c7b2295ff382e84d155fd85d903c6f213b50f4",
+      "center": "44757dae5b935972407a405d625d5b527bef0325abad3c6cfaff53239c97518a",
+      "host": 165036358,
+      "open": 0,
+      "r4": "1fd9708d",
+      "r5": "7bca2d72",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-135.png",
+      "png_sha256": "74aa86150502ee202c4f478dfdadb210c61d0fc00af103b87fba531d25c0422c"
+    },
+    {
+      "file": "lcd-000136.bin",
+      "n": 136,
+      "field": 368,
+      "line": 11593,
+      "digest": "fb8c0ba74760543647cc027f74c7b2295ff382e84d155fd85d903c6f213b50f4",
+      "center": "44757dae5b935972407a405d625d5b527bef0325abad3c6cfaff53239c97518a",
+      "host": 165942211,
+      "open": 0,
+      "r4": "1fd9708d",
+      "r5": "7bca2d72",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-136.png",
+      "png_sha256": "74aa86150502ee202c4f478dfdadb210c61d0fc00af103b87fba531d25c0422c"
+    },
+    {
+      "file": "lcd-000137.bin",
+      "n": 137,
+      "field": 370,
+      "line": 11647,
+      "digest": "f55be48da1ba61d642a48c0d6a1012473b27028397a1d1f7d56d752493d45484",
+      "center": "474d1f9a7d1547e36d04cb5474b102e9c22ad8309f4d1ce50bef628e779d2167",
+      "host": 166876899,
+      "open": 645767,
+      "r4": "ed905fd2",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-137.png",
+      "png_sha256": "98be06a83e70dfb93952edd991a8116b98762556452b4660cb6c02de3b81eca0"
+    },
+    {
+      "file": "lcd-000138.bin",
+      "n": 138,
+      "field": 372,
+      "line": 11687,
+      "digest": "bf60d1973c15ddf38b90dbf62ce72b0f364f6c0c8d0d4392d2b5684eac97910e",
+      "center": "474d1f9a7d1547e36d04cb5474b102e9c22ad8309f4d1ce50bef628e779d2167",
+      "host": 167714183,
+      "open": 649711,
+      "r4": "ed905fd2",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-138.png",
+      "png_sha256": "590103bc2e1c571904d09a6a5e6f63200f5df599d4d85c302cb90956a44c1180"
+    },
+    {
+      "file": "lcd-000139.bin",
+      "n": 139,
+      "field": 374,
+      "line": 11730,
+      "digest": "f5dc1b4030cc5ed0b94b04f30eb165ad8a0221727c3f2a4bedd57d644d2f04b5",
+      "center": "313543f39b5e3c55fdeff345ca05a36d2bd55ebb4d2ce0c944978e12c38ffd19",
+      "host": 168591986,
+      "open": 645767,
+      "r4": "14c3a05e",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-139.png",
+      "png_sha256": "c5222742987a785a22b7cf393c45c67dc4316873645168d6dfe5c0c8b73082ad"
+    },
+    {
+      "file": "lcd-000140.bin",
+      "n": 140,
+      "field": 376,
+      "line": 11761,
+      "digest": "f5dc1b4030cc5ed0b94b04f30eb165ad8a0221727c3f2a4bedd57d644d2f04b5",
+      "center": "313543f39b5e3c55fdeff345ca05a36d2bd55ebb4d2ce0c944978e12c38ffd19",
+      "host": 169406236,
+      "open": 645767,
+      "r4": "14c3a05e",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-140.png",
+      "png_sha256": "c5222742987a785a22b7cf393c45c67dc4316873645168d6dfe5c0c8b73082ad"
+    },
+    {
+      "file": "lcd-000141.bin",
+      "n": 141,
+      "field": 378,
+      "line": 11824,
+      "digest": "4199c8f33e7150aa00407f3cd491fd3c197ef68a239e78148a76749dd1afff79",
+      "center": "3cbbd8a52b9e42b790672574d63fe6a1628cb5ee5d5cd199a4046b1e5a685571",
+      "host": 170237034,
+      "open": 649711,
+      "r4": "0fee3677",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-141.png",
+      "png_sha256": "4e78004f4a09f43d26a318a3df6ef8d613835f9130bdb43e77bb58bf37537ca3"
+    },
+    {
+      "file": "lcd-000142.bin",
+      "n": 142,
+      "field": 380,
+      "line": 11858,
+      "digest": "4199c8f33e7150aa00407f3cd491fd3c197ef68a239e78148a76749dd1afff79",
+      "center": "3cbbd8a52b9e42b790672574d63fe6a1628cb5ee5d5cd199a4046b1e5a685571",
+      "host": 171037863,
+      "open": 649711,
+      "r4": "0fee3677",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-142.png",
+      "png_sha256": "4e78004f4a09f43d26a318a3df6ef8d613835f9130bdb43e77bb58bf37537ca3"
+    },
+    {
+      "file": "lcd-000143.bin",
+      "n": 143,
+      "field": 382,
+      "line": 11907,
+      "digest": "1cde16262b1b81a721f92b81735e3e572027b135e455971409bc2e143e33e371",
+      "center": "585e2b11fd693b85305039839f77d66781f872f3d933c30c2a36e2b2156ac747",
+      "host": 171897653,
+      "open": 645767,
+      "r4": "b5147cec",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-143.png",
+      "png_sha256": "5fbcbc660c24b2f27093d64f6838eea978f446b8a2410d80310124417e892168"
+    },
+    {
+      "file": "lcd-000144.bin",
+      "n": 144,
+      "field": 384,
+      "line": 11950,
+      "digest": "cce4eac874647c2ca26d2a515d39ec571b6927ad297a9bf60a27f2228f0bacb7",
+      "center": "585e2b11fd693b85305039839f77d66781f872f3d933c30c2a36e2b2156ac747",
+      "host": 172721848,
+      "open": 649711,
+      "r4": "b5147cec",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-144.png",
+      "png_sha256": "9ebe50c1dd1518ae14ec7dc9d8c5991b790c03151faa39cafd1e466f7ab8824a"
+    },
+    {
+      "file": "lcd-000145.bin",
+      "n": 145,
+      "field": 386,
+      "line": 11997,
+      "digest": "0dd2d3eed44ce4443bfb26a1e6128aa70bb2c0981740128136282bc871074c86",
+      "center": "07a6de6e40229a3b7163316a30f89bc239899fabedd981766ca2d69b05189f10",
+      "host": 173629842,
+      "open": 645767,
+      "r4": "a2866da8",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-145.png",
+      "png_sha256": "2fd03e5f484ce3c8eecc75c6e8efc9cec943202ec02c0b729d2c5f1b88853ff6"
+    },
+    {
+      "file": "lcd-000146.bin",
+      "n": 146,
+      "field": 388,
+      "line": 12040,
+      "digest": "07312ec5a673124b884ebb96602decce035c9af80aecb563861836f725f1cc88",
+      "center": "07a6de6e40229a3b7163316a30f89bc239899fabedd981766ca2d69b05189f10",
+      "host": 174548528,
+      "open": 649711,
+      "r4": "a2866da8",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-146.png",
+      "png_sha256": "bf2eebbe025389741ad8330226340348c7d76131ce8c059276e811817a1b95af"
+    },
+    {
+      "file": "lcd-000147.bin",
+      "n": 147,
+      "field": 390,
+      "line": 12092,
+      "digest": "0c172044af82451bf2f14242a16614ea4487735f1636a812d5a72059f312efbe",
+      "center": "24ca157d987130e6e947af90ac690e4deed99bd21b5f5030df928b084611eee7",
+      "host": 175432076,
+      "open": 648226,
+      "r4": "88ac8bb4",
+      "r5": "921df9bb",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-147.png",
+      "png_sha256": "4a8ce8367a80a993a418ac308032559e3503010cf495daf3c76ce3ca63648d8f"
+    },
+    {
+      "file": "lcd-000148.bin",
+      "n": 148,
+      "field": 392,
+      "line": 12131,
+      "digest": "2454e6b0a6cd774928f1ccbde05c65675af385079db7357eebdb2c83d0ffec0a",
+      "center": "24ca157d987130e6e947af90ac690e4deed99bd21b5f5030df928b084611eee7",
+      "host": 176292723,
+      "open": 645767,
+      "r4": "88ac8bb4",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-148.png",
+      "png_sha256": "4f33655ce12d3e0681b76f1ffaeda965caf62276639bda9433894402b7291287"
+    },
+    {
+      "file": "lcd-000149.bin",
+      "n": 149,
+      "field": 394,
+      "line": 12178,
+      "digest": "a9eafa1d867d6b41cc870d14a9bf6745c3ddf2e8d77422a67caecf264b3d2484",
+      "center": "d44c331b326f54320ee91a0c3a816138eb3a1cb8a7b1613c9069b46319135f7e",
+      "host": 177091383,
+      "open": 649711,
+      "r4": "4c9c6050",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-149.png",
+      "png_sha256": "eb4c0d1245c325be3ecb60345c63235b235d0d728f6eaa29fcdbeb8e0896a301"
+    },
+    {
+      "file": "lcd-000150.bin",
+      "n": 150,
+      "field": 396,
+      "line": 12221,
+      "digest": "f02e050047dcb9c0cc23c2855331e4fc6a32aaf3ac32d20ca594ab59ee656400",
+      "center": "d44c331b326f54320ee91a0c3a816138eb3a1cb8a7b1613c9069b46319135f7e",
+      "host": 177833107,
+      "open": 645767,
+      "r4": "4c9c6050",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-150.png",
+      "png_sha256": "29aa0de93ffd0e974e686db214e54246affcef3a2ca1a7d42df1e42d41f92dc0"
+    },
+    {
+      "file": "lcd-000151.bin",
+      "n": 151,
+      "field": 398,
+      "line": 12273,
+      "digest": "6553769c5dc9774da7442c9d3cf68276dd31efad0d30cd72098b4149a85683f6",
+      "center": "74fae40b76404c8651d6cd7315e4a78e407e78acb656a3cc5ccb683cba9c3b54",
+      "host": 178646954,
+      "open": 649711,
+      "r4": "50fa6e2c",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-151.png",
+      "png_sha256": "a9c0c5bf7c8110a4e6927d43a006b0d3149412c178cd7c7c8ed91c184e34e468"
+    },
+    {
+      "file": "lcd-000152.bin",
+      "n": 152,
+      "field": 400,
+      "line": 12309,
+      "digest": "57be2523b743dac285701d0bb0b120ed7d43607f6cc2886b5534788f569e7060",
+      "center": "74fae40b76404c8651d6cd7315e4a78e407e78acb656a3cc5ccb683cba9c3b54",
+      "host": 179470522,
+      "open": 645767,
+      "r4": "50fa6e2c",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-152.png",
+      "png_sha256": "6100760090eadffe9365fa4c6929fc4ca0060a755dfed49f492552c58127b25f"
+    },
+    {
+      "file": "lcd-000153.bin",
+      "n": 153,
+      "field": 402,
+      "line": 12353,
+      "digest": "b6b261611992f1d013e18760f6c8d2c2cf3be77b2bd5df739af1d9cc9630414c",
+      "center": "a63529705e5ca48a0e207d83bb86c9c3980da3d174c8507b4bdf0e91241f3873",
+      "host": 180289147,
+      "open": 649711,
+      "r4": "f3bb4788",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-153.png",
+      "png_sha256": "d6ebf5fcb1876d90146b6e3d1210afdac2d2f525b397a458cdf2d69b992df27e"
+    },
+    {
+      "file": "lcd-000154.bin",
+      "n": 154,
+      "field": 404,
+      "line": 12403,
+      "digest": "b6b261611992f1d013e18760f6c8d2c2cf3be77b2bd5df739af1d9cc9630414c",
+      "center": "a63529705e5ca48a0e207d83bb86c9c3980da3d174c8507b4bdf0e91241f3873",
+      "host": 181109679,
+      "open": 649711,
+      "r4": "f3bb4788",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-154.png",
+      "png_sha256": "d6ebf5fcb1876d90146b6e3d1210afdac2d2f525b397a458cdf2d69b992df27e"
+    },
+    {
+      "file": "lcd-000155.bin",
+      "n": 155,
+      "field": 406,
+      "line": 12451,
+      "digest": "85b397034b3915610e188b76bfddc0e2d9b1911a7780c7911d560f1cb5e4678d",
+      "center": "42381e70ec76a0a96dfe09727cce09c3456d684bd9bf06a869a95f24d39c3c76",
+      "host": 181972609,
+      "open": 645767,
+      "r4": "e40bdf94",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-155.png",
+      "png_sha256": "f299316b24deaff9b5df5829604b42be9215706847dfa634f2b6e5e11c025e1a"
+    },
+    {
+      "file": "lcd-000156.bin",
+      "n": 156,
+      "field": 408,
+      "line": 12484,
+      "digest": "03748a7a2b66480af907e208a4dea8b62adb83fcf7d5d67936d09cee5c4baed5",
+      "center": "42381e70ec76a0a96dfe09727cce09c3456d684bd9bf06a869a95f24d39c3c76",
+      "host": 182818064,
+      "open": 649711,
+      "r4": "e40bdf94",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-156.png",
+      "png_sha256": "7e1c9748d6fa980d3c1856653757d704e4a256fa262185ed6f84be490fdcc38c"
+    },
+    {
+      "file": "lcd-000157.bin",
+      "n": 157,
+      "field": 410,
+      "line": 12532,
+      "digest": "561628ef2a4c03c16ad10724b420c6616c062134cd29166f826d5ba9b0c81b45",
+      "center": "6827876839bdb9d55006c845974546eb92c6f5eed4d7972855f0999da4d61e3f",
+      "host": 183676036,
+      "open": 649711,
+      "r4": "31e8773f",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-157.png",
+      "png_sha256": "fa341f911ab534139f7d772663ddd292897f86418903f7f5f9dca0aa3ee2fd00"
+    },
+    {
+      "file": "lcd-000158.bin",
+      "n": 158,
+      "field": 412,
+      "line": 12569,
+      "digest": "8915c6a3d8fa35cfecd349a6a4e0e7ff3ac0259ee8877b0febda7829d3aaeed5",
+      "center": "6827876839bdb9d55006c845974546eb92c6f5eed4d7972855f0999da4d61e3f",
+      "host": 184550764,
+      "open": 645767,
+      "r4": "31e8773f",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-158.png",
+      "png_sha256": "0e475ec632b76aeed49936c709708e3902e532daeacbd51f3c48581194eecc89"
+    },
+    {
+      "file": "lcd-000159.bin",
+      "n": 159,
+      "field": 414,
+      "line": 12602,
+      "digest": "d8c2a76051570b8ab6baa17f1fd6c7faf08bbf67c289a8dffb7eacf40e53acac",
+      "center": "be34d703f18c3f01216f6930bd41906d8aaa1abc0650c573daac95c5bf761e61",
+      "host": 185440595,
+      "open": 645767,
+      "r4": "1616d717",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-159.png",
+      "png_sha256": "ff08fa64e59f56289659639ecb0dbe6eecb46a92273b08bd1cf58f3c8994c2f5"
+    },
+    {
+      "file": "lcd-000160.bin",
+      "n": 160,
+      "field": 416,
+      "line": 12647,
+      "digest": "eea7739f1b047914c0fd563a905697a144a6657b4e7ba3be46155704bcf78bf9",
+      "center": "be34d703f18c3f01216f6930bd41906d8aaa1abc0650c573daac95c5bf761e61",
+      "host": 186253073,
+      "open": 649711,
+      "r4": "1616d717",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-160.png",
+      "png_sha256": "8a23b7c59e4570fa6f563cb5037e8345b6682d97e9aa76223ac3412ada8e334c"
+    },
+    {
+      "file": "lcd-000161.bin",
+      "n": 161,
+      "field": 418,
+      "line": 12692,
+      "digest": "d5f36de477497f736b946aaa160c7d1152c8c7b6b17649858a68a04e43e6d6a1",
+      "center": "e8def1b1c5b0fff3ed995f82c9bd02c78317e4c2cb58ea0389fb4d273fcc2532",
+      "host": 187095933,
+      "open": 645767,
+      "r4": "4698f9d5",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-161.png",
+      "png_sha256": "55c6e63b72b363011fcb59f8d447fbafc9024d5b90107e9b1ca49636baf08023"
+    },
+    {
+      "file": "lcd-000162.bin",
+      "n": 162,
+      "field": 420,
+      "line": 12730,
+      "digest": "d5f36de477497f736b946aaa160c7d1152c8c7b6b17649858a68a04e43e6d6a1",
+      "center": "e8def1b1c5b0fff3ed995f82c9bd02c78317e4c2cb58ea0389fb4d273fcc2532",
+      "host": 187930099,
+      "open": 645767,
+      "r4": "4698f9d5",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-162.png",
+      "png_sha256": "55c6e63b72b363011fcb59f8d447fbafc9024d5b90107e9b1ca49636baf08023"
+    },
+    {
+      "file": "lcd-000163.bin",
+      "n": 163,
+      "field": 422,
+      "line": 12780,
+      "digest": "8817be44acd30dd3c11f790549d724ae578ce2287446be822238beac1c4c10d9",
+      "center": "5297bb8d92f1bfe61f54e3622e1df3e86c3f291d42416e818955e4d6b712e006",
+      "host": 188819644,
+      "open": 649711,
+      "r4": "a89fee11",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-163.png",
+      "png_sha256": "ebfc455d0076f4b43a432ef2964552ab0534aa8770899bbc6c155f23c67d3d1a"
+    },
+    {
+      "file": "lcd-000164.bin",
+      "n": 164,
+      "field": 424,
+      "line": 12818,
+      "digest": "050b73b1ca92dffb9add697023b736c9a3a98f674e0713db18aeb7e3c082f802",
+      "center": "5297bb8d92f1bfe61f54e3622e1df3e86c3f291d42416e818955e4d6b712e006",
+      "host": 189674123,
+      "open": 645767,
+      "r4": "a89fee11",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-164.png",
+      "png_sha256": "10ec3154e48dd0adcf200bacbfc20cf2928027da3a0bc4e78fb67ddff1740343"
+    },
+    {
+      "file": "lcd-000165.bin",
+      "n": 165,
+      "field": 426,
+      "line": 12861,
+      "digest": "608c42e280a351cf132dcdcdd4dc7c9856f6d32e33e30f9fa58f3fc69267d77a",
+      "center": "abae9b0b7218cfd9a44915e2c348d0adc4eb8cbfced0e9718c4c556c2ac2134d",
+      "host": 190546390,
+      "open": 645767,
+      "r4": "7937b6a7",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-165.png",
+      "png_sha256": "70a9a2a00be16c2f4a658f212dbf294892e502ad0f68ca4a9aeb72cef8054f14"
+    },
+    {
+      "file": "lcd-000166.bin",
+      "n": 166,
+      "field": 428,
+      "line": 12904,
+      "digest": "1292ad912a34513a1306e356ee9ba93cb02c77018063083ac89db3176f9fda03",
+      "center": "abae9b0b7218cfd9a44915e2c348d0adc4eb8cbfced0e9718c4c556c2ac2134d",
+      "host": 191383581,
+      "open": 649711,
+      "r4": "7937b6a7",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-166.png",
+      "png_sha256": "a51a32bdb2c8aee54190db6bcac82a2c6f93bd7df3f4e925f66906279849aa12"
+    },
+    {
+      "file": "lcd-000167.bin",
+      "n": 167,
+      "field": 430,
+      "line": 12939,
+      "digest": "8817be44acd30dd3c11f790549d724ae578ce2287446be822238beac1c4c10d9",
+      "center": "5297bb8d92f1bfe61f54e3622e1df3e86c3f291d42416e818955e4d6b712e006",
+      "host": 192238085,
+      "open": 649711,
+      "r4": "a89fee11",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-167.png",
+      "png_sha256": "ebfc455d0076f4b43a432ef2964552ab0534aa8770899bbc6c155f23c67d3d1a"
+    },
+    {
+      "file": "lcd-000168.bin",
+      "n": 168,
+      "field": 432,
+      "line": 12981,
+      "digest": "050b73b1ca92dffb9add697023b736c9a3a98f674e0713db18aeb7e3c082f802",
+      "center": "5297bb8d92f1bfe61f54e3622e1df3e86c3f291d42416e818955e4d6b712e006",
+      "host": 193042743,
+      "open": 645767,
+      "r4": "a89fee11",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-168.png",
+      "png_sha256": "10ec3154e48dd0adcf200bacbfc20cf2928027da3a0bc4e78fb67ddff1740343"
+    },
+    {
+      "file": "lcd-000169.bin",
+      "n": 169,
+      "field": 434,
+      "line": 13020,
+      "digest": "38c54df9b4b06a655e04e17d7bde1472d6f11f04e468aa101a62f9bf03997392",
+      "center": "e8def1b1c5b0fff3ed995f82c9bd02c78317e4c2cb58ea0389fb4d273fcc2532",
+      "host": 193909112,
+      "open": 649711,
+      "r4": "4698f9d5",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-169.png",
+      "png_sha256": "ea92d419636c0f2f84a09c245c57963cb5932fc16180d751dfdb01f19d2805d2"
+    },
+    {
+      "file": "lcd-000170.bin",
+      "n": 170,
+      "field": 436,
+      "line": 13061,
+      "digest": "d5f36de477497f736b946aaa160c7d1152c8c7b6b17649858a68a04e43e6d6a1",
+      "center": "e8def1b1c5b0fff3ed995f82c9bd02c78317e4c2cb58ea0389fb4d273fcc2532",
+      "host": 194764080,
+      "open": 645767,
+      "r4": "4698f9d5",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-170.png",
+      "png_sha256": "55c6e63b72b363011fcb59f8d447fbafc9024d5b90107e9b1ca49636baf08023"
+    },
+    {
+      "file": "lcd-000171.bin",
+      "n": 171,
+      "field": 438,
+      "line": 13116,
+      "digest": "d8c2a76051570b8ab6baa17f1fd6c7faf08bbf67c289a8dffb7eacf40e53acac",
+      "center": "be34d703f18c3f01216f6930bd41906d8aaa1abc0650c573daac95c5bf761e61",
+      "host": 195643959,
+      "open": 645767,
+      "r4": "1616d717",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-171.png",
+      "png_sha256": "ff08fa64e59f56289659639ecb0dbe6eecb46a92273b08bd1cf58f3c8994c2f5"
+    },
+    {
+      "file": "lcd-000172.bin",
+      "n": 172,
+      "field": 440,
+      "line": 13149,
+      "digest": "eea7739f1b047914c0fd563a905697a144a6657b4e7ba3be46155704bcf78bf9",
+      "center": "be34d703f18c3f01216f6930bd41906d8aaa1abc0650c573daac95c5bf761e61",
+      "host": 196490232,
+      "open": 649711,
+      "r4": "1616d717",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-172.png",
+      "png_sha256": "8a23b7c59e4570fa6f563cb5037e8345b6682d97e9aa76223ac3412ada8e334c"
+    },
+    {
+      "file": "lcd-000173.bin",
+      "n": 173,
+      "field": 442,
+      "line": 13194,
+      "digest": "561628ef2a4c03c16ad10724b420c6616c062134cd29166f826d5ba9b0c81b45",
+      "center": "6827876839bdb9d55006c845974546eb92c6f5eed4d7972855f0999da4d61e3f",
+      "host": 197392772,
+      "open": 649711,
+      "r4": "31e8773f",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-173.png",
+      "png_sha256": "fa341f911ab534139f7d772663ddd292897f86418903f7f5f9dca0aa3ee2fd00"
+    },
+    {
+      "file": "lcd-000174.bin",
+      "n": 174,
+      "field": 444,
+      "line": 13224,
+      "digest": "561628ef2a4c03c16ad10724b420c6616c062134cd29166f826d5ba9b0c81b45",
+      "center": "6827876839bdb9d55006c845974546eb92c6f5eed4d7972855f0999da4d61e3f",
+      "host": 198246493,
+      "open": 649711,
+      "r4": "31e8773f",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-174.png",
+      "png_sha256": "fa341f911ab534139f7d772663ddd292897f86418903f7f5f9dca0aa3ee2fd00"
+    },
+    {
+      "file": "lcd-000175.bin",
+      "n": 175,
+      "field": 446,
+      "line": 13266,
+      "digest": "03748a7a2b66480af907e208a4dea8b62adb83fcf7d5d67936d09cee5c4baed5",
+      "center": "42381e70ec76a0a96dfe09727cce09c3456d684bd9bf06a869a95f24d39c3c76",
+      "host": 199138846,
+      "open": 649711,
+      "r4": "e40bdf94",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-175.png",
+      "png_sha256": "7e1c9748d6fa980d3c1856653757d704e4a256fa262185ed6f84be490fdcc38c"
+    },
+    {
+      "file": "lcd-000176.bin",
+      "n": 176,
+      "field": 448,
+      "line": 13316,
+      "digest": "03748a7a2b66480af907e208a4dea8b62adb83fcf7d5d67936d09cee5c4baed5",
+      "center": "42381e70ec76a0a96dfe09727cce09c3456d684bd9bf06a869a95f24d39c3c76",
+      "host": 199990824,
+      "open": 649711,
+      "r4": "e40bdf94",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-176.png",
+      "png_sha256": "7e1c9748d6fa980d3c1856653757d704e4a256fa262185ed6f84be490fdcc38c"
+    },
+    {
+      "file": "lcd-000177.bin",
+      "n": 177,
+      "field": 450,
+      "line": 13362,
+      "digest": "85b397034b3915610e188b76bfddc0e2d9b1911a7780c7911d560f1cb5e4678d",
+      "center": "42381e70ec76a0a96dfe09727cce09c3456d684bd9bf06a869a95f24d39c3c76",
+      "host": 200844901,
+      "open": 645767,
+      "r4": "e40bdf94",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-177.png",
+      "png_sha256": "f299316b24deaff9b5df5829604b42be9215706847dfa634f2b6e5e11c025e1a"
+    },
+    {
+      "file": "lcd-000178.bin",
+      "n": 178,
+      "field": 452,
+      "line": 13387,
+      "digest": "9e8c4500f4a3a68affcbc6aad5a3a01e26eed633a687c8a770ad853b6bd6c550",
+      "center": "42381e70ec76a0a96dfe09727cce09c3456d684bd9bf06a869a95f24d39c3c76",
+      "host": 201661873,
+      "open": 648226,
+      "r4": "e40bdf94",
+      "r5": "921df9bb",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-178.png",
+      "png_sha256": "9e743c37964a9100897fbff2ed8b3d5ee22018fa0dfebcf67c04d466bbd734fc"
+    },
+    {
+      "file": "lcd-000179.bin",
+      "n": 179,
+      "field": 454,
+      "line": 13437,
+      "digest": "6553769c5dc9774da7442c9d3cf68276dd31efad0d30cd72098b4149a85683f6",
+      "center": "74fae40b76404c8651d6cd7315e4a78e407e78acb656a3cc5ccb683cba9c3b54",
+      "host": 202503867,
+      "open": 649711,
+      "r4": "50fa6e2c",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-179.png",
+      "png_sha256": "a9c0c5bf7c8110a4e6927d43a006b0d3149412c178cd7c7c8ed91c184e34e468"
+    },
+    {
+      "file": "lcd-000180.bin",
+      "n": 180,
+      "field": 456,
+      "line": 13473,
+      "digest": "57be2523b743dac285701d0bb0b120ed7d43607f6cc2886b5534788f569e7060",
+      "center": "74fae40b76404c8651d6cd7315e4a78e407e78acb656a3cc5ccb683cba9c3b54",
+      "host": 203331612,
+      "open": 645767,
+      "r4": "50fa6e2c",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-180.png",
+      "png_sha256": "6100760090eadffe9365fa4c6929fc4ca0060a755dfed49f492552c58127b25f"
+    },
+    {
+      "file": "lcd-000181.bin",
+      "n": 181,
+      "field": 458,
+      "line": 13510,
+      "digest": "fc4f3550e47898c5baab013be35b92b107b2b0f433dc2ecde97a344fc67f935d",
+      "center": "d44c331b326f54320ee91a0c3a816138eb3a1cb8a7b1613c9069b46319135f7e",
+      "host": 204167202,
+      "open": 648226,
+      "r4": "4c9c6050",
+      "r5": "921df9bb",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-181.png",
+      "png_sha256": "6bef7057b8bff0b249976302f9eaaedb7642a07c7154425271f205e976ba2df1"
+    },
+    {
+      "file": "lcd-000182.bin",
+      "n": 182,
+      "field": 460,
+      "line": 13553,
+      "digest": "a9eafa1d867d6b41cc870d14a9bf6745c3ddf2e8d77422a67caecf264b3d2484",
+      "center": "d44c331b326f54320ee91a0c3a816138eb3a1cb8a7b1613c9069b46319135f7e",
+      "host": 204960220,
+      "open": 649711,
+      "r4": "4c9c6050",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-182.png",
+      "png_sha256": "eb4c0d1245c325be3ecb60345c63235b235d0d728f6eaa29fcdbeb8e0896a301"
+    },
+    {
+      "file": "lcd-000183.bin",
+      "n": 183,
+      "field": 462,
+      "line": 13593,
+      "digest": "2454e6b0a6cd774928f1ccbde05c65675af385079db7357eebdb2c83d0ffec0a",
+      "center": "24ca157d987130e6e947af90ac690e4deed99bd21b5f5030df928b084611eee7",
+      "host": 205797326,
+      "open": 645767,
+      "r4": "88ac8bb4",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-183.png",
+      "png_sha256": "4f33655ce12d3e0681b76f1ffaeda965caf62276639bda9433894402b7291287"
+    },
+    {
+      "file": "lcd-000184.bin",
+      "n": 184,
+      "field": 464,
+      "line": 13625,
+      "digest": "2454e6b0a6cd774928f1ccbde05c65675af385079db7357eebdb2c83d0ffec0a",
+      "center": "24ca157d987130e6e947af90ac690e4deed99bd21b5f5030df928b084611eee7",
+      "host": 206700238,
+      "open": 645767,
+      "r4": "88ac8bb4",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-184.png",
+      "png_sha256": "4f33655ce12d3e0681b76f1ffaeda965caf62276639bda9433894402b7291287"
+    },
+    {
+      "file": "lcd-000185.bin",
+      "n": 185,
+      "field": 466,
+      "line": 13673,
+      "digest": "07312ec5a673124b884ebb96602decce035c9af80aecb563861836f725f1cc88",
+      "center": "07a6de6e40229a3b7163316a30f89bc239899fabedd981766ca2d69b05189f10",
+      "host": 207617197,
+      "open": 649711,
+      "r4": "a2866da8",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-185.png",
+      "png_sha256": "bf2eebbe025389741ad8330226340348c7d76131ce8c059276e811817a1b95af"
+    },
+    {
+      "file": "lcd-000186.bin",
+      "n": 186,
+      "field": 468,
+      "line": 13708,
+      "digest": "07312ec5a673124b884ebb96602decce035c9af80aecb563861836f725f1cc88",
+      "center": "07a6de6e40229a3b7163316a30f89bc239899fabedd981766ca2d69b05189f10",
+      "host": 208446232,
+      "open": 649711,
+      "r4": "a2866da8",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-186.png",
+      "png_sha256": "bf2eebbe025389741ad8330226340348c7d76131ce8c059276e811817a1b95af"
+    },
+    {
+      "file": "lcd-000187.bin",
+      "n": 187,
+      "field": 470,
+      "line": 13751,
+      "digest": "867d03aeb4f8af351578e916a5dbc56557dc43e60170b3e30a14c6b084e745e6",
+      "center": "585e2b11fd693b85305039839f77d66781f872f3d933c30c2a36e2b2156ac747",
+      "host": 209302715,
+      "open": 648226,
+      "r4": "b5147cec",
+      "r5": "921df9bb",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-187.png",
+      "png_sha256": "9e80238dd170a27ec3fee0dfcebbb1ff752d223a50413b92ea129aeaf76f2d5a"
+    },
+    {
+      "file": "lcd-000188.bin",
+      "n": 188,
+      "field": 472,
+      "line": 13794,
+      "digest": "cce4eac874647c2ca26d2a515d39ec571b6927ad297a9bf60a27f2228f0bacb7",
+      "center": "585e2b11fd693b85305039839f77d66781f872f3d933c30c2a36e2b2156ac747",
+      "host": 210139619,
+      "open": 649711,
+      "r4": "b5147cec",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-188.png",
+      "png_sha256": "9ebe50c1dd1518ae14ec7dc9d8c5991b790c03151faa39cafd1e466f7ab8824a"
+    },
+    {
+      "file": "lcd-000189.bin",
+      "n": 189,
+      "field": 474,
+      "line": 13830,
+      "digest": "53f5023cbf26dac5c2ec3aee9d4139898499f0d360bdc0eb151715c0e3e1f91d",
+      "center": "3cbbd8a52b9e42b790672574d63fe6a1628cb5ee5d5cd199a4046b1e5a685571",
+      "host": 211017745,
+      "open": 645767,
+      "r4": "0fee3677",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-189.png",
+      "png_sha256": "bb28ff618929a761f2179ca1b3cc47dfe536f6dd890f8578f0d37ccd8ddc4517"
+    },
+    {
+      "file": "lcd-000190.bin",
+      "n": 190,
+      "field": 476,
+      "line": 13869,
+      "digest": "53f5023cbf26dac5c2ec3aee9d4139898499f0d360bdc0eb151715c0e3e1f91d",
+      "center": "3cbbd8a52b9e42b790672574d63fe6a1628cb5ee5d5cd199a4046b1e5a685571",
+      "host": 211846222,
+      "open": 645767,
+      "r4": "0fee3677",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-190.png",
+      "png_sha256": "bb28ff618929a761f2179ca1b3cc47dfe536f6dd890f8578f0d37ccd8ddc4517"
+    },
+    {
+      "file": "lcd-000191.bin",
+      "n": 191,
+      "field": 478,
+      "line": 13918,
+      "digest": "4199c8f33e7150aa00407f3cd491fd3c197ef68a239e78148a76749dd1afff79",
+      "center": "3cbbd8a52b9e42b790672574d63fe6a1628cb5ee5d5cd199a4046b1e5a685571",
+      "host": 212709034,
+      "open": 649711,
+      "r4": "0fee3677",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-191.png",
+      "png_sha256": "4e78004f4a09f43d26a318a3df6ef8d613835f9130bdb43e77bb58bf37537ca3"
+    },
+    {
+      "file": "lcd-000192.bin",
+      "n": 192,
+      "field": 480,
+      "line": 13943,
+      "digest": "53f5023cbf26dac5c2ec3aee9d4139898499f0d360bdc0eb151715c0e3e1f91d",
+      "center": "3cbbd8a52b9e42b790672574d63fe6a1628cb5ee5d5cd199a4046b1e5a685571",
+      "host": 213539981,
+      "open": 645767,
+      "r4": "0fee3677",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-192.png",
+      "png_sha256": "bb28ff618929a761f2179ca1b3cc47dfe536f6dd890f8578f0d37ccd8ddc4517"
+    },
+    {
+      "file": "lcd-000193.bin",
+      "n": 193,
+      "field": 482,
+      "line": 13989,
+      "digest": "f55be48da1ba61d642a48c0d6a1012473b27028397a1d1f7d56d752493d45484",
+      "center": "474d1f9a7d1547e36d04cb5474b102e9c22ad8309f4d1ce50bef628e779d2167",
+      "host": 214376683,
+      "open": 645767,
+      "r4": "ed905fd2",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-193.png",
+      "png_sha256": "98be06a83e70dfb93952edd991a8116b98762556452b4660cb6c02de3b81eca0"
+    },
+    {
+      "file": "lcd-000194.bin",
+      "n": 194,
+      "field": 484,
+      "line": 14035,
+      "digest": "bf60d1973c15ddf38b90dbf62ce72b0f364f6c0c8d0d4392d2b5684eac97910e",
+      "center": "474d1f9a7d1547e36d04cb5474b102e9c22ad8309f4d1ce50bef628e779d2167",
+      "host": 215211593,
+      "open": 649711,
+      "r4": "ed905fd2",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-194.png",
+      "png_sha256": "590103bc2e1c571904d09a6a5e6f63200f5df599d4d85c302cb90956a44c1180"
+    },
+    {
+      "file": "lcd-000195.bin",
+      "n": 195,
+      "field": 486,
+      "line": 14083,
+      "digest": "144462c22dee323fcc429624d8a0c01525ee38f0a5bf2151231f2f97d3675cbb",
+      "center": "a45e92c9bb0b22a115bc69cd5344e33627be9b183b8ce91992c1be3082915202",
+      "host": 216090914,
+      "open": 647252,
+      "r4": "1fd9708d",
+      "r5": "8bc7902d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-195.png",
+      "png_sha256": "a89e870c7c219556f74abaf3c6a9b6233c5d7b9fc29a4e2c69dcc81592806af8"
+    },
+    {
+      "file": "lcd-000196.bin",
+      "n": 196,
+      "field": 488,
+      "line": 14126,
+      "digest": "6a8865f6c8cb7950a11fcc2bd9e1b82c714ae2c38176baf2d989357399b5018a",
+      "center": "a45e92c9bb0b22a115bc69cd5344e33627be9b183b8ce91992c1be3082915202",
+      "host": 216961101,
+      "open": 645767,
+      "r4": "1fd9708d",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-196.png",
+      "png_sha256": "29d05393239406446ebdb1ac3e115166a0c586c02dd44b3a85fbf8e0e038a4bc"
+    },
+    {
+      "file": "lcd-000197.bin",
+      "n": 197,
+      "field": 490,
+      "line": 14180,
+      "digest": "d80db62d53ded38ba2d704b84003c5cf49e01b8cca21a776fd68c243eb94613f",
+      "center": "133607566fdd80f96c3ece1af55ce21bd01c0e228d34aaa483f714fa8b94e3d9",
+      "host": 217847679,
+      "open": 649711,
+      "r4": "a896faa3",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-197.png",
+      "png_sha256": "6f7fada54c5e2e0901123c613bf2b4e559db5c40bff56d55c771f596372780e6"
+    },
+    {
+      "file": "lcd-000198.bin",
+      "n": 198,
+      "field": 492,
+      "line": 14223,
+      "digest": "a06db2d4be76064214bd99061076d1891ddce53b725dc3d16087686da6c629b7",
+      "center": "133607566fdd80f96c3ece1af55ce21bd01c0e228d34aaa483f714fa8b94e3d9",
+      "host": 218720230,
+      "open": 647252,
+      "r4": "a896faa3",
+      "r5": "8bc7902d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-198.png",
+      "png_sha256": "f3ca00e67e6937fa54df7a80977de7f266ebe9814fa39fe8eac442d63396b9b9"
+    },
+    {
+      "file": "lcd-000199.bin",
+      "n": 199,
+      "field": 494,
+      "line": 14278,
+      "digest": "6a8865f6c8cb7950a11fcc2bd9e1b82c714ae2c38176baf2d989357399b5018a",
+      "center": "a45e92c9bb0b22a115bc69cd5344e33627be9b183b8ce91992c1be3082915202",
+      "host": 219618472,
+      "open": 645767,
+      "r4": "1fd9708d",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-199.png",
+      "png_sha256": "29d05393239406446ebdb1ac3e115166a0c586c02dd44b3a85fbf8e0e038a4bc"
+    },
+    {
+      "file": "lcd-000200.bin",
+      "n": 200,
+      "field": 496,
+      "line": 14308,
+      "digest": "6a8865f6c8cb7950a11fcc2bd9e1b82c714ae2c38176baf2d989357399b5018a",
+      "center": "a45e92c9bb0b22a115bc69cd5344e33627be9b183b8ce91992c1be3082915202",
+      "host": 220586280,
+      "open": 645767,
+      "r4": "1fd9708d",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-200.png",
+      "png_sha256": "29d05393239406446ebdb1ac3e115166a0c586c02dd44b3a85fbf8e0e038a4bc"
+    },
+    {
+      "file": "lcd-000201.bin",
+      "n": 201,
+      "field": 498,
+      "line": 14358,
+      "digest": "bf60d1973c15ddf38b90dbf62ce72b0f364f6c0c8d0d4392d2b5684eac97910e",
+      "center": "474d1f9a7d1547e36d04cb5474b102e9c22ad8309f4d1ce50bef628e779d2167",
+      "host": 221493413,
+      "open": 649711,
+      "r4": "ed905fd2",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-201.png",
+      "png_sha256": "590103bc2e1c571904d09a6a5e6f63200f5df599d4d85c302cb90956a44c1180"
+    },
+    {
+      "file": "lcd-000202.bin",
+      "n": 202,
+      "field": 500,
+      "line": 14396,
+      "digest": "bf60d1973c15ddf38b90dbf62ce72b0f364f6c0c8d0d4392d2b5684eac97910e",
+      "center": "474d1f9a7d1547e36d04cb5474b102e9c22ad8309f4d1ce50bef628e779d2167",
+      "host": 222333188,
+      "open": 649711,
+      "r4": "ed905fd2",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-202.png",
+      "png_sha256": "590103bc2e1c571904d09a6a5e6f63200f5df599d4d85c302cb90956a44c1180"
+    },
+    {
+      "file": "lcd-000203.bin",
+      "n": 203,
+      "field": 502,
+      "line": 14436,
+      "digest": "f5dc1b4030cc5ed0b94b04f30eb165ad8a0221727c3f2a4bedd57d644d2f04b5",
+      "center": "313543f39b5e3c55fdeff345ca05a36d2bd55ebb4d2ce0c944978e12c38ffd19",
+      "host": 223204505,
+      "open": 645767,
+      "r4": "14c3a05e",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-203.png",
+      "png_sha256": "c5222742987a785a22b7cf393c45c67dc4316873645168d6dfe5c0c8b73082ad"
+    },
+    {
+      "file": "lcd-000204.bin",
+      "n": 204,
+      "field": 504,
+      "line": 14473,
+      "digest": "f04afcaa77d42bf1d11bc69abe599aedddcc521b2453fc80bdfd014dec98947d",
+      "center": "313543f39b5e3c55fdeff345ca05a36d2bd55ebb4d2ce0c944978e12c38ffd19",
+      "host": 224065124,
+      "open": 649711,
+      "r4": "14c3a05e",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-204.png",
+      "png_sha256": "5b5e90cfe496e711506ae36167bde2e7d502df27ea2a06bb22188ecbacbaec7d"
+    },
+    {
+      "file": "lcd-000205.bin",
+      "n": 205,
+      "field": 506,
+      "line": 14517,
+      "digest": "4199c8f33e7150aa00407f3cd491fd3c197ef68a239e78148a76749dd1afff79",
+      "center": "3cbbd8a52b9e42b790672574d63fe6a1628cb5ee5d5cd199a4046b1e5a685571",
+      "host": 224897366,
+      "open": 649711,
+      "r4": "0fee3677",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-205.png",
+      "png_sha256": "4e78004f4a09f43d26a318a3df6ef8d613835f9130bdb43e77bb58bf37537ca3"
+    },
+    {
+      "file": "lcd-000206.bin",
+      "n": 206,
+      "field": 508,
+      "line": 14550,
+      "digest": "53f5023cbf26dac5c2ec3aee9d4139898499f0d360bdc0eb151715c0e3e1f91d",
+      "center": "3cbbd8a52b9e42b790672574d63fe6a1628cb5ee5d5cd199a4046b1e5a685571",
+      "host": 225692939,
+      "open": 645767,
+      "r4": "0fee3677",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-206.png",
+      "png_sha256": "bb28ff618929a761f2179ca1b3cc47dfe536f6dd890f8578f0d37ccd8ddc4517"
+    },
+    {
+      "file": "lcd-000207.bin",
+      "n": 207,
+      "field": 510,
+      "line": 14592,
+      "digest": "cce4eac874647c2ca26d2a515d39ec571b6927ad297a9bf60a27f2228f0bacb7",
+      "center": "585e2b11fd693b85305039839f77d66781f872f3d933c30c2a36e2b2156ac747",
+      "host": 226516035,
+      "open": 649711,
+      "r4": "b5147cec",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-207.png",
+      "png_sha256": "9ebe50c1dd1518ae14ec7dc9d8c5991b790c03151faa39cafd1e466f7ab8824a"
+    },
+    {
+      "file": "lcd-000208.bin",
+      "n": 208,
+      "field": 512,
+      "line": 14627,
+      "digest": "cce4eac874647c2ca26d2a515d39ec571b6927ad297a9bf60a27f2228f0bacb7",
+      "center": "585e2b11fd693b85305039839f77d66781f872f3d933c30c2a36e2b2156ac747",
+      "host": 227343188,
+      "open": 649711,
+      "r4": "b5147cec",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-208.png",
+      "png_sha256": "9ebe50c1dd1518ae14ec7dc9d8c5991b790c03151faa39cafd1e466f7ab8824a"
+    },
+    {
+      "file": "lcd-000209.bin",
+      "n": 209,
+      "field": 514,
+      "line": 14684,
+      "digest": "0dd2d3eed44ce4443bfb26a1e6128aa70bb2c0981740128136282bc871074c86",
+      "center": "07a6de6e40229a3b7163316a30f89bc239899fabedd981766ca2d69b05189f10",
+      "host": 228198726,
+      "open": 645767,
+      "r4": "a2866da8",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-209.png",
+      "png_sha256": "2fd03e5f484ce3c8eecc75c6e8efc9cec943202ec02c0b729d2c5f1b88853ff6"
+    },
+    {
+      "file": "lcd-000210.bin",
+      "n": 210,
+      "field": 516,
+      "line": 14720,
+      "digest": "0dd2d3eed44ce4443bfb26a1e6128aa70bb2c0981740128136282bc871074c86",
+      "center": "07a6de6e40229a3b7163316a30f89bc239899fabedd981766ca2d69b05189f10",
+      "host": 229058644,
+      "open": 645767,
+      "r4": "a2866da8",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-210.png",
+      "png_sha256": "2fd03e5f484ce3c8eecc75c6e8efc9cec943202ec02c0b729d2c5f1b88853ff6"
+    },
+    {
+      "file": "lcd-000211.bin",
+      "n": 211,
+      "field": 518,
+      "line": 14762,
+      "digest": "19e8f40410e87a3f89dc3aed7e6e91c4830920ac4873b22a63d2c4a163854c43",
+      "center": "24ca157d987130e6e947af90ac690e4deed99bd21b5f5030df928b084611eee7",
+      "host": 229907482,
+      "open": 649711,
+      "r4": "88ac8bb4",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-211.png",
+      "png_sha256": "5720c1851746add9072efc257c127edd6412535fddc72f6fca7a0019e2ebdcae"
+    },
+    {
+      "file": "lcd-000212.bin",
+      "n": 212,
+      "field": 520,
+      "line": 14799,
+      "digest": "2454e6b0a6cd774928f1ccbde05c65675af385079db7357eebdb2c83d0ffec0a",
+      "center": "24ca157d987130e6e947af90ac690e4deed99bd21b5f5030df928b084611eee7",
+      "host": 230742603,
+      "open": 645767,
+      "r4": "88ac8bb4",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-212.png",
+      "png_sha256": "4f33655ce12d3e0681b76f1ffaeda965caf62276639bda9433894402b7291287"
+    },
+    {
+      "file": "lcd-000213.bin",
+      "n": 213,
+      "field": 522,
+      "line": 14841,
+      "digest": "a9eafa1d867d6b41cc870d14a9bf6745c3ddf2e8d77422a67caecf264b3d2484",
+      "center": "d44c331b326f54320ee91a0c3a816138eb3a1cb8a7b1613c9069b46319135f7e",
+      "host": 231615578,
+      "open": 649711,
+      "r4": "4c9c6050",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-213.png",
+      "png_sha256": "eb4c0d1245c325be3ecb60345c63235b235d0d728f6eaa29fcdbeb8e0896a301"
+    },
+    {
+      "file": "lcd-000214.bin",
+      "n": 214,
+      "field": 524,
+      "line": 14882,
+      "digest": "f02e050047dcb9c0cc23c2855331e4fc6a32aaf3ac32d20ca594ab59ee656400",
+      "center": "d44c331b326f54320ee91a0c3a816138eb3a1cb8a7b1613c9069b46319135f7e",
+      "host": 232504879,
+      "open": 645767,
+      "r4": "4c9c6050",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-214.png",
+      "png_sha256": "29aa0de93ffd0e974e686db214e54246affcef3a2ca1a7d42df1e42d41f92dc0"
+    },
+    {
+      "file": "lcd-000215.bin",
+      "n": 215,
+      "field": 526,
+      "line": 14915,
+      "digest": "57be2523b743dac285701d0bb0b120ed7d43607f6cc2886b5534788f569e7060",
+      "center": "74fae40b76404c8651d6cd7315e4a78e407e78acb656a3cc5ccb683cba9c3b54",
+      "host": 233397944,
+      "open": 645767,
+      "r4": "50fa6e2c",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-215.png",
+      "png_sha256": "6100760090eadffe9365fa4c6929fc4ca0060a755dfed49f492552c58127b25f"
+    },
+    {
+      "file": "lcd-000216.bin",
+      "n": 216,
+      "field": 528,
+      "line": 14958,
+      "digest": "6553769c5dc9774da7442c9d3cf68276dd31efad0d30cd72098b4149a85683f6",
+      "center": "74fae40b76404c8651d6cd7315e4a78e407e78acb656a3cc5ccb683cba9c3b54",
+      "host": 234261007,
+      "open": 649711,
+      "r4": "50fa6e2c",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-216.png",
+      "png_sha256": "a9c0c5bf7c8110a4e6927d43a006b0d3149412c178cd7c7c8ed91c184e34e468"
+    },
+    {
+      "file": "lcd-000217.bin",
+      "n": 217,
+      "field": 530,
+      "line": 15000,
+      "digest": "b6b261611992f1d013e18760f6c8d2c2cf3be77b2bd5df739af1d9cc9630414c",
+      "center": "a63529705e5ca48a0e207d83bb86c9c3980da3d174c8507b4bdf0e91241f3873",
+      "host": 235105383,
+      "open": 649711,
+      "r4": "f3bb4788",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-217.png",
+      "png_sha256": "d6ebf5fcb1876d90146b6e3d1210afdac2d2f525b397a458cdf2d69b992df27e"
+    },
+    {
+      "file": "lcd-000218.bin",
+      "n": 218,
+      "field": 532,
+      "line": 15031,
+      "digest": "a3d6e21eea4547fb20e3f23e151c195824cdbd3819d46dbedb1bcf7d6e735aa6",
+      "center": "a63529705e5ca48a0e207d83bb86c9c3980da3d174c8507b4bdf0e91241f3873",
+      "host": 235925760,
+      "open": 645767,
+      "r4": "f3bb4788",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-218.png",
+      "png_sha256": "7e57c5ed440f535f38d274a66064c74e3d3b8a99eb513d5b5be656b7e5ce60c1"
+    },
+    {
+      "file": "lcd-000219.bin",
+      "n": 219,
+      "field": 534,
+      "line": 15080,
+      "digest": "85b397034b3915610e188b76bfddc0e2d9b1911a7780c7911d560f1cb5e4678d",
+      "center": "42381e70ec76a0a96dfe09727cce09c3456d684bd9bf06a869a95f24d39c3c76",
+      "host": 236819853,
+      "open": 645767,
+      "r4": "e40bdf94",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-219.png",
+      "png_sha256": "f299316b24deaff9b5df5829604b42be9215706847dfa634f2b6e5e11c025e1a"
+    },
+    {
+      "file": "lcd-000220.bin",
+      "n": 220,
+      "field": 536,
+      "line": 15115,
+      "digest": "03748a7a2b66480af907e208a4dea8b62adb83fcf7d5d67936d09cee5c4baed5",
+      "center": "42381e70ec76a0a96dfe09727cce09c3456d684bd9bf06a869a95f24d39c3c76",
+      "host": 237635624,
+      "open": 649711,
+      "r4": "e40bdf94",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-220.png",
+      "png_sha256": "7e1c9748d6fa980d3c1856653757d704e4a256fa262185ed6f84be490fdcc38c"
+    },
+    {
+      "file": "lcd-000221.bin",
+      "n": 221,
+      "field": 538,
+      "line": 15155,
+      "digest": "8915c6a3d8fa35cfecd349a6a4e0e7ff3ac0259ee8877b0febda7829d3aaeed5",
+      "center": "6827876839bdb9d55006c845974546eb92c6f5eed4d7972855f0999da4d61e3f",
+      "host": 238480916,
+      "open": 645767,
+      "r4": "31e8773f",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-221.png",
+      "png_sha256": "0e475ec632b76aeed49936c709708e3902e532daeacbd51f3c48581194eecc89"
+    },
+    {
+      "file": "lcd-000222.bin",
+      "n": 222,
+      "field": 540,
+      "line": 15197,
+      "digest": "8915c6a3d8fa35cfecd349a6a4e0e7ff3ac0259ee8877b0febda7829d3aaeed5",
+      "center": "6827876839bdb9d55006c845974546eb92c6f5eed4d7972855f0999da4d61e3f",
+      "host": 239314455,
+      "open": 645767,
+      "r4": "31e8773f",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-222.png",
+      "png_sha256": "0e475ec632b76aeed49936c709708e3902e532daeacbd51f3c48581194eecc89"
+    },
+    {
+      "file": "lcd-000223.bin",
+      "n": 223,
+      "field": 542,
+      "line": 15232,
+      "digest": "95f127dd708f64687f32c604ebc5a20ece419276561b1040b4327a54dae650b0",
+      "center": "be34d703f18c3f01216f6930bd41906d8aaa1abc0650c573daac95c5bf761e61",
+      "host": 240160949,
+      "open": 648226,
+      "r4": "1616d717",
+      "r5": "921df9bb",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-223.png",
+      "png_sha256": "7d3ce4ad23ecd42b0b499127f0d65985edc0ab7917a24da873f0afcf3a0c2d24"
+    },
+    {
+      "file": "lcd-000224.bin",
+      "n": 224,
+      "field": 544,
+      "line": 15279,
+      "digest": "d8c2a76051570b8ab6baa17f1fd6c7faf08bbf67c289a8dffb7eacf40e53acac",
+      "center": "be34d703f18c3f01216f6930bd41906d8aaa1abc0650c573daac95c5bf761e61",
+      "host": 240988981,
+      "open": 645767,
+      "r4": "1616d717",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-224.png",
+      "png_sha256": "ff08fa64e59f56289659639ecb0dbe6eecb46a92273b08bd1cf58f3c8994c2f5"
+    },
+    {
+      "file": "lcd-000225.bin",
+      "n": 225,
+      "field": 546,
+      "line": 15317,
+      "digest": "38c54df9b4b06a655e04e17d7bde1472d6f11f04e468aa101a62f9bf03997392",
+      "center": "e8def1b1c5b0fff3ed995f82c9bd02c78317e4c2cb58ea0389fb4d273fcc2532",
+      "host": 241854746,
+      "open": 649711,
+      "r4": "4698f9d5",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-225.png",
+      "png_sha256": "ea92d419636c0f2f84a09c245c57963cb5932fc16180d751dfdb01f19d2805d2"
+    },
+    {
+      "file": "lcd-000226.bin",
+      "n": 226,
+      "field": 548,
+      "line": 15350,
+      "digest": "38c54df9b4b06a655e04e17d7bde1472d6f11f04e468aa101a62f9bf03997392",
+      "center": "e8def1b1c5b0fff3ed995f82c9bd02c78317e4c2cb58ea0389fb4d273fcc2532",
+      "host": 242709426,
+      "open": 649711,
+      "r4": "4698f9d5",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-226.png",
+      "png_sha256": "ea92d419636c0f2f84a09c245c57963cb5932fc16180d751dfdb01f19d2805d2"
+    },
+    {
+      "file": "lcd-000227.bin",
+      "n": 227,
+      "field": 550,
+      "line": 15398,
+      "digest": "8817be44acd30dd3c11f790549d724ae578ce2287446be822238beac1c4c10d9",
+      "center": "5297bb8d92f1bfe61f54e3622e1df3e86c3f291d42416e818955e4d6b712e006",
+      "host": 243572680,
+      "open": 649711,
+      "r4": "a89fee11",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-227.png",
+      "png_sha256": "ebfc455d0076f4b43a432ef2964552ab0534aa8770899bbc6c155f23c67d3d1a"
+    },
+    {
+      "file": "lcd-000228.bin",
+      "n": 228,
+      "field": 552,
+      "line": 15434,
+      "digest": "050b73b1ca92dffb9add697023b736c9a3a98f674e0713db18aeb7e3c082f802",
+      "center": "5297bb8d92f1bfe61f54e3622e1df3e86c3f291d42416e818955e4d6b712e006",
+      "host": 244361955,
+      "open": 645767,
+      "r4": "a89fee11",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-228.png",
+      "png_sha256": "10ec3154e48dd0adcf200bacbfc20cf2928027da3a0bc4e78fb67ddff1740343"
+    },
+    {
+      "file": "lcd-000229.bin",
+      "n": 229,
+      "field": 554,
+      "line": 15476,
+      "digest": "1292ad912a34513a1306e356ee9ba93cb02c77018063083ac89db3176f9fda03",
+      "center": "abae9b0b7218cfd9a44915e2c348d0adc4eb8cbfced0e9718c4c556c2ac2134d",
+      "host": 245215096,
+      "open": 649711,
+      "r4": "7937b6a7",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-229.png",
+      "png_sha256": "a51a32bdb2c8aee54190db6bcac82a2c6f93bd7df3f4e925f66906279849aa12"
+    },
+    {
+      "file": "lcd-000230.bin",
+      "n": 230,
+      "field": 556,
+      "line": 15503,
+      "digest": "e5e40670d52a9247dddf1edd3663d53ec93c106a082b5ecee101ad2b274439aa",
+      "center": "abae9b0b7218cfd9a44915e2c348d0adc4eb8cbfced0e9718c4c556c2ac2134d",
+      "host": 246034360,
+      "open": 647252,
+      "r4": "7937b6a7",
+      "r5": "8bc7902d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-230.png",
+      "png_sha256": "9177d14850fa2295a1904b41407e48daae91fe63036b8d6ce332ef7eb89353d6"
+    },
+    {
+      "file": "lcd-000231.bin",
+      "n": 231,
+      "field": 558,
+      "line": 15539,
+      "digest": "050b73b1ca92dffb9add697023b736c9a3a98f674e0713db18aeb7e3c082f802",
+      "center": "5297bb8d92f1bfe61f54e3622e1df3e86c3f291d42416e818955e4d6b712e006",
+      "host": 246862349,
+      "open": 645767,
+      "r4": "a89fee11",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-231.png",
+      "png_sha256": "10ec3154e48dd0adcf200bacbfc20cf2928027da3a0bc4e78fb67ddff1740343"
+    },
+    {
+      "file": "lcd-000232.bin",
+      "n": 232,
+      "field": 560,
+      "line": 15576,
+      "digest": "8817be44acd30dd3c11f790549d724ae578ce2287446be822238beac1c4c10d9",
+      "center": "5297bb8d92f1bfe61f54e3622e1df3e86c3f291d42416e818955e4d6b712e006",
+      "host": 247712450,
+      "open": 649711,
+      "r4": "a89fee11",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-232.png",
+      "png_sha256": "ebfc455d0076f4b43a432ef2964552ab0534aa8770899bbc6c155f23c67d3d1a"
+    },
+    {
+      "file": "lcd-000256.bin",
+      "n": 256,
+      "field": 608,
+      "line": 16525,
+      "digest": "f04afcaa77d42bf1d11bc69abe599aedddcc521b2453fc80bdfd014dec98947d",
+      "center": "313543f39b5e3c55fdeff345ca05a36d2bd55ebb4d2ce0c944978e12c38ffd19",
+      "host": 267743832,
+      "open": 649711,
+      "r4": "14c3a05e",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-256.png",
+      "png_sha256": "5b5e90cfe496e711506ae36167bde2e7d502df27ea2a06bb22188ecbacbaec7d"
+    },
+    {
+      "file": "lcd-000316.bin",
+      "n": 316,
+      "field": 728,
+      "line": 18884,
+      "digest": "1cde16262b1b81a721f92b81735e3e572027b135e455971409bc2e143e33e371",
+      "center": "585e2b11fd693b85305039839f77d66781f872f3d933c30c2a36e2b2156ac747",
+      "host": 318261067,
+      "open": 645767,
+      "r4": "b5147cec",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-316.png",
+      "png_sha256": "5fbcbc660c24b2f27093d64f6838eea978f446b8a2410d80310124417e892168"
+    },
+    {
+      "file": "lcd-000376.bin",
+      "n": 376,
+      "field": 848,
+      "line": 21298,
+      "digest": "0c172044af82451bf2f14242a16614ea4487735f1636a812d5a72059f312efbe",
+      "center": "24ca157d987130e6e947af90ac690e4deed99bd21b5f5030df928b084611eee7",
+      "host": 369174236,
+      "open": 648226,
+      "r4": "88ac8bb4",
+      "r5": "921df9bb",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-376.png",
+      "png_sha256": "4a8ce8367a80a993a418ac308032559e3503010cf495daf3c76ce3ca63648d8f"
+    },
+    {
+      "file": "lcd-000436.bin",
+      "n": 436,
+      "field": 968,
+      "line": 23698,
+      "digest": "b6b261611992f1d013e18760f6c8d2c2cf3be77b2bd5df739af1d9cc9630414c",
+      "center": "a63529705e5ca48a0e207d83bb86c9c3980da3d174c8507b4bdf0e91241f3873",
+      "host": 420869664,
+      "open": 649711,
+      "r4": "f3bb4788",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-436.png",
+      "png_sha256": "d6ebf5fcb1876d90146b6e3d1210afdac2d2f525b397a458cdf2d69b992df27e"
+    },
+    {
+      "file": "lcd-000496.bin",
+      "n": 496,
+      "field": 1088,
+      "line": 26078,
+      "digest": "03748a7a2b66480af907e208a4dea8b62adb83fcf7d5d67936d09cee5c4baed5",
+      "center": "42381e70ec76a0a96dfe09727cce09c3456d684bd9bf06a869a95f24d39c3c76",
+      "host": 472324919,
+      "open": 649711,
+      "r4": "e40bdf94",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-496.png",
+      "png_sha256": "7e1c9748d6fa980d3c1856653757d704e4a256fa262185ed6f84be490fdcc38c"
+    },
+    {
+      "file": "lcd-000556.bin",
+      "n": 556,
+      "field": 1208,
+      "line": 28499,
+      "digest": "d8c2a76051570b8ab6baa17f1fd6c7faf08bbf67c289a8dffb7eacf40e53acac",
+      "center": "be34d703f18c3f01216f6930bd41906d8aaa1abc0650c573daac95c5bf761e61",
+      "host": 522865535,
+      "open": 645767,
+      "r4": "1616d717",
+      "r5": "0e37365b",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-556.png",
+      "png_sha256": "ff08fa64e59f56289659639ecb0dbe6eecb46a92273b08bd1cf58f3c8994c2f5"
+    },
+    {
+      "file": "lcd-000616.bin",
+      "n": 616,
+      "field": 1328,
+      "line": 30840,
+      "digest": "1292ad912a34513a1306e356ee9ba93cb02c77018063083ac89db3176f9fda03",
+      "center": "abae9b0b7218cfd9a44915e2c348d0adc4eb8cbfced0e9718c4c556c2ac2134d",
+      "host": 574486509,
+      "open": 649711,
+      "r4": "7937b6a7",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-616.png",
+      "png_sha256": "a51a32bdb2c8aee54190db6bcac82a2c6f93bd7df3f4e925f66906279849aa12"
+    },
+    {
+      "file": "lcd-000676.bin",
+      "n": 676,
+      "field": 1448,
+      "line": 33171,
+      "digest": "38c54df9b4b06a655e04e17d7bde1472d6f11f04e468aa101a62f9bf03997392",
+      "center": "e8def1b1c5b0fff3ed995f82c9bd02c78317e4c2cb58ea0389fb4d273fcc2532",
+      "host": 625555250,
+      "open": 649711,
+      "r4": "4698f9d5",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4",
+        "5"
+      ],
+      "preview": "166-stock-tour-lcd-676.png",
+      "png_sha256": "ea92d419636c0f2f84a09c245c57963cb5932fc16180d751dfdb01f19d2805d2"
+    },
+    {
+      "file": "lcd-000736.bin",
+      "n": 736,
+      "field": 1568,
+      "line": 35575,
+      "digest": "eea7739f1b047914c0fd563a905697a144a6657b4e7ba3be46155704bcf78bf9",
+      "center": "be34d703f18c3f01216f6930bd41906d8aaa1abc0650c573daac95c5bf761e61",
+      "host": 675282638,
+      "open": 649711,
+      "r4": "1616d717",
+      "r5": "13b4df8d",
+      "observed_planes": [
+        "4"
+      ],
+      "preview": "166-stock-tour-lcd-736.png",
+      "png_sha256": "8a23b7c59e4570fa6f563cb5037e8345b6682d97e9aa76223ac3412ada8e334c"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "channels": [
+    {
+      "addr_hi": 0,
+      "addr_lo": 0,
+      "arm_us": 141404538,
+      "base": "0xf3c32380",
+      "control": "0x40803",
+      "extra": 0,
+      "name": "CLV_L2_W0",
+      "row_bytes": 3920,
+      "rows": 904
+    },
+    {
+      "addr_hi": 0,
+      "addr_lo": 0,
+      "arm_us": 141409439,
+      "base": "0xf3c80200",
+      "control": "0x40803",
+      "extra": 0,
+      "name": "TDLLV_R0",
+      "row_bytes": 3920,
+      "rows": 904
+    },
+    {
+      "addr_hi": 0,
+      "addr_lo": 0,
+      "arm_us": 141409426,
+      "base": "0xf3c80300",
+      "control": "0x1803",
+      "extra": 0,
+      "name": "TDLLV_W0",
+      "row_bytes": 2680,
+      "rows": 904
+    },
+    {
+      "addr_hi": 0,
+      "addr_lo": 0,
+      "arm_us": 141409383,
+      "base": "0xf3c80380",
+      "control": "0x21803",
+      "extra": 0,
+      "name": "TDLLV_W1",
+      "row_bytes": 2600,
+      "rows": 904
+    }
+  ],
+  "completed": false,
+  "confirmed_downstream_consumer": null,
+  "first_exception": {
+    "address": "0xf3c90024",
+    "cpu": 3,
+    "pc": "0xb668a6",
+    "probe_ms": 49012,
+    "vector": "0x128190"
+  },
+  "overlap_bytes": 1360,
+  "spans_bytes_half_open": [
+    [
+      0,
+      2680
+    ],
+    [
+      1320,
+      3920
+    ]
+  ],
+  "sync": "0x11",
+  "task": "CAM_HS_SMP_1",
+  "write": "0x10001"
+}

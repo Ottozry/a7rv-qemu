@@ -1,0 +1,281 @@
+{
+  "budget": {
+    "limit": 128,
+    "new_boot_authorized": false,
+    "used": 128
+  },
+  "communications": {
+    "channel": "0x912503d0",
+    "cmd4_completed": 5,
+    "elapsed_us": [
+      4834,
+      5340,
+      3856,
+      3682,
+      5524
+    ],
+    "id": 108,
+    "task": "CAM_LIF_UIPCRCV"
+  },
+  "display": {
+    "bounding_box_inclusive": [
+      11,
+      4,
+      88,
+      25
+    ],
+    "center_nontransparent": [
+      0,
+      0
+    ],
+    "changed_pixel_count": 1467,
+    "layers": {
+      "blink-128": {
+        "host_us": 133941617,
+        "layer_sha256": "36348dcce859bfa801d876f8c925fb51a34de75fe6759e5442e21b1814cbe81b",
+        "matching_gpe_draw": 640,
+        "pci": "0x83d140000",
+        "serial": 26,
+        "source": "layer-015.bin",
+        "transfer": 27
+      },
+      "dial-128": {
+        "host_us": 135086952,
+        "layer_sha256": "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf",
+        "matching_gpe_draw": 685,
+        "pci": "0x83d140000",
+        "serial": 32,
+        "source": "layer-017.bin",
+        "transfer": 33
+      },
+      "shooting-128": {
+        "host_us": 132858323,
+        "layer_sha256": "6bcf74abbc15eaecafd82eb5070166ea270ed717a88ffc04a682541350091268",
+        "matching_gpe_draw": 627,
+        "pci": "0x83d000000",
+        "serial": 19,
+        "source": "layer-014.bin",
+        "transfer": 20
+      }
+    },
+    "live_view_confirmed": false
+  },
+  "gaps": {
+    "ae_samples_verified": false,
+    "ap_pcie_stall_lines": 4,
+    "ap_uipc_warnings": 12,
+    "auxiliary_arm": {
+      "copy": {
+        "address": "0xf8000000",
+        "before_bss": "be8dc0d0e0405fea005ccab896e7ac96a8a9bf6d50d91cf4155412d9ad357c5c",
+        "digest": "d39c5975cb826ff169f491fe97b7c18ed701104f3e27c9a13aa2bad1265251ee",
+        "size": 74864,
+        "source": "0x107f000",
+        "vector0": "0x1384"
+      },
+      "scope": "stock comparison from full local audit; firmware omitted",
+      "stock_sha256": "b49fc565ae2d62d150aa7fdd7988c7e184cdab00d39213f91cfb8b49f2bc9405"
+    },
+    "av_m_calls": 1,
+    "exposure_effect_verified": false,
+    "exposure_reports": 0,
+    "manual_value_verified": false,
+    "menu_input_us": [
+      [
+        137917246,
+        1
+      ],
+      [
+        138108423,
+        0
+      ]
+    ],
+    "menu_roundtrip": false,
+    "mode5": true,
+    "pending_3003": {
+      "bytes": 24,
+      "destination": "0x90030001",
+      "payload": "000003302d0000800000000000000000",
+      "read": 135299599,
+      "returned": 135300008,
+      "sent": 135294254,
+      "sequence": 201052,
+      "side": "ap",
+      "source": "0x80020002",
+      "transport_status": 0
+    },
+    "sequencer": {
+      "barrier": "0x8204",
+      "count": 40,
+      "incomplete": false,
+      "index": 24,
+      "pending": [
+        2
+      ],
+      "selected": [
+        {
+          "index": 2,
+          "observed": 800,
+          "target": 803
+        },
+        {
+          "index": 9,
+          "observed": 2690,
+          "target": 2690
+        }
+      ],
+      "table": "0xe9b8a2"
+    },
+    "zpd_matches": 3,
+    "zpd_pixel_consumption_verified": false
+  },
+  "joint": {
+    "all_matched_restore_pc": [
+      9732,
+      18216,
+      6376,
+      9114
+    ],
+    "all_picks": [
+      15152,
+      30861,
+      10679,
+      17138
+    ],
+    "all_task_count": 259,
+    "ap_calls": 19048,
+    "ap_dma_rw": 39584,
+    "ap_irq232_per_second_available": false,
+    "ap_irq232_snapshots": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        11863,
+        0,
+        0,
+        0
+      ]
+    ],
+    "ap_queue_92a208fc": {
+      "count": 1306,
+      "max_gap_us": 131427,
+      "span_us": 30537477
+    },
+    "ap_sample_delays_s": [
+      7,
+      8,
+      16
+    ],
+    "appfw_waits": [
+      "futex_wait_queue_me",
+      "osal_rcv_msg_tmo",
+      "osal_wai_sem_tmo"
+    ],
+    "clock": "host monotonic us",
+    "cp_distinct_in_joint": 121,
+    "cp_only_post_ap_best_us": 45006937,
+    "im_elf_utime_plus_stime": [
+      608,
+      966,
+      2128
+    ],
+    "joint_begin_us": 105863719,
+    "joint_elapsed_us": 35005254,
+    "joint_end_us": 140868973,
+    "meeting_600s": false,
+    "min_ap_calls": 5,
+    "min_ap_dma_rw": 15,
+    "min_cp_tasks_per_window": 60,
+    "missing_in_trial": [
+      "AVFINAL",
+      "CLK_CTRL_SP_CHG",
+      "DUMMY_INFRA_C",
+      "DUMMY_INFRA_D",
+      "BB_TC_OUT",
+      "BB_VD_LOW",
+      "CAM_FACE_PRIOR",
+      "CAM_POSETRACK",
+      "CAM_FALLDETECT",
+      "CAM_FINAL",
+      "CAM_DDT",
+      "MLUT",
+      "ULOGIO_RECOVERY",
+      "FRONT_CP_HOURS_METER",
+      "FRONT_VSYNC",
+      "KERNEL_UART_RX",
+      "KERNEL_UART_TX",
+      "SHELL"
+    ],
+    "ppi30": [
+      27213,
+      0,
+      0,
+      0
+    ],
+    "restores_by_cpu": [
+      17794,
+      39506,
+      40576,
+      30093
+    ],
+    "sample_count": 35,
+    "slot_addresses": [
+      "0x19d41ac",
+      "0x19d4a24",
+      "0x19d529c",
+      "0x19d5b14"
+    ]
+  },
+  "release": "v0.8.5",
+  "short_trial": "PASS",
+  "transfers": {
+    "complete_sram_dumps": {
+      "0xfe9ae000": {
+        "bytes": 88592,
+        "last_frame": 100,
+        "sha256": "b5edfd6378585260f732785ccf38f81e87abed08ed1a6705c087b98c3beae450"
+      },
+      "0xfe9cb500": {
+        "bytes": 88592,
+        "last_frame": 99,
+        "sha256": "ba87ad803612edfaa20e2529e80384f208166d9980729d6de7d2945ea7d5f006"
+      }
+    },
+    "completed": 3,
+    "confirmed_edges": 18,
+    "fourth_completed": false,
+    "irq_end": 9,
+    "irq_start": 9,
+    "observed_recoveries": 0,
+    "requests": 4,
+    "signatures": [
+      "079a6c4a",
+      "80f846ba",
+      "f1c50d47"
+    ],
+    "stock_pixel_consumption_verified": false,
+    "verified_previous_frame_reads": 2
+  },
+  "trial": {
+    "ap_sha256": "89afedbc9fe752810a078702f7e7d67254875cea0d62bf5cd0f2104045ba7824",
+    "ap_start_us": 95426169,
+    "board_source_pinned": 63,
+    "cp_image_sha256": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+    "cp_sha256": "79b4c61d16229128db30204558764678fba4bff1086b33dfb24bd5e9a943daa7",
+    "host_elapsed_s": 48.60873,
+    "run": "128-tdllv",
+    "stock_separate_from_archive": true,
+    "vm_launch_in_review": false
+  },
+  "v09_l4": "NOT PASSED"
+}

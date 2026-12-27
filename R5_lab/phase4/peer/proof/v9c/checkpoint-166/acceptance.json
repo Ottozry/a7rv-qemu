@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "AE_restore": true,
+    "AE_rise": true,
+    "continuous_600s": true,
+    "dual_communication": true,
+    "manual_shutter": true,
+    "menu_return": true,
+    "one_boot": true,
+    "panel_publication": true,
+    "requested_DMA": true,
+    "stock_exposure_pixels": true,
+    "visible_dynamic_scene": true
+  },
+  "log_sha256": "49cc899174c03909116b87d4084bfa5473d6a0760f9f73e0d65c7f6070297aa2",
+  "run": "166-stock-tour",
+  "same_instance_result_sha256": "a43cb62f324c96ec84a1ed0407a25d1bca11319140ae4014bcf9360e63d7af8a",
+  "scope": "v0.9 L4 live view, stock menu, manual Tv and automatic exposure",
+  "versions": {
+    "audit": "3c698ec96ac5fcadc54d407f0841dac487d5def9eac43c309bc7589d4534b116",
+    "display": "e692b7ed7c97baf4c776a0f7626bbcc0674486db7975dbc6fd442ec360b25d58",
+    "exposure": "876b65224c262c6b35058d04758e68b5113a22c493e9514dfbb8b250716dae4b",
+    "lcd": "300fffe5a2cf75d176e6ab6ee9816562531b942a85987be452ae69b5c4f1b989",
+    "rpc": "0c095817b90a4091e9f196704304732e8b8a76054b0bfa1fbd12814d863289b4",
+    "sensor": "1d6aa6fa62e6292b464d0ef71a65cf6194851544074bd4feb68c85b97ae16b45",
+    "system": "29480c0e7cff8be16bbe8e70609421213754ff8a70bdefff6d77c1256ad06d60",
+    "tour": "9cf9667d85f2d1438456df4e6d53bde60e60d70c9b2c5512968ccbcd3303af46"
+  }
+}

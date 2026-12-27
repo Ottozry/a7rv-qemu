@@ -1,0 +1,6 @@
+50-refv7   2026-12-26T12:32Z   duration requested 51 seconds
+qemu-r5-cp9pair 488f18e1ab32a8e2541db2f811b9bedc04afb08030c6341c719dfd6993be4f33
+First attempt exited during shutdown. Host command status 1 after 16.131 seconds.
+boot.py:225 cp.close() -> ram.py:143 self.request('quit') -> ram.py:110 RuntimeError('CP exited')
+Temporary directory removed by the runner before export. No guest outcome or task count inferred.
+Charged as one failed start in group 50. A diagnostic control preserves logs on shutdown errors.

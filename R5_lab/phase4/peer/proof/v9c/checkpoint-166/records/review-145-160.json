@@ -1,0 +1,344 @@
+{
+  "boots": 16,
+  "elapsed_s": 1145.346,
+  "evidence": [
+    {
+      "ae": 113,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 71.0334,
+      "boot_utc": "2026-12-26T19:44:31+00:00",
+      "cp": "4f192f4f0e120d14711eb538d1b43e2670edc470cf70d977baef04ccc4277bea",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 74.00245,
+      "faults": [],
+      "id": "145-mix-ports",
+      "menu_events": 0,
+      "novel": true,
+      "result": "AP ADC1 恢复完成回读和确认。CP 图形两路收到 4+3 项真实命令，AP setup 第一次抬键迟滞 21.43s。VFXMIX 写口配置指向 3fe8f2000，首次 VPH R5 以同址起读，未见 VFXMIX 原厂启动。112 次 3e9864=0，LIF 状态 f0 且空卡口检测线为低，未到 3003。",
+      "sha256": "578042533cf5f28da298430268c64002d166a0bfa5f565d61b332f430f4ffa3d",
+      "tcb": 259,
+      "vd": 113
+    },
+    {
+      "ae": 122,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 71.0291,
+      "boot_utc": "2026-12-26T19:48:52+00:00",
+      "cp": "c4c2001eb0d92d802618ccaa6e5c3f85f95670886f1a60ff3f74a499de3b2169",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 74.002,
+      "faults": [],
+      "id": "146-cp-gpe",
+      "menu_events": 0,
+      "novel": true,
+      "result": "GPE0/1 已实际解码 8/4 个命令列表，5 个原厂同步包置位后 54fd38→54cc30→bb25de→bb2682 成功，未出现 bb266e 超时。空卡口使 a6638c=0，但 218 次 a678b2 均读 f0，FRONT 无有效帧；VFXMIX 仍未 arm，首设停在第二次确定。",
+      "sha256": "1c73b1b7bfcb4585610a48279e7aed3a156da47cfc9953a5b1c8abbcc28871f3",
+      "tcb": 259,
+      "vd": 122
+    },
+    {
+      "ae": 99,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 65.0468,
+      "boot_utc": "2026-12-26T19:51:33+00:00",
+      "cp": "5dd9c36d9fe7417b7eacf5722200d6b6f75e8652bf1ca287103255cf9a1b5626",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 68.00242,
+      "faults": [],
+      "id": "147-front-wire",
+      "menu_events": 0,
+      "novel": true,
+      "result": "SIO5 正常两段交换，FRONT 走 bd79ce→bcedc4→3f1d28，6126ms 供电通知到达，6209ms 原厂 3f2b7c 将 LIF f0→0。3e9864 由前两帧 0 变为连续 98 次 1。VPH R5 起读，未见 VFXMIX arm，AP 仅首层。未到 3003。",
+      "sha256": "49f921c28b3d914a2a94ccdea6853a9d3165d33de459f819b885488c17f05874",
+      "tcb": 259,
+      "vd": 99
+    },
+    {
+      "ae": 60,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 71.0323,
+      "boot_utc": "2026-12-26T19:54:46+00:00",
+      "cp": "04216fe1919fe1983bb7c304fea054e3aaa8544fa783f36b4f4d8718378432bb",
+      "dst_starts": [
+        0,
+        0
+      ],
+      "elapsed_s": 74.00201,
+      "faults": [],
+      "id": "148-mix-sync",
+      "menu_events": 0,
+      "novel": true,
+      "result": "MTG239 原厂调度，VFXMIX 18 次启用、6 组写入、6 次 GIC118 确认，图层输入与输出均为空。2001/7001/2002 三段 21 对已收尾。AP scr0039_boot 直接进入 scr0039_shutdown，CP FINAL1 最终停在 609118/609094，关机因子待确认。",
+      "sha256": "4f205ddc047d32c6f40841cfd02657fd79e80252c9fe86fcaf5e691cbc7fd2c4",
+      "tcb": 261,
+      "vd": 60
+    },
+    {
+      "ae": 76,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 47.1472,
+      "boot_utc": "2026-12-26T20:06:40+00:00",
+      "cp": "8a77ba8b42633c0dfc8dbf1d36aaa1b1abba773716857d09ab33eb8be27721fb",
+      "dst_starts": [
+        3,
+        3
+      ],
+      "elapsed_s": 50.11604,
+      "faults": [
+        "DFAR 0xf3c3ab04"
+      ],
+      "id": "149-front-switch",
+      "menu_events": 10,
+      "novel": true,
+      "result": "0x0601→物理码2/7094/70f2全0，AppFw boot_key_off=0，首设12步、M两次真实拨轮 tv_sequence=1/2、经旧 AP 补充触点 MENU 往返。339460 读1→339d54，30030000尚待回复。原厂首次同时发出 R5/EC 与 R4/EB 的 VPH 请求，后者 3fe:1ef000、1568×904、pitch1600，与两路 DSTLV 帧73–75匹配。INT66/68各3，VFXMIX完成58。CP CAM_VD_DRIVE 757de2 对 f3c3ab04 写1触发异常，尚无 VPH 读取。",
+      "sha256": "8c865798d0f514ef15ad6f55a79f447904c47880cd794eae62078e8ed789ddd6",
+      "tcb": 259,
+      "vd": 76
+    },
+    {
+      "ae": 81,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 45.0373,
+      "boot_utc": "2026-12-26T20:09:43+00:00",
+      "cp": "cbbde1a55492ffec6efb96f9e9a2335bdecc120e6c6d7dcd44088e6f5d8264d6",
+      "dst_starts": [
+        6,
+        6
+      ],
+      "elapsed_s": 47.60424,
+      "faults": [
+        "DFAR 0xf105c0dc"
+      ],
+      "id": "150-vph-dma",
+      "menu_events": 8,
+      "novel": true,
+      "result": "槽4六次原厂请求，首两扫为零，后四扫各1417472字节逐样本符合原始输入和同槽已完成DST 75–78，左右签名、两路INT66/68读清，前三次各有后续请求。槽5 33扫23次变化。FRONT单独打开MENU，返回尚未确认。原厂序列索引39等待项归零，3003未回，tv_pack仅为开机初始化。MEMMGR_CP bcc88a 读 f105c0dc 触发首异常。",
+      "sha256": "20c78e76935f32154c65a021486bd4cef607a27397bd72579facf838fa5e270f",
+      "tcb": 259,
+      "vd": 81
+    },
+    {
+      "ae": 83,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 86.4369,
+      "boot_utc": "2026-12-26T20:12:48+00:00",
+      "cp": "f81f0a19598b626cca16b93c676e9661340c77284fbeedf9577919fa4f4c4e1d",
+      "dst_starts": [
+        6,
+        6
+      ],
+      "elapsed_s": 89.00216,
+      "faults": [],
+      "id": "151-memport",
+      "menu_events": 12,
+      "novel": true,
+      "result": "89s 无异常。AP 62636719us 发3003，CP 75111927us 回3003ff01，AP 75122779us 消费并释放，完整51/51。双FRONT原厂菜单返回60M MF。两次拨轮早于解锁，仍无后续Tv打包。帧76 L0完成→原厂 b2a13e 停用已完成的 f3c11484，模型仍以已完成L0判断L1/2忙，phase=5误取消，后续R4重复读旧缓冲，AE 83/126。",
+      "sha256": "c8406c1366bbe1e0e2b7000ece5d26c7011b137c65616d9f3c959efbf02c380b",
+      "tcb": 259,
+      "vd": 126
+    },
+    {
+      "ae": 84,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 89.0348,
+      "boot_utc": "2026-12-26T20:18:48+00:00",
+      "cp": "a0958fcc70f4e24af37b266fafca10f160d646350f2e69bb39935bdf5a14f4aa",
+      "dst_starts": [
+        6,
+        6
+      ],
+      "elapsed_s": 92.00204,
+      "faults": [],
+      "id": "152-pig-drain",
+      "menu_events": 4,
+      "novel": true,
+      "result": "L0释放后L1/L2未再取消，6对DST；原厂CPIR GPE src=91feb00，DSI真实RGB 89场，LCD32已含ARW灰度靶及原厂ISO AUTO，MENU遮挡后未恢复。73829023us 3003退出，75321573us 单次正拨进入tv_sequence=1，无后续401c。CP2样本稳定在7781ca/d2，停PRC后持续等待 F35A0110=1，阻断新消息。",
+      "sha256": "888f11cc7ea887bc5af3107cece9dd24e7e0a2b750e0aa17526fab323ccfe082",
+      "tcb": 259,
+      "vd": 134
+    },
+    {
+      "ae": 75,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 45.4348,
+      "boot_utc": "2026-12-26T20:21:21+00:00",
+      "cp": "70f0fbecab7e73c7f8a49aa0c5f83a8637c15c9c8024eed934b52ca45a553e13",
+      "dst_starts": [
+        3,
+        3
+      ],
+      "elapsed_s": 48.40726,
+      "faults": [
+        "DFAR 0xf3c30810"
+      ],
+      "id": "153-prc-stop",
+      "menu_events": 0,
+      "novel": true,
+      "result": "出现第三块原厂实时图像缓冲。4ae3d6→13dace→6b1068 给出3e2bd200；DST双路 b29e58 分别下发3e2bd200/3e2bd520、0:低地址，帧74被仅支持SRAM的译码拒绝，PIG仍忙，下一次74b6f4写 f3c30810 触发异常。首次锁定与前次正常两块不同的DDR目标，PRC停机路径尚未抵达。",
+      "sha256": "3966c191d7e9308987ec4f296eed05baad78c668655dbb534d1f849cb6c4ed1a",
+      "tcb": 259,
+      "vd": 75
+    },
+    {
+      "ae": 135,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 91.4364,
+      "boot_utc": "2026-12-26T20:24:07+00:00",
+      "cp": "0e8e91c1d9b5439a9ca92a1a65a1584c83b2dca191e77df3037d13d39cb44d17",
+      "dst_starts": [
+        6,
+        6
+      ],
+      "elapsed_s": 94.00234,
+      "faults": [],
+      "id": "154-ddr-frame",
+      "menu_events": 16,
+      "novel": true,
+      "result": "PRC disable 后 7781d2 读到0，CP2退出轮询并持续收包。原厂 80830450 报 1/6，200e0006(00060001,6)于82841887us出，82849896us AP 消费。LCD 28–38 有5份变化的非空底图，原厂Tv 1/8→1/6、F--和ISO AUTO可见，39–42菜单，43–89退出后只有一份相同底图。没有401c拨轮执行，AE 135/135 但DST只有6对。第三块DDR未被选中，不计已验。",
+      "sha256": "6dae211af6bafaed4d33cc18a4150bf14fb6e2bbdd34fab27933b3d3a1d42f64",
+      "tcb": 259,
+      "vd": 135
+    },
+    {
+      "ae": 122,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 85.4372,
+      "boot_utc": "2026-12-26T20:27:50+00:00",
+      "cp": "a8cb311b9dabb7c27709c44eb6934ed4b6da185e043ded3eb851cf076af28814",
+      "dst_starts": [
+        6,
+        6
+      ],
+      "elapsed_s": 88.00227,
+      "faults": [],
+      "id": "155-auto-idle",
+      "menu_events": 0,
+      "novel": true,
+      "result": "出厂自动挡零交互对照仍仅6帧，1/10→1/8→1/6自发，排除M和MENU是停更必要条件。第75帧原厂第三块DDR 3e2bd200首次实传，R4读取1,417,472有效字节逐一匹配。CP2无自旋。CP的80830450到AP被3543248配置0过滤。AP主序列卡在33e78f4，33df440已返回，33d58cc BB_after_out进入后未返回。",
+      "sha256": "fbad6c1ecfa8cb885e1b089151ea8977d22472a2557ff7facd0b625965142490",
+      "tcb": 259,
+      "vd": 122
+    },
+    {
+      "ae": 107,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 75.0326,
+      "boot_utc": "2026-12-26T20:34:47+00:00",
+      "cp": "5bd7d0a9e8f041a140452245750af111577d549369c7737ff47fb6a8d0859112",
+      "dst_starts": [
+        6,
+        6
+      ],
+      "elapsed_s": 78.00256,
+      "faults": [],
+      "id": "156-ydet-window",
+      "menu_events": 0,
+      "novel": true,
+      "result": "4个PIG L2末沿首次提交有效YDET，各43392点，哈希均不同。322780=1四次，869562有效标记=1共34次。原厂仍在第6个YC请求后停止。VDF 最后PANEL读取50830ms、50914ms三端+6a43置1，后续未再读。4b508c→4b5178 对应原厂No Read. cause:no expose，首次定位到11147ac。9×7曝光主表需独立追。",
+      "sha256": "0690adde2cb91cba9e5aad2600eb1e62de034de2312e3d90d677a3ecccda1579",
+      "tcb": 259,
+      "vd": 107
+    },
+    {
+      "ae": 93,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 65.032,
+      "boot_utc": "2026-12-26T20:37:45+00:00",
+      "cp": "5bd7d0a9e8f041a140452245750af111577d549369c7737ff47fb6a8d0859112",
+      "dst_starts": [
+        6,
+        6
+      ],
+      "elapsed_s": 68.00218,
+      "faults": [],
+      "id": "157-expose-path",
+      "menu_events": 0,
+      "novel": true,
+      "result": "原厂 CAM_HS 于 51433 ms 起每 VD 重入 SetSequenceMode(afb820) 并经 afbaec 将 11147ac 由10清零，此后每次 afbc78 加一又被清零，4b508c 跳过读图。首次定位持续重置，非曝光计数未递增。OPD 原厂 f359109c 对应 0x833284000，f35910b8 仍为零。",
+      "sha256": "0424f02bd1e6852768113cd6de34b08b858833910358ea853b68b2e0250b96f0",
+      "tcb": 259,
+      "vd": 93
+    },
+    {
+      "ae": 89,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 62.6306,
+      "boot_utc": "2026-12-26T20:42:53+00:00",
+      "cp": "5bd7d0a9e8f041a140452245750af111577d549369c7737ff47fb6a8d0859112",
+      "dst_starts": [
+        6,
+        6
+      ],
+      "elapsed_s": 66.00202,
+      "faults": [],
+      "id": "158-off-field",
+      "menu_events": 0,
+      "novel": true,
+      "result": "af6bf4 读取 MTG SYN_FLD_STATUS 位14，经 af6c08 写 164fcbc，前 62 次全零（其后探针达上限）。4b9c60..dc 按慢快门倒数奇偶和该位判断 off field。CAM_AE 的原厂快门 90 次读/写均吻合 33aa30 转换，200e 的 1/6 由 AP 消费，仍无亮度因果。",
+      "sha256": "f961e5790ab90238d21311a4f00f1d2bc03dcbcb42f05a2d4d83548fb2765f0b",
+      "tcb": 259,
+      "vd": 89
+    },
+    {
+      "ae": 89,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 57.7121,
+      "boot_utc": "2026-12-26T20:45:27+00:00",
+      "cp": "9cfc69652d4ccd252189e66e4775dfafe4a55fe453b277354d0699b899102573",
+      "dst_starts": [
+        11,
+        11
+      ],
+      "elapsed_s": 60.68128,
+      "faults": [
+        "DFAR 0xf3c30810"
+      ],
+      "id": "159-cam-fld",
+      "menu_events": 0,
+      "novel": true,
+      "result": "原厂相机位14交替后，慢快门 10 次计数/场完全匹配，持续 off field 解除，双路各10次完成。VDF 清等待并实际回复1141200d，M 拨轮+1→AP 401c→CAM_AE→1/250 至 1/320→原厂 CP 字形。尚缺传感器应用。87 帧双路目标改为 3e567200/520，被原单窗口拒绝，随后 f3c30810 忙态重启触发 Data Abort。",
+      "sha256": "f52a6e9cdbc59675455273c2c8c321edd5bba8fd594febffe0374e6d79a8dc69",
+      "tcb": 259,
+      "vd": 89
+    },
+    {
+      "ae": 99,
+      "ap": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+      "ap_s": 70.1431,
+      "boot_utc": "2026-12-26T20:49:50+00:00",
+      "cp": "4449c1c717e97ac756a075a506edcfa490e5c9cb35299916f1031a8373e808c5",
+      "dst_starts": [
+        17,
+        17
+      ],
+      "elapsed_s": 73.51315,
+      "faults": [
+        "DFAR 0xf3c30810"
+      ],
+      "id": "160-grid-ddr",
+      "menu_events": 8,
+      "novel": true,
+      "result": "慢快门 22 次同步吻合。3e567200 双半成功，双路 16 帧完成并确认。首批 17 份 11×9 实测 1417472 样本，经原厂 0x4a4 拷贝与 99 格消费均与光场一致，63 格后级仍零。M 修改后进入原厂 1/320 菜单，新的返回页面哈希待识别。第 97 帧见 3e811200，证明 DDR 是 0x2aa000 节距池，当前双窗口拒绝下一次，f3c30810 异常。",
+      "sha256": "a176378d21aa509e6728d85c06e41b0510cb2cae7c7b2bd1c2fd4add3f61f25f",
+      "tcb": 259,
+      "vd": 99
+    }
+  ],
+  "first_plan_utc": "2026-12-26T19:43:55+00:00",
+  "last_record_utc": "2026-12-26T20:51:56+00:00",
+  "range": [
+    145,
+    160
+  ],
+  "remaining_at_review": 168,
+  "scope": "individual runs only, no merged acceptance"
+}

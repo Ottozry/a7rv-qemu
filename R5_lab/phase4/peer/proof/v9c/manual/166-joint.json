@@ -1,0 +1,3387 @@
+{
+  "run": "166-stock-tour",
+  "build": {
+    "observer": "de2b935beed89b8350b6e3f87c8c4aa3d89d583d94e275b347799ca72cf31452",
+    "board": "qemu-r5-cp9dual",
+    "executable": "a30bfaf7044fdfcdb61987c8d6778de223b493481cc8103fd7090fdc9c6c20c9",
+    "campaign": "v0.9-c",
+    "external_exposure": false,
+    "service_emulator": false,
+    "elapsed": 685.00302,
+    "requested_seconds": 685.0,
+    "target": "0043d2bd139499e81489dd18b1bdd90cb54d52c76b62e500dc33650f7c42cd6a",
+    "exit": 0,
+    "isolation": "two private boards"
+  },
+  "ap_boot": {
+    "service_proxy": false,
+    "external_exposure": false,
+    "optical_input": {
+      "stationary": false,
+      "steps": "0=4096,16=12288,32=4096",
+      "motion_after": 45
+    },
+    "executable": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+    "lens_injection": false,
+    "external_init": false,
+    "power_write": false,
+    "start_us": 28130448,
+    "end_us": 710146558,
+    "exit": 0,
+    "physical_m_test": true,
+    "observed_us": 682016110
+  },
+  "sha256": {
+    "result.json": "a43cb62f324c96ec84a1ed0407a25d1bca11319140ae4014bcf9360e63d7af8a",
+    "cp.tsv": "da898493ff3c01180f724d727f0dac8b95fc317ff0a2a05931562691f3eb1288",
+    "exceptions.log": "49cc899174c03909116b87d4084bfa5473d6a0760f9f73e0d65c7f6070297aa2",
+    "osal.tsv": "a4634b2ec4ba5f8c6ea660403b14ac5fdbf51c946593e2fd8bd527ff1c47204e",
+    "ap-bus.tsv": "eba7b583c028f57d84eeac2b3efa72cd0d417c06e9115e34a3d5e6290b3a7d21",
+    "cp-bus.tsv": "1dde52426965c75ff85e5ce57e108372cdc17ebd975a2564068dcbc5e15456a2",
+    "actions.tsv": "7f9fab84fc82668e083e253f6c41c8d6a55bb90dcbb254aa5a6a0523b042cdc8",
+    "ap.log": "6a83c733b36961d8746b5944e952b6ce9c40f5b8a647bdea61eb9b060e131fc8"
+  },
+  "cp_input_sha256": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+  "local_appfw_sha256": "41bd8f4cda1f44c7038912837737e1ce6a650065f2108061ada30e5c7f9ce7c7",
+  "osd_2001_7001_2002": {
+    "requests": 2879,
+    "replies": 2878,
+    "ends": 2878,
+    "request_to_reply_p95_us": 381124,
+    "max_request_to_reply_us": 527747,
+    "first_open_seq": 14835200,
+    "first_missing": "7001",
+    "common_trace_horizon": 710061342,
+    "common_descriptor_horizon": 710035736,
+    "all_read_and_returned": 2878,
+    "unmatched": 0,
+    "first": {
+      "src": "828061d1",
+      "request": {
+        "t": 43457514,
+        "seq": 8756,
+        "read": 43458305,
+        "ret": 43459027,
+        "rc": 0
+      },
+      "reply": {
+        "t": 43461114,
+        "seq": 875,
+        "read": 43461468,
+        "ret": 43462019,
+        "rc": 0
+      },
+      "reply_word8": "00008418",
+      "request_to_reply_us": 3600,
+      "end": {
+        "t": 43475940,
+        "seq": 13890,
+        "read": 43476812,
+        "ret": 43477491,
+        "rc": 0
+      },
+      "reply_to_end_us": 14826,
+      "ui_recv_before": 43450850,
+      "ui_sp": "7f59798730",
+      "ui_recv_after": 46120619
+    },
+    "last": {
+      "src": "828061d1",
+      "request": {
+        "t": 709960963,
+        "seq": 14830060,
+        "read": 709961838,
+        "ret": 709963258,
+        "rc": 0
+      },
+      "reply": {
+        "t": 710027921,
+        "seq": 111625,
+        "read": 710029054,
+        "ret": 710029530,
+        "rc": 0
+      },
+      "reply_word8": "00008415",
+      "request_to_reply_us": 66958,
+      "end": {
+        "t": 710040313,
+        "seq": 14835194,
+        "read": 710041196,
+        "ret": 710042021,
+        "rc": 0
+      },
+      "reply_to_end_us": 12392,
+      "ui_recv_before": 125564861,
+      "ui_sp": "7f59798730",
+      "ui_recv_after": null
+    },
+    "span_us": 666584507,
+    "max_gap_us": 2858557,
+    "open_tail": {
+      "src": "828061d1",
+      "request": {
+        "t": 710054327,
+        "seq": 14835200,
+        "read": 710055047,
+        "ret": 710055737,
+        "rc": 0
+      },
+      "ui_recv_before": 125564861,
+      "ui_sp": "7f59798730",
+      "ui_recv_after": null,
+      "missing": "7001",
+      "wait_lower_bound_us": 7015
+    }
+  },
+  "bb_0141200d": [
+    {
+      "endpoint": "80946197",
+      "request": {
+        "seq": 533019,
+        "t": 75408005,
+        "read": 75438844,
+        "ret": 75441686,
+        "rc": 0,
+        "n": 8,
+        "data": "0d20410108000180"
+      },
+      "send_site": 75407828,
+      "arrivals": [
+        {
+          "seq": 10337,
+          "t": 76142089,
+          "read": 76157141,
+          "ret": 76157382,
+          "rc": 0,
+          "n": 12,
+          "data": "0d2041110c00018000005900"
+        }
+      ],
+      "reply": {
+        "seq": 10337,
+        "t": 76142089,
+        "read": 76157141,
+        "ret": 76157382,
+        "rc": 0,
+        "n": 12,
+        "data": "0d2041110c00018000005900"
+      },
+      "duration_us": 734084,
+      "wait": {
+        "t": 75408598,
+        "timeout": "ffffffff"
+      },
+      "stack": {
+        "t": 75408606,
+        "sp": "7f47bd7df0",
+        "pcs": [
+          "351fe28",
+          "35221e0",
+          "35016b8",
+          "33d5b14",
+          "34f57d4",
+          "3702ad4"
+        ]
+      },
+      "child": {
+        "t": 75390189,
+        "scope": "child",
+        "sp": "7f47bd8900",
+        "obj": "b9fcb0",
+        "wrapper": "7f622684c0",
+        "is_async_wrapper": true,
+        "callback": 75390192,
+        "handler": "33d58cc",
+        "kind": "bb_after_out",
+        "ret": 76328525
+      },
+      "free": {
+        "t": 76157488,
+        "op": "1141200d"
+      }
+    }
+  ],
+  "timer": {
+    "run": "166-stock-tour",
+    "observer": "de2b935beed89b8350b6e3f87c8c4aa3d89d583d94e275b347799ca72cf31452",
+    "appfw": "0x7f598b8000",
+    "seconds_table": {
+      "1": 1800,
+      "2": 300,
+      "3": 120,
+      "4": 60,
+      "5": 20,
+      "6": 10,
+      "8": 15,
+      "9": 30,
+      "10": 180,
+      "11": 600
+    },
+    "choice": [
+      {
+        "pref_t": 46132182,
+        "pref": 4,
+        "apply_t": 46132318,
+        "applied": 0
+      },
+      {
+        "pref_t": 46137380,
+        "pref": 4,
+        "apply_t": 46137392,
+        "applied": 0
+      },
+      {
+        "pref_t": 46194887,
+        "pref": 4,
+        "apply_t": 46194908,
+        "applied": 0
+      },
+      {
+        "pref_t": 46199157,
+        "pref": 4,
+        "apply_t": 46199167,
+        "applied": 0
+      },
+      {
+        "pref_t": 47258072,
+        "pref": 4,
+        "apply_t": 47258089,
+        "applied": 0
+      },
+      {
+        "pref_t": 48295243,
+        "pref": 4,
+        "apply_t": 48295264,
+        "applied": 0
+      },
+      {
+        "pref_t": 49534045,
+        "pref": 4,
+        "apply_t": 49534074,
+        "applied": 0
+      },
+      {
+        "pref_t": 50795691,
+        "pref": 4,
+        "apply_t": 50795889,
+        "applied": 4
+      },
+      {
+        "pref_t": 51861282,
+        "pref": 4,
+        "apply_t": 51861312,
+        "applied": 0
+      },
+      {
+        "pref_t": 53996200,
+        "pref": 4,
+        "apply_t": 53996227,
+        "applied": 0
+      },
+      {
+        "pref_t": 55108942,
+        "pref": 4,
+        "apply_t": 55108979,
+        "applied": 0
+      },
+      {
+        "pref_t": 57041325,
+        "pref": 4,
+        "apply_t": 57041357,
+        "applied": 4
+      },
+      {
+        "pref_t": 58115099,
+        "pref": 4,
+        "apply_t": 58115122,
+        "applied": 0
+      },
+      {
+        "pref_t": 59231039,
+        "pref": 4,
+        "apply_t": 59231071,
+        "applied": 4
+      },
+      {
+        "pref_t": 59236497,
+        "pref": 4,
+        "apply_t": 59236517,
+        "applied": 4
+      },
+      {
+        "pref_t": 76300011,
+        "pref": 4,
+        "apply_t": 76300047,
+        "applied": 4
+      },
+      {
+        "pref_t": 116243556,
+        "pref": 4,
+        "apply_t": 116243592,
+        "applied": 4
+      },
+      {
+        "pref_t": 116322332,
+        "pref": 4,
+        "apply_t": 116322365,
+        "applied": 4
+      },
+      {
+        "pref_t": 137456720,
+        "pref": 4,
+        "apply_t": 137456757,
+        "applied": 4
+      },
+      {
+        "pref_t": 140776543,
+        "pref": 4,
+        "apply_t": 140776578,
+        "applied": 4
+      },
+      {
+        "pref_t": 151444736,
+        "pref": 4,
+        "apply_t": 151444777,
+        "applied": 4
+      },
+      {
+        "pref_t": 154469341,
+        "pref": 4,
+        "apply_t": 154469377,
+        "applied": 4
+      },
+      {
+        "pref_t": 160505197,
+        "pref": 4,
+        "apply_t": 160505229,
+        "applied": 4
+      },
+      {
+        "pref_t": 163266801,
+        "pref": 1,
+        "apply_t": 163266829,
+        "applied": 1
+      },
+      {
+        "pref_t": 163313641,
+        "pref": 1,
+        "apply_t": 163313674,
+        "applied": 1
+      },
+      {
+        "pref_t": 165288520,
+        "pref": 1,
+        "apply_t": 165288554,
+        "applied": 1
+      }
+    ],
+    "commits": [
+      {
+        "t": 44332327,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f463d8650",
+        "expected_caller": true,
+        "frame_offsets": [
+          400,
+          432
+        ],
+        "request": {
+          "t": 44332389,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 44332711,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 44333246,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 44333270,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 46133856,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 46132182,
+        "pref": 4,
+        "apply_t": 46132318,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 46133874
+      },
+      {
+        "t": 46137859,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 46137380,
+        "pref": 4,
+        "apply_t": 46137392,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 46137867
+      },
+      {
+        "t": 46195409,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 46194887,
+        "pref": 4,
+        "apply_t": 46194908,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 46195412
+      },
+      {
+        "t": 46199477,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 46199157,
+        "pref": 4,
+        "apply_t": 46199167,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 46199482
+      },
+      {
+        "t": 47258483,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 47258072,
+        "pref": 4,
+        "apply_t": 47258089,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 47258492
+      },
+      {
+        "t": 48295497,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 48295243,
+        "pref": 4,
+        "apply_t": 48295264,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 48295505
+      },
+      {
+        "t": 49534306,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 49534045,
+        "pref": 4,
+        "apply_t": 49534074,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 49534315
+      },
+      {
+        "t": 50796170,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 50795691,
+        "pref": 4,
+        "apply_t": 50795889,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 50796191,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 50796534,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 50796558,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 50796561,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 51863637,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 51861282,
+        "pref": 4,
+        "apply_t": 51861312,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 51863647
+      },
+      {
+        "t": 53996997,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 53996200,
+        "pref": 4,
+        "apply_t": 53996227,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 53997436
+      },
+      {
+        "t": 55109163,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 55108942,
+        "pref": 4,
+        "apply_t": 55108979,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 55109323
+      },
+      {
+        "t": 57041794,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 57041325,
+        "pref": 4,
+        "apply_t": 57041357,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 57041892,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 57042133,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 57042153,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 57042156,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 58116491,
+        "idx": 0,
+        "seconds": null,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 58115099,
+        "pref": 4,
+        "apply_t": 58115122,
+        "applied": 0,
+        "matches_choice": true,
+        "ignored": 58116500
+      },
+      {
+        "t": 59231415,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 59231039,
+        "pref": 4,
+        "apply_t": 59231071,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 59231436,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 59231548,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 59231615,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 59231619,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 59238163,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 59236497,
+        "pref": 4,
+        "apply_t": 59236517,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 59238192,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 59238708,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 59238731,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 59238733,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 76300812,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 76300011,
+        "pref": 4,
+        "apply_t": 76300047,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 76300829,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 76300868,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 76300878,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 76300879,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 116244927,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 116243556,
+        "pref": 4,
+        "apply_t": 116243592,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 116244945,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 116244997,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 116245008,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 116245009,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 116323513,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 116322332,
+        "pref": 4,
+        "apply_t": 116322365,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 116323577,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 116323754,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 116323781,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 116323784,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 137457492,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 137456720,
+        "pref": 4,
+        "apply_t": 137456757,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 137457551,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 137457715,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 137457735,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 137457737,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 140777991,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 140776543,
+        "pref": 4,
+        "apply_t": 140776578,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 140778058,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 140778274,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 140778309,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 140778311,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 151445715,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 151444736,
+        "pref": 4,
+        "apply_t": 151444777,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 151445738,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 151445815,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 151445832,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 151445835,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 154469951,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 154469341,
+        "pref": 4,
+        "apply_t": 154469377,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 154469971,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 154470057,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 154470108,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 154470115,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 160505855,
+        "idx": 4,
+        "seconds": 60,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 160505197,
+        "pref": 4,
+        "apply_t": 160505229,
+        "applied": 4,
+        "matches_choice": true,
+        "request": {
+          "t": 160505862,
+          "op": "00920118",
+          "arg": 60,
+          "expected_sender": true,
+          "ack_t": 160505896,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 160505924,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 160505935,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 163268012,
+        "idx": 1,
+        "seconds": 1800,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 163266801,
+        "pref": 1,
+        "apply_t": 163266829,
+        "applied": 1,
+        "matches_choice": true,
+        "request": {
+          "t": 163268065,
+          "op": "00920118",
+          "arg": 1800,
+          "expected_sender": true,
+          "ack_t": 163268161,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 163268178,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 163268180,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 163314851,
+        "idx": 1,
+        "seconds": 1800,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 163313641,
+        "pref": 1,
+        "apply_t": 163313674,
+        "applied": 1,
+        "matches_choice": true,
+        "request": {
+          "t": 163314876,
+          "op": "00920118",
+          "arg": 1800,
+          "expected_sender": true,
+          "ack_t": 163315009,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 163315026,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 163315028,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 165289470,
+        "idx": 1,
+        "seconds": 1800,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 165288520,
+        "pref": 1,
+        "apply_t": 165288554,
+        "applied": 1,
+        "matches_choice": true,
+        "request": {
+          "t": 165289492,
+          "op": "00920118",
+          "arg": 1800,
+          "expected_sender": true,
+          "ack_t": 165289644,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 165289720,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 165289726,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      }
+    ],
+    "upm": [
+      {
+        "t": 44332389,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 44332711,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 44333246,
+        "handle": "2"
+      },
+      {
+        "t": 44333871,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 44334076,
+        "transport": 0
+      },
+      {
+        "t": 44334580,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 44334684,
+        "transport": 0
+      },
+      {
+        "t": 46132522,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 46133543,
+        "transport": 0
+      },
+      {
+        "t": 46134166,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 46134228,
+        "transport": 0
+      },
+      {
+        "t": 46138503,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 46138674,
+        "transport": 0
+      },
+      {
+        "t": 46195784,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 46195881,
+        "transport": 0
+      },
+      {
+        "t": 46199680,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 46199720,
+        "transport": 0
+      },
+      {
+        "t": 47258689,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 47258790,
+        "transport": 0
+      },
+      {
+        "t": 48295806,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 48295876,
+        "transport": 0
+      },
+      {
+        "t": 49534533,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 49534624,
+        "transport": 0
+      },
+      {
+        "t": 50796191,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 50796534,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 50796558,
+        "handle": "2"
+      },
+      {
+        "t": 50796785,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 50796846,
+        "transport": 0
+      },
+      {
+        "t": 51237503,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51238152,
+        "transport": 0
+      },
+      {
+        "t": 51239763,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51240187,
+        "transport": 0
+      },
+      {
+        "t": 51247228,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51247433,
+        "transport": 0
+      },
+      {
+        "t": 51250178,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51250556,
+        "transport": 0
+      },
+      {
+        "t": 51251920,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51252212,
+        "transport": 0
+      },
+      {
+        "t": 51254305,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51254604,
+        "transport": 0
+      },
+      {
+        "t": 51256990,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51257607,
+        "transport": 0
+      },
+      {
+        "t": 51259244,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51260182,
+        "transport": 0
+      },
+      {
+        "t": 51261203,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51261807,
+        "transport": 0
+      },
+      {
+        "t": 51263292,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51263703,
+        "transport": 0
+      },
+      {
+        "t": 51265236,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51265371,
+        "transport": 0
+      },
+      {
+        "t": 51267074,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51267621,
+        "transport": 0
+      },
+      {
+        "t": 51268990,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51269335,
+        "transport": 0
+      },
+      {
+        "t": 51269794,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51270020,
+        "transport": 0
+      },
+      {
+        "t": 51271418,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51272053,
+        "transport": 0
+      },
+      {
+        "t": 51273774,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51274129,
+        "transport": 0
+      },
+      {
+        "t": 51275437,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51275648,
+        "transport": 0
+      },
+      {
+        "t": 51276681,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51277098,
+        "transport": 0
+      },
+      {
+        "t": 51277974,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51278240,
+        "transport": 0
+      },
+      {
+        "t": 51280337,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51280846,
+        "transport": 0
+      },
+      {
+        "t": 51326578,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51326958,
+        "transport": 0
+      },
+      {
+        "t": 51427137,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51427785,
+        "transport": 0
+      },
+      {
+        "t": 51527216,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51527652,
+        "transport": 0
+      },
+      {
+        "t": 51627325,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51627758,
+        "transport": 0
+      },
+      {
+        "t": 51726827,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51727186,
+        "transport": 0
+      },
+      {
+        "t": 51772515,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51772807,
+        "transport": 0
+      },
+      {
+        "t": 51861706,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51862876,
+        "transport": 0
+      },
+      {
+        "t": 51863864,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51863999,
+        "transport": 0
+      },
+      {
+        "t": 51894574,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51894938,
+        "transport": 0
+      },
+      {
+        "t": 51950915,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 51951416,
+        "transport": 0
+      },
+      {
+        "t": 52001687,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 52001992,
+        "transport": 0
+      },
+      {
+        "t": 52047641,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 52047895,
+        "transport": 0
+      },
+      {
+        "t": 52147338,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 52148074,
+        "transport": 0
+      },
+      {
+        "t": 52247568,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 52248093,
+        "transport": 0
+      },
+      {
+        "t": 52272145,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 52272812,
+        "transport": 0
+      },
+      {
+        "t": 52807752,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 52808210,
+        "transport": 0
+      },
+      {
+        "t": 53055871,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 53056414,
+        "transport": 0
+      },
+      {
+        "t": 53855590,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 53856076,
+        "transport": 0
+      },
+      {
+        "t": 53997883,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 53997912,
+        "transport": 0
+      },
+      {
+        "t": 54182352,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 54182625,
+        "transport": 0
+      },
+      {
+        "t": 54900781,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 54901003,
+        "transport": 0
+      },
+      {
+        "t": 55110333,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 55110444,
+        "transport": 0
+      },
+      {
+        "t": 55189220,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 55189729,
+        "transport": 0
+      },
+      {
+        "t": 55935709,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 55936748,
+        "transport": 0
+      },
+      {
+        "t": 56178888,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 56179215,
+        "transport": 0
+      },
+      {
+        "t": 57000029,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 57000423,
+        "transport": 0
+      },
+      {
+        "t": 57041892,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 57042133,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 57042153,
+        "handle": "2"
+      },
+      {
+        "t": 57042302,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 57042353,
+        "transport": 0
+      },
+      {
+        "t": 57242483,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 57243502,
+        "transport": 0
+      },
+      {
+        "t": 58046996,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 58047270,
+        "transport": 0
+      },
+      {
+        "t": 58115209,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 58115554,
+        "transport": 0
+      },
+      {
+        "t": 58117592,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 58117711,
+        "transport": 0
+      },
+      {
+        "t": 58180434,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 58180612,
+        "transport": 0
+      },
+      {
+        "t": 58189762,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 58190332,
+        "transport": 0
+      },
+      {
+        "t": 58861986,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 58862165,
+        "transport": 0
+      },
+      {
+        "t": 58865475,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 58866255,
+        "transport": 0
+      },
+      {
+        "t": 58868049,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 58868551,
+        "transport": 0
+      },
+      {
+        "t": 58871079,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 58871375,
+        "transport": 0
+      },
+      {
+        "t": 59068038,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 59068401,
+        "transport": 0
+      },
+      {
+        "t": 59231436,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 59231548,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 59231615,
+        "handle": "2"
+      },
+      {
+        "t": 59232068,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 59232224,
+        "transport": 0
+      },
+      {
+        "t": 59236593,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 59237033,
+        "transport": 0
+      },
+      {
+        "t": 59238192,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 59238708,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 59238731,
+        "handle": "2"
+      },
+      {
+        "t": 59239136,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 59239410,
+        "transport": 0
+      },
+      {
+        "t": 76300218,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 76300589,
+        "transport": 0
+      },
+      {
+        "t": 76300829,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 76300868,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 76300878,
+        "handle": "2"
+      },
+      {
+        "t": 76301097,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 76301417,
+        "transport": 0
+      },
+      {
+        "t": 76576784,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 76577101,
+        "transport": 0
+      },
+      {
+        "t": 76579192,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 76579579,
+        "transport": 0
+      },
+      {
+        "t": 116142656,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 116143175,
+        "transport": 0
+      },
+      {
+        "t": 116243712,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 116244410,
+        "transport": 0
+      },
+      {
+        "t": 116244945,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 116244997,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 116245008,
+        "handle": "2"
+      },
+      {
+        "t": 116245398,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 116245427,
+        "transport": 0
+      },
+      {
+        "t": 116322472,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 116323317,
+        "transport": 0
+      },
+      {
+        "t": 116323577,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 116323754,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 116323781,
+        "handle": "2"
+      },
+      {
+        "t": 116323955,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 116324088,
+        "transport": 0
+      },
+      {
+        "t": 128751199,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 128751496,
+        "transport": 0
+      },
+      {
+        "t": 129710404,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 129711009,
+        "transport": 0
+      },
+      {
+        "t": 137286173,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 137286950,
+        "transport": 0
+      },
+      {
+        "t": 137456913,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 137457150,
+        "transport": 0
+      },
+      {
+        "t": 137457551,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 137457715,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 137457735,
+        "handle": "2"
+      },
+      {
+        "t": 137457971,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 137458052,
+        "transport": 0
+      },
+      {
+        "t": 139098341,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 139098669,
+        "transport": 0
+      },
+      {
+        "t": 139736494,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 139736713,
+        "transport": 0
+      },
+      {
+        "t": 140563588,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 140564274,
+        "transport": 0
+      },
+      {
+        "t": 140776698,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 140777007,
+        "transport": 0
+      },
+      {
+        "t": 140778058,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 140778274,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 140778309,
+        "handle": "2"
+      },
+      {
+        "t": 140778638,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 140778766,
+        "transport": 0
+      },
+      {
+        "t": 140967411,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 140967942,
+        "transport": 0
+      },
+      {
+        "t": 142019153,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 142019712,
+        "transport": 0
+      },
+      {
+        "t": 142238986,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 142239359,
+        "transport": 0
+      },
+      {
+        "t": 143456594,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 143457130,
+        "transport": 0
+      },
+      {
+        "t": 143689618,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 143689901,
+        "transport": 0
+      },
+      {
+        "t": 144942338,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 144942872,
+        "transport": 0
+      },
+      {
+        "t": 145180097,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 145180745,
+        "transport": 0
+      },
+      {
+        "t": 146603694,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 146603988,
+        "transport": 0
+      },
+      {
+        "t": 146838953,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 146839203,
+        "transport": 0
+      },
+      {
+        "t": 148072169,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 148072668,
+        "transport": 0
+      },
+      {
+        "t": 148309677,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 148310225,
+        "transport": 0
+      },
+      {
+        "t": 149712783,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 149713184,
+        "transport": 0
+      },
+      {
+        "t": 149950312,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 149951698,
+        "transport": 0
+      },
+      {
+        "t": 151391704,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 151392053,
+        "transport": 0
+      },
+      {
+        "t": 151444927,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 151445476,
+        "transport": 0
+      },
+      {
+        "t": 151445738,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 151445815,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 151445832,
+        "handle": "2"
+      },
+      {
+        "t": 151446078,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 151446099,
+        "transport": 0
+      },
+      {
+        "t": 151664408,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 151665395,
+        "transport": 0
+      },
+      {
+        "t": 152843815,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 152844130,
+        "transport": 0
+      },
+      {
+        "t": 153077643,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 153077884,
+        "transport": 0
+      },
+      {
+        "t": 154309874,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 154310454,
+        "transport": 0
+      },
+      {
+        "t": 154469460,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 154469722,
+        "transport": 0
+      },
+      {
+        "t": 154469971,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 154470057,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 154470108,
+        "handle": "2"
+      },
+      {
+        "t": 154470309,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 154470335,
+        "transport": 0
+      },
+      {
+        "t": 154621200,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 154621546,
+        "transport": 0
+      },
+      {
+        "t": 155760410,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 155761153,
+        "transport": 0
+      },
+      {
+        "t": 156013276,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 156013432,
+        "transport": 0
+      },
+      {
+        "t": 157237085,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 157237516,
+        "transport": 0
+      },
+      {
+        "t": 157472336,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 157472734,
+        "transport": 0
+      },
+      {
+        "t": 158692094,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 158693330,
+        "transport": 0
+      },
+      {
+        "t": 158939733,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 158940644,
+        "transport": 0
+      },
+      {
+        "t": 160356347,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 160356685,
+        "transport": 0
+      },
+      {
+        "t": 160505353,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 160505794,
+        "transport": 0
+      },
+      {
+        "t": 160505862,
+        "op": "00920118",
+        "arg": 60,
+        "expected_sender": true,
+        "ack_t": 160505896,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 160505924,
+        "handle": "2"
+      },
+      {
+        "t": 160506104,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 160506168,
+        "transport": 0
+      },
+      {
+        "t": 160804800,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 160805392,
+        "transport": 0
+      },
+      {
+        "t": 161818932,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 161819291,
+        "transport": 0
+      },
+      {
+        "t": 162049758,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 162050137,
+        "transport": 0
+      },
+      {
+        "t": 163266982,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 163267752,
+        "transport": 0
+      },
+      {
+        "t": 163268065,
+        "op": "00920118",
+        "arg": 1800,
+        "expected_sender": true,
+        "ack_t": 163268161,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 163268178,
+        "handle": "2"
+      },
+      {
+        "t": 163268739,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 163268756,
+        "transport": 0
+      },
+      {
+        "t": 163268846,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 163269077,
+        "transport": 0
+      },
+      {
+        "t": 163313804,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 163314602,
+        "transport": 0
+      },
+      {
+        "t": 163314876,
+        "op": "00920118",
+        "arg": 1800,
+        "expected_sender": true,
+        "ack_t": 163315009,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 163315026,
+        "handle": "2"
+      },
+      {
+        "t": 163315191,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 163315309,
+        "transport": 0
+      },
+      {
+        "t": 163532390,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 163533114,
+        "transport": 0
+      },
+      {
+        "t": 165226467,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 165226734,
+        "transport": 0
+      },
+      {
+        "t": 165288862,
+        "op": "00920119",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 165289268,
+        "transport": 0
+      },
+      {
+        "t": 165289492,
+        "op": "00920118",
+        "arg": 1800,
+        "expected_sender": true,
+        "ack_t": 165289644,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 165289720,
+        "handle": "2"
+      },
+      {
+        "t": 165289903,
+        "op": "00920202",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 165289971,
+        "transport": 0
+      },
+      {
+        "t": 167481304,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 167481561,
+        "transport": 0
+      },
+      {
+        "t": 168175671,
+        "op": "00920204",
+        "arg": 0,
+        "expected_sender": true,
+        "ack_t": 168176341,
+        "transport": 0
+      }
+    ],
+    "separate_ms": [
+      {
+        "t": 44132595,
+        "timer": 2,
+        "milliseconds": 4294967295
+      },
+      {
+        "t": 44334907,
+        "timer": 2,
+        "milliseconds": 4294967295
+      },
+      {
+        "t": 44335434,
+        "timer": 4,
+        "milliseconds": 60000
+      }
+    ],
+    "verified_seconds": [
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      1800,
+      1800,
+      1800
+    ],
+    "limit": "A nonzero returned UPM handle confirms registration only. Cancellation, later expiry and cold-boot persistence require separate evidence."
+  },
+  "shutdown": {
+    "events": [],
+    "physical_power": [
+      {
+        "t": 35207561,
+        "seq": 226,
+        "key": "2",
+        "status": 0,
+        "read": 35207652,
+        "ret": 35207771,
+        "rc": 0
+      }
+    ],
+    "shutdown_pages": []
+  },
+  "controls": [
+    {
+      "t": 61479139,
+      "source": "cp_mode_write",
+      "key": "scene",
+      "task": "19d90a4",
+      "pc": "33dfbc",
+      "address": "157abe0",
+      "value": 5,
+      "prior_observation": null
+    },
+    {
+      "t": 61485896,
+      "source": "cp_mode_write",
+      "key": "manual_exposure_mode",
+      "task": "19d90a4",
+      "pc": "340ef6",
+      "address": "157ad4c",
+      "value": 0,
+      "prior_observation": null
+    },
+    {
+      "t": 115643250,
+      "source": "contact",
+      "key": "5"
+    },
+    {
+      "t": 115971708,
+      "source": "ap_input",
+      "key": "selector",
+      "code": "71ca",
+      "value": 5,
+      "previous": "1"
+    },
+    {
+      "t": 127730957,
+      "source": "contact",
+      "key": "]"
+    },
+    {
+      "t": 136431169,
+      "source": "contact",
+      "key": "m"
+    },
+    {
+      "t": 137092105,
+      "source": "ap_input",
+      "key": "menu",
+      "code": "1ab",
+      "value": 1,
+      "previous": "0"
+    },
+    {
+      "t": 139728196,
+      "source": "ap_input",
+      "key": "menu",
+      "code": "1ab",
+      "value": 0,
+      "previous": "1"
+    },
+    {
+      "t": 140503068,
+      "source": "contact",
+      "key": "l"
+    },
+    {
+      "t": 141963259,
+      "source": "contact",
+      "key": "u"
+    },
+    {
+      "t": 143426781,
+      "source": "contact",
+      "key": "u"
+    },
+    {
+      "t": 144894413,
+      "source": "contact",
+      "key": "u"
+    },
+    {
+      "t": 146558250,
+      "source": "contact",
+      "key": "u"
+    },
+    {
+      "t": 148020400,
+      "source": "contact",
+      "key": "u"
+    },
+    {
+      "t": 149683931,
+      "source": "contact",
+      "key": "u"
+    },
+    {
+      "t": 151350028,
+      "source": "contact",
+      "key": "r"
+    },
+    {
+      "t": 151384731,
+      "source": "ap_input",
+      "key": "right",
+      "code": "1af",
+      "value": 1,
+      "previous": "0"
+    },
+    {
+      "t": 151634957,
+      "source": "ap_input",
+      "key": "right",
+      "code": "1af",
+      "value": 0,
+      "previous": "1"
+    },
+    {
+      "t": 152808746,
+      "source": "contact",
+      "key": "d"
+    },
+    {
+      "t": 154268974,
+      "source": "contact",
+      "key": "e"
+    },
+    {
+      "t": 155729283,
+      "source": "contact",
+      "key": "u"
+    },
+    {
+      "t": 157192088,
+      "source": "contact",
+      "key": "u"
+    },
+    {
+      "t": 158652409,
+      "source": "contact",
+      "key": "u"
+    },
+    {
+      "t": 160317461,
+      "source": "contact",
+      "key": "e"
+    },
+    {
+      "t": 161775213,
+      "source": "contact",
+      "key": "u"
+    },
+    {
+      "t": 163237287,
+      "source": "contact",
+      "key": "e"
+    },
+    {
+      "t": 164695558,
+      "source": "contact",
+      "key": "m"
+    },
+    {
+      "t": 165215882,
+      "source": "ap_input",
+      "key": "menu",
+      "code": "1ab",
+      "value": 1,
+      "previous": "0"
+    },
+    {
+      "t": 167916378,
+      "source": "ap_input",
+      "key": "menu",
+      "code": "1ab",
+      "value": 0,
+      "previous": "1"
+    }
+  ],
+  "manual": [
+    {
+      "contact": {
+        "edge": "1",
+        "direction": 1,
+        "start": 127973505,
+        "fg0": 128164845,
+        "cp_dial": 128662008,
+        "raw": 1028,
+        "seq": 18688,
+        "ap_input": 128668733,
+        "dial_args": 128742631,
+        "steps": 1,
+        "ap_handler": 128743185
+      },
+      "fields": {
+        "step": "1",
+        "kind": "1",
+        "selector": "4",
+        "m0": "0",
+        "m1": "0",
+        "m2": "1",
+        "dispatch": "1",
+        "swap": "0",
+        "route": "0",
+        "tv_kind": "0",
+        "iso_request": "0",
+        "tv_block": "0",
+        "tv_alt": "1",
+        "av_block": "1",
+        "shift": "1",
+        "tv_requests": "0",
+        "av_requests": "0"
+      },
+      "stages": {
+        "tv_model": {
+          "t": 128745695,
+          "arg": 1
+        },
+        "tv_sequence": {
+          "t": 128752740,
+          "arg": 1
+        },
+        "tv_execute": {
+          "t": 128759673
+        },
+        "tv_pack": {
+          "t": 128760316,
+          "arg": 1
+        }
+      },
+      "command": {
+        "t": 128760610,
+        "key": "tv",
+        "op": "0x401c",
+        "seq": 1754834,
+        "arg": 1,
+        "token": "80000065",
+        "read": 128761470,
+        "ret": 128762057,
+        "rc": 0,
+        "writer": {
+          "t": 128762612,
+          "task": "19d90a4",
+          "pc": "33e1ae",
+          "address": "157ace4",
+          "key": "tv",
+          "tick": 104866,
+          "cpu": 2,
+          "stage": "write",
+          "value": 1,
+          "occurrence": 3
+        },
+        "observed_accumulator_delta": 1,
+        "accepted_arg_matches": true,
+        "reader": {
+          "t": 129105288,
+          "task": "19d82e4",
+          "pc": "861c06",
+          "address": "1653f3c",
+          "key": "tv",
+          "tick": 105208,
+          "cpu": 3,
+          "stage": "read",
+          "value": 1,
+          "occurrence": 74
+        },
+        "before": {
+          "t": 120117744,
+          "task": "19d82e4",
+          "pc": "861c06",
+          "address": "1653f3c",
+          "key": "tv",
+          "tick": 96221,
+          "cpu": 3,
+          "stage": "read",
+          "value": 0,
+          "occurrence": 64
+        },
+        "nearby_cam_ae_stores": [
+          {
+            "t": 129105289,
+            "task": "19d82e4",
+            "pc": "861c0c",
+            "address": "1f0abcc",
+            "key": "tv",
+            "tick": 105208,
+            "cpu": 3,
+            "stage": "delta",
+            "value": 1,
+            "occurrence": 74
+          },
+          {
+            "t": 129105290,
+            "task": "19d82e4",
+            "pc": "861c14",
+            "address": "1f0abd0",
+            "key": "tv",
+            "tick": 105208,
+            "cpu": 3,
+            "stage": "remember",
+            "value": 1,
+            "occurrence": 74
+          }
+        ]
+      },
+      "response": {
+        "start": 129105289,
+        "stop": null,
+        "before": {
+          "t": 116511802,
+          "store": 116511823,
+          "task": "19d82e4",
+          "raw": 6144,
+          "num": 1,
+          "den": 250
+        },
+        "converted": {
+          "t": 129112681,
+          "store": 129112701,
+          "task": "19d82e4",
+          "raw": 6229,
+          "num": 1,
+          "den": 320
+        },
+        "vd": {
+          "t": 129424025,
+          "task": "19d9b4c",
+          "num": 1,
+          "den": 320
+        },
+        "ap_seq": 20625,
+        "ap_done": 139855106,
+        "prior_settings": {
+          "tx": 81,
+          "gate": 139,
+          "gate_t": 128949949,
+          "shr": 1011,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2059,
+          "lines": 133,
+          "ns": 3879167,
+          "q16": 63915,
+          "wire_t": 128894053,
+          "exp_t": 128868924,
+          "gain_t": 128869006,
+          "agc": 3838,
+          "adc": 141,
+          "adc_t": 130703291,
+          "lux_q12": 4096,
+          "pan": 130
+        },
+        "next_settings": {
+          "tx": 83,
+          "gate": 141,
+          "gate_t": 130703274,
+          "shr": 1039,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2059,
+          "lines": 105,
+          "ns": 3062500,
+          "q16": 50459,
+          "wire_t": 130654603,
+          "exp_t": 130631441,
+          "gain_t": 130631523,
+          "agc": 3838,
+          "adc": 143,
+          "adc_t": 132473882,
+          "lux_q12": 4096,
+          "pan": 140
+        },
+        "same_light": true,
+        "exposure_direction_matches": true
+      },
+      "raw_tv_change": 85,
+      "direction_matches_dial": true
+    }
+  ],
+  "automatic": [
+    {
+      "previous": {
+        "frame": 85,
+        "host_us": 81393645,
+        "lux_q12": 4096,
+        "q16": 49138,
+        "pan": 0
+      },
+      "current": {
+        "frame": 87,
+        "host_us": 83143023,
+        "lux_q12": 12288,
+        "q16": 49138,
+        "pan": 0
+      },
+      "first_competing_input": null,
+      "pan_fixed": true,
+      "prior_histogram": {
+        "frame": 83,
+        "t": 80071397,
+        "count": 43392,
+        "moment": 702322,
+        "hash": "cc892f40"
+      },
+      "meter": {
+        "frame": 89,
+        "t": 85285427,
+        "hash": "f0253200",
+        "count": 43392,
+        "moment": 961212,
+        "read_start": 85286362,
+        "read_end": 85286411,
+        "write": {
+          "start": 85286421,
+          "end": 85286435,
+          "nonzero": 19,
+          "base": "18d25dc"
+        },
+        "driver": {
+          "start": 85890264,
+          "end": 85890278,
+          "nonzero": 19,
+          "base": "18d25dc"
+        },
+        "cam_ae_86955e": {
+          "start": 85905596,
+          "end": 85905638,
+          "nonzero": 19,
+          "base": "1f37b6c",
+          "possible_shifts": [
+            5,
+            6
+          ],
+          "hash32": "8f76b6df"
+        },
+        "normalized": {
+          "start": 85890498,
+          "end": 85890520,
+          "nonzero": 19,
+          "base": "172aa00"
+        },
+        "possible_shifts": [
+          5,
+          6
+        ],
+        "normalized_hash": "963325df",
+        "cam_ae_copy": {
+          "start": 85903331,
+          "end": 85903360,
+          "nonzero": 19,
+          "base": "172a734"
+        },
+        "cam_ae_845a4a": {
+          "start": 86773670,
+          "end": 86773670,
+          "nonzero": 1,
+          "base": "172a734"
+        }
+      },
+      "histogram_direction": true,
+      "response": {
+        "start": 86773670,
+        "stop": 97012842,
+        "before": {
+          "t": 85006489,
+          "store": 85006508,
+          "task": "19d82e4",
+          "raw": 6598,
+          "num": 1,
+          "den": 800
+        },
+        "converted": {
+          "t": 90295376,
+          "store": 90295396,
+          "task": "19d82e4",
+          "raw": 6618,
+          "num": 1,
+          "den": 1000
+        },
+        "vd": {
+          "t": 90643714,
+          "task": "19d9b4c",
+          "num": 1,
+          "den": 1000
+        },
+        "prior_settings": {
+          "tx": 37,
+          "gate": 95,
+          "gate_t": 90134441,
+          "shr": 1071,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2075,
+          "lines": 73,
+          "ns": 2129167,
+          "q16": 35359,
+          "wire_t": 90091637,
+          "exp_t": 90068721,
+          "gain_t": 90068803,
+          "agc": 3835,
+          "adc": 97,
+          "adc_t": 91919953,
+          "lux_q12": 12288,
+          "pan": 0
+        },
+        "next_settings": {
+          "tx": 39,
+          "gate": 97,
+          "gate_t": 91919936,
+          "shr": 1076,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2059,
+          "lines": 68,
+          "ns": 1983333,
+          "q16": 32678,
+          "wire_t": 91873797,
+          "exp_t": 91853296,
+          "gain_t": 91853379,
+          "agc": 3838,
+          "adc": 99,
+          "adc_t": 93641811,
+          "lux_q12": 12288,
+          "pan": 0
+        },
+        "same_light": true,
+        "exposure_direction_matches": true
+      },
+      "opposite_to_light": true,
+      "matching_ap_reports": []
+    },
+    {
+      "previous": {
+        "frame": 101,
+        "host_us": 95365003,
+        "lux_q12": 12288,
+        "q16": 30187,
+        "pan": 0
+      },
+      "current": {
+        "frame": 103,
+        "host_us": 97012842,
+        "lux_q12": 4096,
+        "q16": 29062,
+        "pan": 0
+      },
+      "first_competing_input": 115643250,
+      "pan_fixed": false,
+      "prior_histogram": {
+        "frame": 101,
+        "t": 95774144,
+        "count": 43392,
+        "moment": 855307,
+        "hash": "1e866420"
+      },
+      "meter": {
+        "frame": 107,
+        "t": 100554464,
+        "hash": "003a3160",
+        "count": 43392,
+        "moment": 537697,
+        "read_start": 100556063,
+        "read_end": 100556109,
+        "write": {
+          "start": 100556115,
+          "end": 100556130,
+          "nonzero": 22,
+          "base": "18d2724"
+        },
+        "driver": {
+          "start": 101129719,
+          "end": 101129735,
+          "nonzero": 22,
+          "base": "18d2724"
+        },
+        "cam_ae_86955e": {
+          "start": 101138714,
+          "end": 101138745,
+          "nonzero": 22,
+          "base": "1f37b6c",
+          "possible_shifts": [
+            5,
+            6
+          ],
+          "hash32": "34b29aff"
+        },
+        "gap": "no_unique_normalized_vector"
+      },
+      "histogram_direction": true,
+      "response": {
+        "start": 101138745,
+        "stop": 115643250,
+        "before": {
+          "t": 98697132,
+          "store": 98697150,
+          "task": "19d82e4",
+          "raw": 6250,
+          "num": 1,
+          "den": 320
+        },
+        "gap": "no_new_tv"
+      },
+      "gap": "no_unique_normalized_vector",
+      "matching_ap_reports": [
+        15390
+      ]
+    }
+  ],
+  "iso_av_commands": [],
+  "cam_ae": {
+    "counts": {
+      "tv_input_write": 340,
+      "tv_computed_write": 1216,
+      "vd_mirror_write": 406,
+      "converter_input": 405,
+      "paired_inputs": 405,
+      "matched_denominator": 405,
+      "vd_read": 405,
+      "vd_result": 404,
+      "direct_report": 6
+    }
+  },
+  "cp_sender_and_ap": [
+    {
+      "event": {
+        "seq": 12257,
+        "key": "tv",
+        "entered": 86779395,
+        "obj": "cdc5a0",
+        "post": 86779438,
+        "done": 86781339,
+        "same_call": {
+          "data_sp": "7f57b4cd70",
+          "done_sp": "7f57b4ce10",
+          "local_copy": "7f57b4cf20",
+          "data_t": 86780147
+        },
+        "numerator": 1,
+        "denominator": 800,
+        "matches": true
+      },
+      "wire": {
+        "t": 86776932,
+        "seq": 12257,
+        "op": "0x200e",
+        "packet": "06000e20000000000100200320030000",
+        "read": 86778618,
+        "ret": 86778828,
+        "rc": 0
+      },
+      "sender": {
+        "t": 86770980,
+        "key": "tv",
+        "task": "19d9af4",
+        "tick": 62874,
+        "prior": 81,
+        "frame": 93,
+        "delta": 12,
+        "gate_write": 86770989,
+        "gate_value": 93,
+        "first_write": 86771046,
+        "num": 1,
+        "den": 800,
+        "seq": 12257,
+        "matches": true
+      },
+      "ap_completed": true,
+      "sender_and_model": true
+    },
+    {
+      "event": {
+        "seq": 13112,
+        "key": "meter",
+        "entered": 92072913,
+        "obj": "cdc5a0",
+        "post": 92073096,
+        "done": 92073873,
+        "model_fields": [
+          32,
+          0,
+          0
+        ]
+      },
+      "wire": {
+        "t": 92065114,
+        "seq": 13112,
+        "op": "0x201d",
+        "packet": "06001d20000000000100000100d60000",
+        "read": 92071286,
+        "ret": 92072029,
+        "rc": 0
+      },
+      "sender": {
+        "t": 92064884,
+        "key": "meter",
+        "task": "19d9af4",
+        "tick": 68168,
+        "frame": 99,
+        "gate_write": 92064885,
+        "gate_value": 99,
+        "first_write": 92064944,
+        "b0": 1,
+        "b1": 0,
+        "b2": 0,
+        "b3": 1,
+        "b4": 0,
+        "b5": 214,
+        "seq": 13112,
+        "matches": true
+      },
+      "ap_completed": true,
+      "sender_and_model": true
+    },
+    {
+      "event": {
+        "seq": 13914,
+        "key": "tv",
+        "entered": 97169988,
+        "obj": "cdc5a0",
+        "post": 97170003,
+        "done": 97171173,
+        "same_call": {
+          "data_sp": "7f57b4cd70",
+          "done_sp": "7f57b4ce10",
+          "local_copy": "7f57b4cf20",
+          "data_t": 97170537
+        },
+        "numerator": 1,
+        "denominator": 1000,
+        "matches": true
+      },
+      "wire": {
+        "t": 97168329,
+        "seq": 13914,
+        "op": "0x200e",
+        "packet": "06000e20000000000100e803e8030000",
+        "read": 97169147,
+        "ret": 97169581,
+        "rc": 0
+      },
+      "sender": {
+        "t": 97156471,
+        "key": "tv",
+        "task": "19d9af4",
+        "tick": 73260,
+        "prior": 93,
+        "frame": 105,
+        "delta": 12,
+        "gate_write": 97156479,
+        "gate_value": 105,
+        "first_write": 97156481,
+        "num": 1,
+        "den": 1000,
+        "seq": 13914,
+        "matches": true
+      },
+      "ap_completed": true,
+      "sender_and_model": true
+    },
+    {
+      "event": {
+        "seq": 15390,
+        "key": "tv",
+        "entered": 107115071,
+        "obj": "cdc5a0",
+        "post": 107115083,
+        "done": 107116626,
+        "same_call": {
+          "data_sp": "7f57b4cd70",
+          "done_sp": "7f57b4ce10",
+          "local_copy": "7f57b4cf20",
+          "data_t": 107115780
+        },
+        "numerator": 1,
+        "denominator": 320,
+        "matches": true
+      },
+      "wire": {
+        "t": 107099789,
+        "seq": 15390,
+        "op": "0x200e",
+        "packet": "06000e20000000000100400140010000",
+        "read": 107114314,
+        "ret": 107114583,
+        "rc": 0
+      },
+      "sender": {
+        "t": 107099627,
+        "key": "tv",
+        "task": "19d9af4",
+        "tick": 83203,
+        "prior": 105,
+        "frame": 117,
+        "delta": 12,
+        "gate_write": 107099635,
+        "gate_value": 117,
+        "first_write": 107099638,
+        "num": 1,
+        "den": 320,
+        "seq": 15390,
+        "matches": true
+      },
+      "ap_completed": true,
+      "sender_and_model": true
+    },
+    {
+      "event": {
+        "seq": 17184,
+        "key": "tv",
+        "entered": 118342219,
+        "obj": "cdcdb0",
+        "post": 118342226,
+        "done": 118345942,
+        "same_call": {
+          "data_sp": "7f57b4cd70",
+          "done_sp": "7f57b4ce10",
+          "local_copy": "7f57b4cf20",
+          "data_t": 118345274
+        },
+        "numerator": 1,
+        "denominator": 250,
+        "matches": true
+      },
+      "wire": {
+        "t": 118340676,
+        "seq": 17184,
+        "op": "0x200e",
+        "packet": "06000e20000000000100fa00fa000000",
+        "read": 118341398,
+        "ret": 118341981,
+        "rc": 0
+      },
+      "sender": {
+        "t": 118331849,
+        "key": "tv",
+        "task": "19d9af4",
+        "tick": 94435,
+        "prior": 117,
+        "frame": 129,
+        "delta": 12,
+        "gate_write": 118331892,
+        "gate_value": 129,
+        "first_write": 118331915,
+        "num": 1,
+        "den": 250,
+        "seq": 17184,
+        "matches": true
+      },
+      "ap_completed": true,
+      "sender_and_model": true
+    },
+    {
+      "event": {
+        "seq": 17449,
+        "key": "meter",
+        "entered": 120125911,
+        "obj": "cdcdb0",
+        "post": 120125922,
+        "done": 120133576,
+        "model_fields": [
+          33,
+          0,
+          0
+        ]
+      },
+      "wire": {
+        "t": 120113072,
+        "seq": 17449,
+        "op": "0x201d",
+        "packet": "06001d20000000000101010100d80000",
+        "read": 120125261,
+        "ret": 120125562,
+        "rc": 0
+      },
+      "sender": {
+        "t": 120112894,
+        "key": "meter",
+        "task": "19d9af4",
+        "tick": 96216,
+        "frame": 131,
+        "gate_write": 120112895,
+        "gate_value": 131,
+        "first_write": 120112897,
+        "b0": 1,
+        "b1": 1,
+        "b2": 1,
+        "b3": 1,
+        "b4": 0,
+        "b5": 216,
+        "seq": 17449,
+        "matches": true
+      },
+      "ap_completed": true,
+      "sender_and_model": true
+    },
+    {
+      "event": {
+        "seq": 20625,
+        "key": "tv",
+        "entered": 139852425,
+        "obj": "cdcdb0",
+        "post": 139852436,
+        "done": 139855106,
+        "same_call": {
+          "data_sp": "7f57b4cd70",
+          "done_sp": "7f57b4ce10",
+          "local_copy": "7f57b4cf20",
+          "data_t": 139853271
+        },
+        "numerator": 1,
+        "denominator": 320,
+        "matches": true
+      },
+      "wire": {
+        "t": 139840895,
+        "seq": 20625,
+        "op": "0x200e",
+        "packet": "06000e20000000000100400140010000",
+        "read": 139851397,
+        "ret": 139851965,
+        "rc": 0
+      },
+      "sender": {
+        "t": 139840652,
+        "key": "tv",
+        "task": "19d9af4",
+        "tick": 115944,
+        "prior": 141,
+        "frame": 153,
+        "delta": 12,
+        "gate_write": 139840690,
+        "gate_value": 153,
+        "first_write": 139840714,
+        "num": 1,
+        "den": 320,
+        "seq": 20625,
+        "matches": true
+      },
+      "ap_completed": true,
+      "sender_and_model": true
+    },
+    {
+      "event": {
+        "seq": 23913,
+        "key": "meter",
+        "entered": 148340748,
+        "obj": "cdcdb0",
+        "post": 148340764,
+        "done": 148341284,
+        "model_fields": [
+          32,
+          0,
+          0
+        ]
+      },
+      "wire": {
+        "t": 148324263,
+        "seq": 23913,
+        "op": "0x201d",
+        "packet": "06001d20000000000100000100d80000",
+        "read": 148340048,
+        "ret": 148340268,
+        "rc": 0
+      },
+      "sender": {
+        "t": 148316210,
+        "key": "meter",
+        "task": "19d9af4",
+        "tick": 124419,
+        "frame": 163,
+        "gate_write": 148316211,
+        "gate_value": 163,
+        "first_write": 148316213,
+        "b0": 1,
+        "b1": 0,
+        "b2": 0,
+        "b3": 1,
+        "b4": 0,
+        "b5": 216,
+        "seq": 23913,
+        "matches": true
+      },
+      "ap_completed": true,
+      "sender_and_model": true
+    }
+  ],
+  "report_counts": {
+    "tv_tested": 746,
+    "tv_gate_write": 63,
+    "tv_first_write": 6,
+    "meter_tested": 746,
+    "meter_gate_write": 24,
+    "meter_first_write": 4,
+    "iso_tested": 746,
+    "iso_gate_write": 63,
+    "iso_first_write": 1,
+    "tv_matches": 5,
+    "meter_matches": 3,
+    "tv_done": 5,
+    "meter_done": 3
+  },
+  "unmatched": [],
+  "meter_counts": {
+    "positive_vector_to_845a4a": 8,
+    "no_unique_normalized_vector": 34,
+    "no_complete_40_bin_read": 86
+  },
+  "exact_histogram_reads": 42,
+  "normalized_32bin_cam_ae_copies": 16,
+  "all_meter_samples": 128,
+  "sensor": {
+    "counts": {
+      "transfers": 766,
+      "truncated_log_lines": 0,
+      "main_segments": 756,
+      "v_equals_2c6": 383,
+      "predicted_slots": 383,
+      "exp_calls": 383,
+      "gain_calls": 382,
+      "exp_shadow_packer_wire": 383,
+      "gain_shadow_wire": 382,
+      "mode_default_16": 373
+    },
+    "active_setup": [
+      {
+        "cpu": 2,
+        "task": "19d9994",
+        "t": 28162169,
+        "descriptor": "24d506c",
+        "source_v": 2288,
+        "scale": 1,
+        "raw": 1,
+        "flag": 0,
+        "divisor": 2,
+        "computed": 1144,
+        "fields": {
+          "b0": 5568,
+          "b4": 3734,
+          "b8": 0,
+          "bc": 11200,
+          "c2": 1,
+          "c6": 1144,
+          "c8": 1144,
+          "d0": 4270934,
+          "d9": 2,
+          "e4": 1
+        },
+        "matches": true
+      }
+    ],
+    "pending": [],
+    "total_gates": 382,
+    "adc_by_status": {
+      "verified": 381,
+      "no_unique_active_adc": 1
+    },
+    "unique_responses": 27
+  },
+  "limits": [
+    "Only this run. Elapsed and exchange span do not prove four-core continuity.",
+    "Source log timestamps are host monotonic microseconds. Sensor ns and q16 are virtual.",
+    "Correlated subsequent settings do not imply a transported frame identifier.",
+    "Meter vector checks require each nonzero bin and record candidate input shifts.",
+    "Sampled-out trace values, menu visuals, lens control, physical calibration and ISO UI need separate evidence.",
+    "No full-version pass is inferred by this tool."
+  ]
+}

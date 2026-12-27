@@ -1,0 +1,67 @@
+{
+  "target": "L4",
+  "stage": 1,
+  "passed": false,
+  "stop": "12/12 groups; first data abort in USER_TSK_INIT2",
+  "stage_2_3_4": "not started",
+  "evidence": "12-compare-clock",
+  "cp_only": true,
+  "ap": false,
+  "live_exchange": false,
+  "exposure_executor": false,
+  "service_emulator": false,
+  "host_seconds": 14.65707,
+  "required_seconds": 600,
+  "scheduled_task_entries": 32,
+  "unobserved": 245,
+  "dispatch_resume_slots": 922,
+  "returns": 13,
+  "entered": 14,
+  "irq_counts": [
+    321,
+    42,
+    58,
+    22
+  ],
+  "pick_slot_reads_per_core": [
+    771,
+    84,
+    139,
+    48
+  ],
+  "abort": {
+    "cpu": 0,
+    "pc": "0xbadf36",
+    "vector": "0x128190",
+    "dfar": "0xf1388258",
+    "probe_ms": 14829
+  },
+  "dmm_config_bytes": 43608,
+  "dmm_index": "0x024b21c8",
+  "v8_compatibility_only": {
+    "up": {
+      "n": 7,
+      "min": 0.156,
+      "max": 2.031,
+      "p95_nearest_rank": 2.031
+    },
+    "left_right": {
+      "n": 9,
+      "min": 0.516,
+      "max": 0.765,
+      "p95_nearest_rank": 0.765
+    },
+    "all": {
+      "n": 16,
+      "min": 0.156,
+      "max": 2.031,
+      "p95_nearest_rank": 2.031
+    },
+    "blanks": 0,
+    "requests": 47,
+    "cache_hits": 44,
+    "lease_peak": 4,
+    "dmm_failures": 0,
+    "declined": 0
+  }
+}

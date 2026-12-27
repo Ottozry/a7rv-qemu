@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="585" viewBox="0 0 1160 585" role="img" aria-labelledby="title desc">
+<title id="title">固定标板，改变照度，再看积分行</title><desc id="desc">第87号和103号读出发生照度阶跃，93号和109号出现积分行与响应系数同时反向补偿。</desc>
+<rect width="1160" height="585" rx="22" fill="#101c28"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="40" y="52" fill="#f4f7fa" font-size="30" text-anchor="start" font-weight="700">固定标板，改变照度，再看积分行</text>
+<text x="1118" y="50" fill="#56e2c0" font-size="17" text-anchor="end" font-weight="600">ILCE-7RM5   /   4.00     +     166</text>
+<path d="M40 77H1120" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="43" y="115" fill="#ffc168" font-size="18" text-anchor="start" font-weight="400">相对照度</text>
+<text x="26" y="225" fill="#56e2c0" font-size="18" text-anchor="start" font-weight="400">积分行</text>
+<text x="1104" y="112" fill="#bed0df" font-size="18" text-anchor="end" font-weight="400">横轴为 ADC 读出编号</text>
+<path d="M133 452H1083" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="105" y="458" fill="#bed0df" font-size="17" text-anchor="end" font-weight="400">50</text>
+<path d="M133 410H1083" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="105" y="416" fill="#bed0df" font-size="17" text-anchor="end" font-weight="400">60</text>
+<path d="M133 368H1083" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="105" y="374" fill="#bed0df" font-size="17" text-anchor="end" font-weight="400">70</text>
+<path d="M133 326H1083" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="105" y="332" fill="#bed0df" font-size="17" text-anchor="end" font-weight="400">80</text>
+<path d="M133 284H1083" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="105" y="290" fill="#bed0df" font-size="17" text-anchor="end" font-weight="400">90</text>
+<path d="M133 242H1083" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="105" y="248" fill="#bed0df" font-size="17" text-anchor="end" font-weight="400">100</text>
+<text x="105" y="210" fill="#ffc168" font-size="18" text-anchor="end" font-weight="500">1×</text>
+<text x="105" y="144" fill="#ffc168" font-size="18" text-anchor="end" font-weight="500">3×</text>
+<path d="M283 131V470" stroke="#ffc168" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M683 131V470" stroke="#ffc168" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M433 131V470" stroke="#56e2c0" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M833 131V470" stroke="#56e2c0" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<path d="M133 204H133V204H183V204H233V204H283V138H333V138H383V138H433V138H483V138H533V138H583V138H633V138H683V204H733V204H783V204H833V204H883V204H933V204H983V204H1033V204H1083V204" stroke="#ffc168" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M133 229.39999999999998 L183 233.6 L233 233.6 L283 233.6 L333 233.6 L383 233.6 L433 296.6 L483 334.4 L533 355.4 L583 376.4 L633 397.4 L683 410 L733 422.6 L783 435.2 L833 422.6 L883 410 L933 397.4 L983 389 L1033 376.4 L1083 372.2" stroke="#56e2c0" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="133" cy="229.39999999999998" r="4" fill="#56e2c0"/>
+<text x="133" y="493" fill="#bed0df" font-size="18" text-anchor="middle" font-weight="600">81</text>
+<circle cx="183" cy="233.6" r="4" fill="#56e2c0"/>
+<circle cx="233" cy="233.6" r="4" fill="#56e2c0"/>
+<circle cx="283" cy="233.6" r="7" fill="#56e2c0"/>
+<text x="283" y="493" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="600">87</text>
+<circle cx="333" cy="233.6" r="4" fill="#56e2c0"/>
+<circle cx="383" cy="233.6" r="4" fill="#56e2c0"/>
+<circle cx="433" cy="296.6" r="7" fill="#56e2c0"/>
+<text x="433" y="493" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="600">93</text>
+<circle cx="483" cy="334.4" r="4" fill="#56e2c0"/>
+<circle cx="533" cy="355.4" r="4" fill="#56e2c0"/>
+<circle cx="583" cy="376.4" r="4" fill="#56e2c0"/>
+<circle cx="633" cy="397.4" r="4" fill="#56e2c0"/>
+<circle cx="683" cy="410" r="7" fill="#56e2c0"/>
+<text x="683" y="493" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="600">103</text>
+<circle cx="733" cy="422.6" r="4" fill="#56e2c0"/>
+<circle cx="783" cy="435.2" r="4" fill="#56e2c0"/>
+<circle cx="833" cy="422.6" r="7" fill="#56e2c0"/>
+<text x="833" y="493" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="600">109</text>
+<circle cx="883" cy="410" r="4" fill="#56e2c0"/>
+<circle cx="933" cy="397.4" r="4" fill="#56e2c0"/>
+<circle cx="983" cy="389" r="4" fill="#56e2c0"/>
+<text x="983" y="493" fill="#bed0df" font-size="18" text-anchor="middle" font-weight="600">115</text>
+<circle cx="1033" cy="376.4" r="4" fill="#56e2c0"/>
+<circle cx="1083" cy="372.2" r="4" fill="#56e2c0"/>
+<text x="1083" y="493" fill="#bed0df" font-size="18" text-anchor="middle" font-weight="600">119</text>
+<text x="283" y="116" fill="#ffc168" font-size="18" text-anchor="middle" font-weight="700">升至 3×</text>
+<text x="683" y="116" fill="#ffc168" font-size="18" text-anchor="middle" font-weight="700">回到 1×</text>
+<text x="451" y="289.6" fill="#56e2c0" font-size="19" text-anchor="start" font-weight="600">102 → 87 行</text>
+<text x="855" y="475" fill="#56e2c0" font-size="19" text-anchor="start" font-weight="600">54 → 57 行</text>
+<text x="40" y="547" fill="#bed0df" font-size="18" text-anchor="start" font-weight="400">两次改变照度时，后续两笔设置已经排队。第 93 和 109 号读出首次出现积分行和响应系数同时反向补偿。</text>
+</g></svg>

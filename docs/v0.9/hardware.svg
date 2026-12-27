@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1132" viewBox="0 0 1160 1132" role="img" aria-labelledby="title desc">
+<title id="title">原厂固件怎样驱动虚拟硬件</title><desc id="desc">第 166 组实测。CP 先行上电，双板借助 GPIO 通知和 PCIe 数据窗口交换消息。拨轮经 FG0，菜单走 SIO5。取景由双路写入、VPH 读取、DSI 扫描完成。</desc>
+<rect width="1160" height="1132" rx="22" fill="#101c28"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="40" y="52" fill="#f4f7fa" font-size="30" text-anchor="start" font-weight="700">原厂固件怎样驱动虚拟硬件</text>
+<text x="1118" y="50" fill="#56e2c0" font-size="17" text-anchor="end" font-weight="600">ILCE-7RM5   /   4.00     +     166</text>
+<path d="M40 77H1120" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="42" y="120" fill="#56e2c0" font-size="20" text-anchor="start" font-weight="700">01</text>
+<text x="91" y="120" fill="#f4f7fa" font-size="24" text-anchor="start" font-weight="700">上电顺序</text>
+<text x="1115" y="120" fill="#bed0df" font-size="17" text-anchor="end" font-weight="400">原厂 CP 的输出触发 AP 虚拟板启动</text>
+<rect x="44" y="145" width="275" height="88" rx="14" fill="#1a2d3c" stroke="#56e2c0" />
+<text x="181.5" y="180" fill="#56e2c0" font-size="21" text-anchor="middle" font-weight="700">CP 先运行</text>
+<text x="181.5" y="211" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">四核 RTOS 开始初始化</text>
+<rect x="443" y="145" width="274" height="88" rx="14" fill="#1a2d3c" stroke="#ffc168" />
+<text x="580" y="180" fill="#ffc168" font-size="21" text-anchor="middle" font-weight="700">CP18.3 置高</text>
+<text x="580" y="211" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">记录到输出使能和高电平</text>
+<rect x="841" y="145" width="275" height="88" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="978.5" y="180" fill="#8fbaff" font-size="21" text-anchor="middle" font-weight="700">启动 AP 实例</text>
+<text x="978.5" y="211" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">Linux 与 AppFw 随后运行</text>
+<path d="M320 189H439" stroke="#56e2c0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(439 189) rotate(0)" fill="#56e2c0"/>
+<path d="M718 189H837" stroke="#ffc168" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(837 189) rotate(0)" fill="#ffc168"/>
+<path d="M42 263H1117" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="42" y="306" fill="#56e2c0" font-size="20" text-anchor="start" font-weight="700">02</text>
+<text x="91" y="306" fill="#f4f7fa" font-size="24" text-anchor="start" font-weight="700">一笔请求有两条通道</text>
+<text x="1115" y="306" fill="#bed0df" font-size="17" text-anchor="end" font-weight="400">命令 4 首笔往返 · 左右为通信的两个端点</text>
+<rect x="44" y="335" width="247" height="186" rx="14" fill="#1a2d3c" stroke="#56e2c0" />
+<rect x="869" y="335" width="247" height="186" rx="14" fill="#1a2d3c" stroke="#56e2c0" />
+<text x="167" y="377" fill="#56e2c0" font-size="22" text-anchor="middle" font-weight="700">AP 主处理器</text>
+<text x="167" y="423" fill="#f4f7fa" font-size="20" text-anchor="middle" font-weight="500">AppFw 等待回复</text>
+<text x="167" y="469" fill="#bed0df" font-size="18" text-anchor="middle" font-weight="500">接收并释放消息</text>
+<text x="992" y="377" fill="#56e2c0" font-size="22" text-anchor="middle" font-weight="700">CP 协处理器</text>
+<text x="992" y="423" fill="#f4f7fa" font-size="20" text-anchor="middle" font-weight="500">任务 108 处理请求</text>
+<text x="992" y="469" fill="#bed0df" font-size="18" text-anchor="middle" font-weight="500">另取缓冲区回复</text>
+<text x="580" y="343" fill="#ffc168" font-size="19" text-anchor="middle" font-weight="600">通知请求  ·  AP18.9 → CP17.2  ·  上升沿</text>
+<path d="M296 359H864" stroke="#ffc168" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(864 359) rotate(0)" fill="#ffc168"/>
+<text x="580" y="409" fill="#8fbaff" font-size="20" text-anchor="middle" font-weight="700">PCIe / DMA  ·  请求与回复数据</text>
+<path d="M297 428H863" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(863 428) rotate(0)" fill="#8fbaff"/>
+<path d="M863 439H297" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(297 439) rotate(180)" fill="#8fbaff"/>
+<text x="580" y="486" fill="#ffc168" font-size="19" text-anchor="middle" font-weight="600">通知回复  ·  CP18.3 → AP17.4  ·  下降沿</text>
+<path d="M863 503H296" stroke="#ffc168" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(296 503) rotate(180)" fill="#ffc168"/>
+<path d="M42 552H1117" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="42" y="593" fill="#56e2c0" font-size="20" text-anchor="start" font-weight="700">03</text>
+<text x="91" y="593" fill="#f4f7fa" font-size="24" text-anchor="start" font-weight="700">同一机身，不同输入接口</text>
+<text x="1115" y="593" fill="#bed0df" font-size="17" text-anchor="end" font-weight="400">两条输入都由原厂任务解释</text>
+<rect x="44" y="618" width="258" height="88" rx="14" fill="#1a2d3c" stroke="#ffc168" />
+<text x="173" y="653" fill="#ffc168" font-size="21" text-anchor="middle" font-weight="700">MENU 触点</text>
+<text x="173" y="684" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">FRONT 前面板</text>
+<rect x="449" y="618" width="262" height="88" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="580" y="653" fill="#8fbaff" font-size="21" text-anchor="middle" font-weight="700">SIO5 串行交换</text>
+<text x="580" y="684" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">每轮两个 128 B 半帧</text>
+<rect x="858" y="618" width="258" height="88" rx="14" fill="#1a2d3c" stroke="#56e2c0" />
+<text x="987" y="653" fill="#56e2c0" font-size="21" text-anchor="middle" font-weight="700">菜单处理</text>
+<text x="987" y="684" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">原厂切页、遮挡和返回</text>
+<rect x="44" y="727" width="258" height="88" rx="14" fill="#1a2d3c" stroke="#ffc168" />
+<text x="173" y="762" fill="#ffc168" font-size="21" text-anchor="middle" font-weight="700">后左拨轮</text>
+<text x="173" y="793" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">正向一格</text>
+<rect x="449" y="727" width="262" height="88" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="580" y="762" fill="#8fbaff" font-size="21" text-anchor="middle" font-weight="700">FG0 计数采样</text>
+<text x="580" y="793" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">计数增量 +1</text>
+<rect x="858" y="727" width="258" height="88" rx="14" fill="#1a2d3c" stroke="#56e2c0" />
+<text x="987" y="762" fill="#56e2c0" font-size="21" text-anchor="middle" font-weight="700">M 档快门</text>
+<text x="987" y="793" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">AP 发出 401c (+1)</text>
+<path d="M303 662H445" stroke="#ffc168" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(445 662) rotate(0)" fill="#ffc168"/>
+<path d="M712 662H854" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(854 662) rotate(0)" fill="#8fbaff"/>
+<path d="M303 771H445" stroke="#ffc168" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(445 771) rotate(0)" fill="#ffc168"/>
+<path d="M712 771H854" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(854 771) rotate(0)" fill="#8fbaff"/>
+<path d="M42 841H1117" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="42" y="884" fill="#56e2c0" font-size="20" text-anchor="start" font-weight="700">04</text>
+<text x="91" y="884" fill="#f4f7fa" font-size="24" text-anchor="start" font-weight="700">点亮面板之后，还要有图像</text>
+<text x="1115" y="884" fill="#bed0df" font-size="17" text-anchor="end" font-weight="400">下图追踪取景像素，菜单由独立图层覆盖</text>
+<rect x="44" y="909" width="215" height="88" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="151.5" y="944" fill="#8fbaff" font-size="21" text-anchor="middle" font-weight="700">感光面读出</text>
+<text x="151.5" y="975" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">受积分与增益控制</text>
+<rect x="332" y="909" width="215" height="88" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="439.5" y="944" fill="#8fbaff" font-size="21" text-anchor="middle" font-weight="700">双路 DSTLV</text>
+<text x="439.5" y="975" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">每行 800 + 768 B</text>
+<rect x="620" y="909" width="215" height="88" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="727.5" y="944" fill="#8fbaff" font-size="21" text-anchor="middle" font-weight="700">VPH 读取 R4</text>
+<text x="727.5" y="975" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">按缓冲槽和时序读取</text>
+<rect x="908" y="909" width="208" height="88" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="1012" y="944" fill="#8fbaff" font-size="21" text-anchor="middle" font-weight="700">DSI 面板</text>
+<text x="1012" y="975" fill="#f4f7fa" font-size="17" text-anchor="middle" font-weight="500">1024 × 682 RGB</text>
+<path d="M260 953H328" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(328 953) rotate(0)" fill="#8fbaff"/>
+<path d="M548 953H616" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(616 953) rotate(0)" fill="#8fbaff"/>
+<path d="M836 953H904" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(904 953) rotate(0)" fill="#8fbaff"/>
+<text x="580" y="1036" fill="#bed0df" font-size="19" text-anchor="middle" font-weight="500">面板控制指令    0x28 关显示   →   0x10 进入睡眠   →   0x11 退出睡眠   →   0x29 开显示</text>
+<circle cx="50" cy="1088" r="6" fill="#56e2c0"/>
+<text x="67" y="1095" fill="#bed0df" font-size="18" text-anchor="start" font-weight="400">原厂软件行为</text>
+<circle cx="275" cy="1088" r="6" fill="#ffc168"/>
+<text x="292" y="1095" fill="#bed0df" font-size="18" text-anchor="start" font-weight="400">信号与输入</text>
+<circle cx="460" cy="1088" r="6" fill="#8fbaff"/>
+<text x="477" y="1095" fill="#bed0df" font-size="18" text-anchor="start" font-weight="400">虚拟设备及接口</text>
+<text x="1116" y="1095" fill="#bed0df" font-size="17" text-anchor="end" font-weight="500">引脚按虚拟板编号，未经实物布线核验</text>
+</g></svg>

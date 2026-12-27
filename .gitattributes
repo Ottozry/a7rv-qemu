@@ -13,3 +13,9 @@
 
 *.JPG binary
 R5_lab/phase4/peer/v6/imager-state.h -text
+
+# Preserve the verified bytes of the frozen board sources.
+/R5_lab/phase4/peer/v9/** -text
+/R5_lab/phase4/peer/v9b/** -text
+/R5_lab/phase4/peer/v9c/** -text
+/R5_lab/phase4/peer/proof/v9c/** -text

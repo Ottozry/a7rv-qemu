@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="666" viewBox="0 0 1160 666" role="img" aria-labelledby="title desc">
+<title id="title">同一次冷启动里的两条回路</title><desc id="desc">AP 和 CP 双向通信。数据从光场经模拟感光面驱动取景和测光，原厂决策改变后续曝光。</desc>
+<rect width="1160" height="666" rx="22" fill="#101c28"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="40" y="52" fill="#f4f7fa" font-size="30" text-anchor="start" font-weight="700">同一次冷启动里的两条回路</text>
+<text x="1118" y="50" fill="#56e2c0" font-size="17" text-anchor="end" font-weight="600">ILCE-7RM5   /   4.00     +     166</text>
+<path d="M40 77H1120" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="42" y="113" width="271" height="101" rx="14" fill="#1a2d3c" stroke="#ffc168" />
+<text x="177.5" y="153" fill="#ffc168" font-size="23" text-anchor="middle" font-weight="700">按键与后左拨轮</text>
+<text x="177.5" y="189" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="400">虚拟触点和计数器</text>
+<rect x="414" y="113" width="306" height="101" rx="14" fill="#1a2d3c" stroke="#56e2c0" />
+<text x="567" y="153" fill="#56e2c0" font-size="23" text-anchor="middle" font-weight="700">CP  ·  四核实时系统</text>
+<text x="567" y="189" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="400">原厂任务调度与曝光计算</text>
+<rect x="827" y="113" width="290" height="101" rx="14" fill="#1a2d3c" stroke="#56e2c0" />
+<text x="972" y="153" fill="#56e2c0" font-size="23" text-anchor="middle" font-weight="700">AP  ·  Linux / AppFw</text>
+<text x="972" y="189" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="400">模式、菜单和事件处理</text>
+<path d="M313 163H410" stroke="#ffc168" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(410 163) rotate(0)" fill="#ffc168"/>
+<path d="M720 149H823" stroke="#56e2c0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(823 149) rotate(0)" fill="#56e2c0"/>
+<path d="M827 180H724" stroke="#56e2c0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(724 180) rotate(180)" fill="#56e2c0"/>
+<text x="773" y="128" fill="#bed0df" font-size="17" text-anchor="middle" font-weight="400">通知</text>
+<text x="773" y="207" fill="#bed0df" font-size="17" text-anchor="middle" font-weight="400">请求</text>
+<rect x="42" y="311" width="271" height="101" rx="14" fill="#1a2d3c" stroke="#ffc168" />
+<text x="177.5" y="351" fill="#ffc168" font-size="23" text-anchor="middle" font-weight="700">灰度光场</text>
+<text x="177.5" y="387" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="400">照度阶跃或标板平移</text>
+<rect x="414" y="311" width="306" height="101" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="567" y="351" fill="#8fbaff" font-size="23" text-anchor="middle" font-weight="700">虚拟感光面</text>
+<text x="567" y="387" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="400">积分、增益与 ADC 读出</text>
+<rect x="42" y="491" width="271" height="101" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="177.5" y="531" fill="#8fbaff" font-size="23" text-anchor="middle" font-weight="700">IDT  ·  11 × 9 网格</text>
+<text x="177.5" y="567" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="400">按请求提交已完成的统计</text>
+<rect x="414" y="491" width="306" height="101" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="567" y="531" fill="#8fbaff" font-size="23" text-anchor="middle" font-weight="700">两路 DMA 写入</text>
+<text x="567" y="567" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="400">左 800 B  +  右 768 B / 行</text>
+<rect x="827" y="491" width="290" height="101" rx="14" fill="#1a2d3c" stroke="#8fbaff" />
+<text x="972" y="531" fill="#8fbaff" font-size="23" text-anchor="middle" font-weight="700">DSI 面板扫描</text>
+<text x="972" y="567" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="400">1024 × 682  ·  RGB888</text>
+<rect x="827" y="311" width="290" height="101" rx="14" fill="#1a2d3c" stroke="#56e2c0" />
+<text x="972" y="351" fill="#56e2c0" font-size="23" text-anchor="middle" font-weight="700">原厂界面绘制</text>
+<text x="972" y="387" fill="#f4f7fa" font-size="18" text-anchor="middle" font-weight="400">菜单、快门字形与提示</text>
+<path d="M313 361H410" stroke="#ffc168" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(410 361) rotate(0)" fill="#ffc168"/>
+<path d="M567 214V307" stroke="#56e2c0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(567 307) rotate(90)" fill="#56e2c0"/>
+<text x="582" y="269" fill="#56e2c0" font-size="18" text-anchor="start" font-weight="400">曝光寄存器</text>
+<path d="M972 214V307" stroke="#56e2c0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(972 307) rotate(90)" fill="#56e2c0"/>
+<path d="M680 214V239H773V360H823" stroke="#56e2c0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(823 360) rotate(0)" fill="#56e2c0"/>
+<path d="M972 412V487" stroke="#56e2c0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(972 487) rotate(90)" fill="#56e2c0"/>
+<text x="990" y="457" fill="#56e2c0" font-size="18" text-anchor="start" font-weight="400">界面层</text>
+<path d="M567 412V487" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(567 487) rotate(90)" fill="#8fbaff"/>
+<path d="M485 412V451H177V487" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(177 487) rotate(90)" fill="#8fbaff"/>
+<text x="186" y="441" fill="#8fbaff" font-size="18" text-anchor="start" font-weight="400">测光统计</text>
+<path d="M313 541H359V196H410" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(410 196) rotate(0)" fill="#8fbaff"/>
+<text x="370" y="270" fill="#8fbaff" font-size="17" text-anchor="start" font-weight="400">读回</text>
+<path d="M720 541H823" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(823 541) rotate(0)" fill="#8fbaff"/>
+<text x="775" y="527" fill="#8fbaff" font-size="18" text-anchor="middle" font-weight="400">取景层</text>
+<rect x="349" y="442" width="20" height="18" rx="0" fill="#101c28" stroke="#101c28" />
+<path d="M359 438V466" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="48" cy="629" r="5" fill="#ffc168"/>
+<text x="63" y="636" fill="#bed0df" font-size="18" text-anchor="start" font-weight="400">实验输入</text>
+<circle cx="284" cy="629" r="5" fill="#56e2c0"/>
+<text x="299" y="636" fill="#bed0df" font-size="18" text-anchor="start" font-weight="400">原厂代码</text>
+<circle cx="541" cy="629" r="5" fill="#8fbaff"/>
+<text x="556" y="636" fill="#bed0df" font-size="18" text-anchor="start" font-weight="400">虚拟设备</text>
+<circle cx="799" cy="629" r="5" fill="#bed0df"/>
+<text x="814" y="636" fill="#bed0df" font-size="18" text-anchor="start" font-weight="400">示意图 · 省略部分总线与中断</text>
+<path d="M359 353V369" stroke="#101c28" stroke-width="10"/><path d="M359 350V374" stroke="#8fbaff" stroke-width="3"/></g></svg>

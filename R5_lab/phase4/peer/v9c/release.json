@@ -1,0 +1,30 @@
+{
+  "ap_private_image": "5e4be793194b844faa399349187d2870fab7a2f3817c43a8396c070162253ae1",
+  "panel_sha256": "2765843a1d1d9ff3a1cdefe2a0f5f5e45990583369f7cf887bd7690236493371",
+  "result_sha256": "a43cb62f324c96ec84a1ed0407a25d1bca11319140ae4014bcf9360e63d7af8a",
+  "run": "166-stock-tour",
+  "runtime": {
+    "build/dualboard.board/insmod_drv2": "460f178866f839e921f2cd16919fc5f3e48c27a36c15aa7793824129b2db13c6",
+    "build/dualboard.board/setup_console": "8468630b143589a438408876ea77820d8987c0715096b8c0bad3b95cbceb16c7",
+    "build/dualboard.cpio": "79ce9057b15fe3b8f53429050f8917279d5c34b6457a29fa25bcd6f210ea4656",
+    "liro.py": "ddcb61fdb54a5dbd466f6b44dacddacaacf8a44dccf07c89bb3a99b25c8d03c5",
+    "out/ap-watch9dual.so": "23561544dc0a31289694b4732d76d8bbb41c23576311986f909ab7766db9b23b",
+    "out/cp-watch9dual.so": "de2b935beed89b8350b6e3f87c8c4aa3d89d583d94e275b347799ca72cf31452",
+    "out/qemu-r5-ap9dual": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+    "out/qemu-r5-cp9dual": "a30bfaf7044fdfcdb61987c8d6778de223b493481cc8103fd7090fdc9c6c20c9",
+    "runs/joined/guest.dtb": "f90dd58ba47da65bd8ef882212c20e64d772a8ff3efb97ebab182ef38e0a1246",
+    "runs/joined/guest.json": "70cb63ef8050ca9e35aa0483b8157a2e7b742387a269b348665c8e22b56574f6",
+    "v7/boot.py": "d159e54441067ed2454fc472dcb34f28dbe873bdc72b519b5776360e9efedbd7",
+    "v9/factory9.py": "46d1539b1a48c4cda6ad879ad463968961721d3586408a8a2340209f32f399eb",
+    "v9c/display/panel_window.py": "c2d135e5cf4047e42f333af97632ec59d4948bf384a4e6391dcea129e82d8c02",
+    "v9c/pair/boot.py": "9bff9dc834cc664b058f851b64efb51d5ae16f870a9b426a1f36e1e130bff958",
+    "v9c/pair/desk.py": "ce758d68c3428d79cf815c12a366692a896dd4a07a12230700dfc8da296b518a",
+    "v9c/pair/interactive.py": "b56bab9ee39a225c02aefd9fbc6cc0cc65b23ebb38bb0bef2bcf11eaf39acf98",
+    "v9c/pair/sample.sh": "31e1856b092664f15b06c698857a8ddaa23f95cea455ca0b59c46d9b8b92bf40",
+    "v9c/pair/seed/virtual.cnf": "a13c7418f4f6bf0f1383144474acc11d496fc6d12ae3b73a46d0e8e517c7c63e",
+    "v9c/pair/trials.py": "54b8f22e9051c08562f78a2dd5eedbfe4b7be17732461134f5f49ca21fe1569f",
+    "v9c/ram.py": "72ad38bfa9aef60f0e70b5dafb5b8fceb57275c81f416cadbbcbaca399bb5cb5"
+  },
+  "samples": 219,
+  "target": "0043d2bd139499e81489dd18b1bdd90cb54d52c76b62e500dc33650f7c42cd6a"
+}

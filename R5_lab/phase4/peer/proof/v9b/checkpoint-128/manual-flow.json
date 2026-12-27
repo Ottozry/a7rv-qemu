@@ -1,0 +1,797 @@
+{
+  "122-zpd-mode": {
+    "physical": [
+      "R5CP9 DIAL adc16=519 adc17=1023 host_us=25741832 time=2294887757",
+      "R5CP9 DIAL contact=5 host_us=63355013 time=6261608195",
+      "R5CP9 DIAL adc16=1023 adc17=519 host_us=63359487 time=6262129721",
+      "R5CP9 ENC unit=5 delta=2 count=2 time=6426816293",
+      "R5CP9 ENC unit=5 delta=1 count=3 time=6427931575",
+      "R5CP9 ENC unit=5 delta=1 count=4 time=6430418825",
+      "R5CP9 ENC unit=4 delta=1 count=1 time=6581630597",
+      "R5CP9 ENC unit=5 delta=-1 count=3 time=6844512819",
+      "R5CP9 ENC unit=5 delta=-3 count=0 time=6852652129"
+    ],
+    "actions": [
+      [
+        63334405,
+        "5"
+      ],
+      [
+        64969424,
+        ">"
+      ],
+      [
+        66610806,
+        "+"
+      ],
+      [
+        69748357,
+        "<"
+      ]
+    ],
+    "original_events": [
+      {
+        "us": 63421544,
+        "site": "input",
+        "control": "mode",
+        "code": "71ca",
+        "value": "5",
+        "previous": "1"
+      },
+      {
+        "us": 65073673,
+        "site": "input",
+        "control": "wheel",
+        "code": "1000001d",
+        "value": "18",
+        "previous": "7fffffff"
+      },
+      {
+        "us": 65079662,
+        "site": "dial_args",
+        "assignment": "575",
+        "delta": "1",
+        "dial": "4"
+      },
+      {
+        "us": 65165566,
+        "site": "input",
+        "control": "wheel",
+        "code": "1000001d",
+        "value": "0",
+        "previous": "18"
+      },
+      {
+        "us": 66660337,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "1e",
+        "previous": "7fffffff"
+      },
+      {
+        "us": 66663692,
+        "site": "dial_args",
+        "assignment": "527",
+        "delta": "1",
+        "dial": "0"
+      },
+      {
+        "us": 66663790,
+        "site": "av_m",
+        "delta": "1"
+      },
+      {
+        "us": 66695869,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "0",
+        "previous": "1e"
+      },
+      {
+        "us": 69888452,
+        "site": "input",
+        "control": "wheel",
+        "code": "1000001d",
+        "value": "ffffffe8",
+        "previous": "0"
+      },
+      {
+        "us": 69908463,
+        "site": "dial_args",
+        "assignment": "575",
+        "delta": "ffffffff",
+        "dial": "4"
+      },
+      {
+        "us": 69917106,
+        "site": "input",
+        "control": "wheel",
+        "code": "1000001d",
+        "value": "0",
+        "previous": "ffffffe8"
+      }
+    ],
+    "mode5": true,
+    "stock_calls": {
+      "input": 7,
+      "dial_args": 3,
+      "av_m": 1
+    },
+    "guide": [
+      [
+        67241112,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        68490140,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ]
+    ],
+    "value_change_confirmed": false,
+    "sensor_application_confirmed": false
+  },
+  "123-cp-clock": {
+    "physical": [
+      "R5CP9 DIAL adc16=519 adc17=1023 host_us=19482735 time=2123887338",
+      "R5CP9 DIAL contact=5 host_us=55588743 time=5141989737",
+      "R5CP9 DIAL adc16=1023 adc17=519 host_us=55598508 time=5142431056",
+      "R5CP9 ENC unit=4 delta=1 count=1 time=5224618618",
+      "R5CP9 ENC unit=5 delta=3 count=3 time=5391258024",
+      "R5CP9 ENC unit=5 delta=1 count=4 time=5394616129",
+      "R5CP9 ENC unit=4 delta=-1 count=0 time=5476131812"
+    ],
+    "actions": [
+      [
+        55569157,
+        "5"
+      ],
+      [
+        57203511,
+        "+"
+      ],
+      [
+        60511919,
+        ">"
+      ],
+      [
+        62153155,
+        "-"
+      ],
+      [
+        65876992,
+        "m"
+      ]
+    ],
+    "original_events": [
+      {
+        "us": 55681287,
+        "site": "input",
+        "control": "mode",
+        "code": "71ca",
+        "value": "5",
+        "previous": "1"
+      },
+      {
+        "us": 57288910,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "1e",
+        "previous": "7fffffff"
+      },
+      {
+        "us": 57320379,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "0",
+        "previous": "1e"
+      },
+      {
+        "us": 57410082,
+        "site": "dial_args",
+        "assignment": "527",
+        "delta": "1",
+        "dial": "0"
+      },
+      {
+        "us": 57410197,
+        "site": "av_m",
+        "delta": "1"
+      },
+      {
+        "us": 60899754,
+        "site": "input",
+        "control": "wheel",
+        "code": "1000001d",
+        "value": "18",
+        "previous": "7fffffff"
+      },
+      {
+        "us": 60905922,
+        "site": "dial_args",
+        "assignment": "575",
+        "delta": "1",
+        "dial": "4"
+      },
+      {
+        "us": 60932160,
+        "site": "input",
+        "control": "wheel",
+        "code": "1000001d",
+        "value": "0",
+        "previous": "18"
+      },
+      {
+        "us": 62776994,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "ffffffe2",
+        "previous": "0"
+      },
+      {
+        "us": 62782808,
+        "site": "dial_args",
+        "assignment": "527",
+        "delta": "ffffffff",
+        "dial": "0"
+      },
+      {
+        "us": 62782820,
+        "site": "av_m",
+        "delta": "ffffffff"
+      },
+      {
+        "us": 62813053,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "0",
+        "previous": "ffffffe2"
+      }
+    ],
+    "mode5": true,
+    "stock_calls": {
+      "input": 7,
+      "dial_args": 3,
+      "av_m": 2
+    },
+    "guide": [
+      [
+        58240951,
+        "layer-017.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        59471265,
+        "layer-017.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        63391228,
+        "layer-017.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        64627269,
+        "layer-017.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        65659920,
+        "layer-017.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ]
+    ],
+    "value_change_confirmed": false,
+    "sensor_application_confirmed": false
+  },
+  "124-pig-clv": {
+    "physical": [
+      "R5CP9 DIAL adc16=519 adc17=1023 host_us=35648711 time=2120675441",
+      "R5CP9 DIAL contact=5 host_us=71817858 time=5131759926",
+      "R5CP9 DIAL adc16=1023 adc17=519 host_us=71832370 time=5132364933",
+      "R5CP9 ENC unit=4 delta=1 count=1 time=5215594395",
+      "R5CP9 ENC unit=5 delta=2 count=2 time=5378396038",
+      "R5CP9 ENC unit=5 delta=1 count=3 time=5380164024",
+      "R5CP9 ENC unit=5 delta=1 count=4 time=5384105857",
+      "R5CP9 ENC unit=4 delta=-1 count=0 time=5470554585"
+    ],
+    "actions": [
+      [
+        71714904,
+        "5"
+      ],
+      [
+        73360525,
+        "+"
+      ],
+      [
+        76864691,
+        ">"
+      ],
+      [
+        78312104,
+        "-"
+      ],
+      [
+        82444817,
+        "m"
+      ]
+    ],
+    "original_events": [
+      {
+        "us": 71900263,
+        "site": "input",
+        "control": "mode",
+        "code": "71ca",
+        "value": "5",
+        "previous": "1"
+      },
+      {
+        "us": 73580977,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "1e",
+        "previous": "7fffffff"
+      },
+      {
+        "us": 73625128,
+        "site": "dial_args",
+        "assignment": "527",
+        "delta": "1",
+        "dial": "0"
+      },
+      {
+        "us": 73625246,
+        "site": "av_m",
+        "delta": "1"
+      },
+      {
+        "us": 73626563,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "0",
+        "previous": "1e"
+      },
+      {
+        "us": 77152798,
+        "site": "input",
+        "control": "wheel",
+        "code": "1000001d",
+        "value": "18",
+        "previous": "7fffffff"
+      },
+      {
+        "us": 77185745,
+        "site": "input",
+        "control": "wheel",
+        "code": "1000001d",
+        "value": "0",
+        "previous": "18"
+      },
+      {
+        "us": 77191267,
+        "site": "dial_args",
+        "assignment": "575",
+        "delta": "1",
+        "dial": "4"
+      },
+      {
+        "us": 79240929,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "ffffffe2",
+        "previous": "0"
+      },
+      {
+        "us": 79267583,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "0",
+        "previous": "ffffffe2"
+      },
+      {
+        "us": 79300633,
+        "site": "dial_args",
+        "assignment": "527",
+        "delta": "ffffffff",
+        "dial": "0"
+      },
+      {
+        "us": 79300647,
+        "site": "av_m",
+        "delta": "ffffffff"
+      }
+    ],
+    "mode5": true,
+    "stock_calls": {
+      "input": 7,
+      "dial_args": 3,
+      "av_m": 2
+    },
+    "guide": [
+      [
+        74590611,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        75823143,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        79756008,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        80994202,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        82026571,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ]
+    ],
+    "value_change_confirmed": false,
+    "sensor_application_confirmed": false
+  },
+  "125-pig-latch": {
+    "physical": [
+      "R5CP9 DIAL adc16=519 adc17=1023 host_us=31294785 time=2123855526"
+    ],
+    "actions": [],
+    "original_events": [],
+    "mode5": false,
+    "stock_calls": {},
+    "guide": [],
+    "value_change_confirmed": false,
+    "sensor_application_confirmed": false
+  },
+  "126-clv-auto": {
+    "physical": [
+      "R5CP9 DIAL adc16=519 adc17=1023 host_us=13833383 time=2115983892",
+      "R5CP9 ENC unit=4 delta=1 count=1 time=5368189563",
+      "R5CP9 ENC unit=4 delta=-1 count=0 time=5528394448"
+    ],
+    "actions": [
+      [
+        54278484,
+        "+"
+      ],
+      [
+        58009894,
+        "-"
+      ]
+    ],
+    "original_events": [
+      {
+        "us": 54458459,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "1e",
+        "previous": "7fffffff"
+      },
+      {
+        "us": 54490034,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "0",
+        "previous": "1e"
+      },
+      {
+        "us": 54523193,
+        "site": "dial_args",
+        "assignment": "527",
+        "delta": "1",
+        "dial": "0"
+      },
+      {
+        "us": 54523325,
+        "site": "av_m",
+        "delta": "1"
+      },
+      {
+        "us": 58223400,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "ffffffe2",
+        "previous": "0"
+      },
+      {
+        "us": 58257086,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "0",
+        "previous": "ffffffe2"
+      },
+      {
+        "us": 58263023,
+        "site": "dial_args",
+        "assignment": "527",
+        "delta": "ffffffff",
+        "dial": "0"
+      },
+      {
+        "us": 58263035,
+        "site": "av_m",
+        "delta": "ffffffff"
+      }
+    ],
+    "mode5": false,
+    "stock_calls": {
+      "input": 4,
+      "dial_args": 2,
+      "av_m": 2
+    },
+    "guide": [
+      [
+        55109458,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        55735568,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        57173691,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        58634132,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        59660340,
+        "layer-016.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ]
+    ],
+    "value_change_confirmed": false,
+    "sensor_application_confirmed": false
+  },
+  "127-pfr-reference": {
+    "physical": [
+      "R5CP9 DIAL adc16=519 adc17=1023 host_us=28108590 time=2114152393",
+      "R5CP9 DIAL contact=5 host_us=65251894 time=5301787800",
+      "R5CP9 DIAL adc16=1023 adc17=519 host_us=65258179 time=5302075489",
+      "R5CP9 ENC unit=4 delta=1 count=1 time=5392037370",
+      "R5CP9 ENC unit=5 delta=3 count=3 time=5570309232",
+      "R5CP9 ENC unit=5 delta=1 count=4 time=5576032050",
+      "R5CP9 ENC unit=4 delta=-1 count=0 time=5660226922"
+    ],
+    "actions": [
+      [
+        65244050,
+        "5"
+      ],
+      [
+        66881146,
+        "+"
+      ],
+      [
+        70835218,
+        ">"
+      ],
+      [
+        72471371,
+        "-"
+      ]
+    ],
+    "original_events": [
+      {
+        "us": 65314315,
+        "site": "input",
+        "control": "mode",
+        "code": "71ca",
+        "value": "5",
+        "previous": "1"
+      },
+      {
+        "us": 67182066,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "1e",
+        "previous": "7fffffff"
+      },
+      {
+        "us": 67211780,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "0",
+        "previous": "1e"
+      },
+      {
+        "us": 67256997,
+        "site": "dial_args",
+        "assignment": "527",
+        "delta": "1",
+        "dial": "0"
+      },
+      {
+        "us": 67257125,
+        "site": "av_m",
+        "delta": "1"
+      },
+      {
+        "us": 71180793,
+        "site": "input",
+        "control": "wheel",
+        "code": "1000001d",
+        "value": "18",
+        "previous": "7fffffff"
+      },
+      {
+        "us": 71203505,
+        "site": "input",
+        "control": "wheel",
+        "code": "1000001d",
+        "value": "0",
+        "previous": "18"
+      },
+      {
+        "us": 71255697,
+        "site": "dial_args",
+        "assignment": "575",
+        "delta": "1",
+        "dial": "4"
+      },
+      {
+        "us": 73226194,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "ffffffe2",
+        "previous": "0"
+      },
+      {
+        "us": 73258732,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "0",
+        "previous": "ffffffe2"
+      },
+      {
+        "us": 73281955,
+        "site": "dial_args",
+        "assignment": "527",
+        "delta": "ffffffff",
+        "dial": "0"
+      },
+      {
+        "us": 73281968,
+        "site": "av_m",
+        "delta": "ffffffff"
+      }
+    ],
+    "mode5": true,
+    "stock_calls": {
+      "input": 7,
+      "dial_args": 3,
+      "av_m": 2
+    },
+    "guide": [
+      [
+        68133791,
+        "layer-017.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        69383330,
+        "layer-017.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        73697317,
+        "layer-017.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ]
+    ],
+    "value_change_confirmed": false,
+    "sensor_application_confirmed": false
+  },
+  "128-tdllv": {
+    "physical": [
+      "R5CP9 DIAL adc16=519 adc17=1023 host_us=95291464 time=2111126592",
+      "R5CP9 DIAL contact=5 host_us=132510160 time=5151581751",
+      "R5CP9 DIAL adc16=1023 adc17=519 host_us=132519967 time=5152044433",
+      "R5CP9 ENC unit=4 delta=1 count=1 time=5235085174"
+    ],
+    "actions": [
+      [
+        132504347,
+        "5"
+      ],
+      [
+        134151371,
+        "+"
+      ],
+      [
+        137887766,
+        "m"
+      ]
+    ],
+    "original_events": [
+      {
+        "us": 132589289,
+        "site": "input",
+        "control": "mode",
+        "code": "71ca",
+        "value": "5",
+        "previous": "1"
+      },
+      {
+        "us": 134435159,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "1e",
+        "previous": "7fffffff"
+      },
+      {
+        "us": 134439639,
+        "site": "dial_args",
+        "assignment": "527",
+        "delta": "1",
+        "dial": "0"
+      },
+      {
+        "us": 134439780,
+        "site": "av_m",
+        "delta": "1"
+      },
+      {
+        "us": 134466131,
+        "site": "input",
+        "control": "front",
+        "code": "1000001c",
+        "value": "0",
+        "previous": "1e"
+      }
+    ],
+    "mode5": true,
+    "stock_calls": {
+      "input": 3,
+      "dial_args": 1,
+      "av_m": 1
+    },
+    "guide": [
+      [
+        135196707,
+        "layer-017.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ],
+      [
+        136436970,
+        "layer-017.bin",
+        "99e025bd3e40a5da4c6e2739c7a02efab2e41c93d45c86cc08b7f40fb08369cf"
+      ]
+    ],
+    "value_change_confirmed": false,
+    "sensor_application_confirmed": false
+  }
+}

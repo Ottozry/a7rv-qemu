@@ -1,0 +1,17 @@
+{
+  "sha256": "0043d2bd139499e81489dd18b1bdd90cb54d52c76b62e500dc33650f7c42cd6a",
+  "source_name": "DSC00001.ARW",
+  "source_sha256": "f29f46d7f32ac44c4c9bbead7c0912f5a9e86ed4dc26dd66e3472e154e1eca84",
+  "width": 1728,
+  "height": 904,
+  "geometry": {
+    "active": [
+      9504,
+      6336
+    ],
+    "black": 512,
+    "offset": 225280
+  },
+  "kind": "linear monochrome 12-bit LE",
+  "motion": "triangle pan +/- 80 columns"
+}

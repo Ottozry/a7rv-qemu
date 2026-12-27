@@ -1,0 +1,49 @@
+source	record	host_us	device_ns	detail
+result.json	cp_us	25098043		CP start
+result.json	ap_boot.start_us	28130448		AP start_rule=CP18.3
+cp-bus.tsv	3	27878384		tx 2 d
+cp-bus.tsv	1419	42376264		RPC1 request_edge / rx 222 d
+cp-bus.tsv	1420	42376271		RPC1 request_edge / edge 0 1 221
+cp-bus.tsv	1429	42379232		RPC1 reply_edge / tx 223 c
+cp-bus.tsv	1464	42825417		RPC2 request_edge / rx 228 d
+cp-bus.tsv	1465	42825424		RPC2 request_edge / edge 0 1 227
+cp-bus.tsv	1474	42829300		RPC2 reply_edge / tx 229 c
+cp-bus.tsv	1666	43584552		RPC3 request_edge / rx 0 d
+cp-bus.tsv	1667	43584558		RPC3 request_edge / edge 0 1 255
+cp-bus.tsv	1676	43589080		RPC3 reply_edge / tx 1 c
+cp-bus.tsv	1952	44106637		RPC4 request_edge / rx 42 d
+cp-bus.tsv	1953	44106645		RPC4 request_edge / edge 0 1 297
+cp-bus.tsv	1962	44111197		RPC4 reply_edge / tx 43 c
+cp-bus.tsv	2185	44261444		RPC5 request_edge / rx 77 c
+cp-bus.tsv	2186	44261449		RPC5 request_edge / edge 0 0 332
+cp-bus.tsv	2206	44269785		RPC5 reply_edge / tx 79 c
+ap-bus.tsv	9328	42376210		RPC1 request_edge / tx 222 d
+ap-bus.tsv	9331	42379247		RPC1 reply_edge / rx 223 c
+ap-bus.tsv	9332	42379252		RPC1 reply_edge / edge 0 0 222
+ap-bus.tsv	9366	42825381		RPC2 request_edge / tx 228 d
+ap-bus.tsv	9369	42829350		RPC2 reply_edge / rx 229 c
+ap-bus.tsv	9370	42829356		RPC2 reply_edge / edge 0 0 228
+ap-bus.tsv	14668	43584532		RPC3 request_edge / tx 0 d
+ap-bus.tsv	14671	43589092		RPC3 reply_edge / rx 1 c
+ap-bus.tsv	14672	43589097		RPC3 reply_edge / edge 0 0 256
+ap-bus.tsv	14930	44106620		RPC4 request_edge / tx 42 d
+ap-bus.tsv	14933	44111214		RPC4 reply_edge / rx 43 c
+ap-bus.tsv	14934	44111220		RPC4 reply_edge / edge 0 0 298
+ap-bus.tsv	15149	44261430		RPC5 request_edge / tx 77 c
+ap-bus.tsv	15169	44269799		RPC5 reply_edge / rx 79 c
+ap-bus.tsv	15170	44269805		RPC5 reply_edge / edge 0 0 334
+exceptions.log	758		2165721660	R5CP9 FRONT shift=1 offset=0 tx=21 echo=00 rx=20 rail=02 pairs=0 invalid=0
+exceptions.log	770		2165873710	R5CP9 FRONT shift=2 offset=0 tx=61 echo=00 rx=60 rail=00 pairs=1 invalid=0
+exceptions.log	808		2199183228	R5CP9 FRONT shift=3 offset=0 tx=21 echo=00 rx=20 rail=02 pairs=1 invalid=0
+exceptions.log	815		2199329085	R5CP9 FRONT shift=4 offset=0 tx=61 echo=00 rx=60 rail=00 pairs=2 invalid=0
+exceptions.log	877		2244391752	R5CP9 DSI packet=1 dt=5 vc=0 count=1 op=28 arg=00 awake=0 on=0 format=0 mode=1
+exceptions.log	878		2244407037	R5CP9 DSI packet=2 dt=5 vc=0 count=1 op=10 arg=00 awake=0 on=0 format=0 mode=1
+exceptions.log	1994		3618740765	R5CP9 DSI packet=17 dt=5 vc=0 count=1 op=11 arg=00 awake=1 on=0 format=0 mode=1
+exceptions.log	2007		3624729035	R5CP9 DSI packet=18 dt=5 vc=0 count=1 op=29 arg=00 awake=1 on=1 format=0 mode=1
+exceptions.log	9705	127973505	6770924426	R5CP9 FG edge=1 delta=1 offset=00000001
+exceptions.log	9713	128164845	6778463265	R5CP9 FG sampled=1 latch=140 count=00000001
+exceptions.log	10111	136680604	7090924426	R5CP9 CONTACT down=m
+exceptions.log	10243	139555039	7200924426	R5CP9 CONTACT up=m
+exceptions.log	11538	164717844	8220924426	R5CP9 CONTACT down=m
+exceptions.log	11680	167634501	8330924426	R5CP9 CONTACT up=m
+exceptions.log	24803		19216392390	R5CP9 FRONT shift=1024 offset=0 tx=61 echo=00 rx=60 rail=00 pairs=512 invalid=0

@@ -1,0 +1,80 @@
+{
+  "campaign": "v0.9-b",
+  "target": "L4",
+  "stage1": "not passed",
+  "groups": 128,
+  "best_continuous_ap_cp_us": 113015376,
+  "corrected_groups": [
+    2,
+    34,
+    35,
+    43,
+    44,
+    45,
+    50,
+    80,
+    96
+  ],
+  "cold_boots": 137,
+  "records_with_telemetry": 136,
+  "unexported": [
+    "50-refv7"
+  ],
+  "group_budget": 128,
+  "groups_remaining": 0,
+  "assessment_at": 128,
+  "assessment_completed": 128,
+  "new_approval_required": true,
+  "previous_reviews": [
+    76,
+    100
+  ],
+  "dynamic_plugin_cpu_from": 86,
+  "idt_cold_load_from": 94,
+  "stage_2_3_4": "not started",
+  "cp_only": false,
+  "ap": true,
+  "live_exchange": "see transaction ledger",
+  "exposure_executor": false,
+  "service_emulator": false,
+  "required_seconds": 600,
+  "inputs": {
+    "0x108000": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+    "0x100000": "524bb8c841f29e609e7606d56e6d393023afa8e0d3f61acbce7f957572323115",
+    "0x9a08e00": "25fddda0e5951f84bdf60627131d6f866723c2ecce85cb4b4de165924b06ccdf",
+    "0x4000000": "dc3aca27e430747b9edb149459eee845b16fbdff86d90948f4bb354b14451ee0",
+    "0x9139000": "a418791bdaabde26582ff1ce3e3d2c68beb9282ba7da91d1ec14be73cd3d485b"
+  },
+  "longest_trial_seconds": 117.64625,
+  "union_count": 259,
+  "unobserved_union": 18,
+  "peak_count": 259,
+  "peak_run": "38-hdmi-aux",
+  "final_run": "128-tdllv",
+  "host_seconds": 48.60873,
+  "init_entered": 14,
+  "init_returns": 13,
+  "task_ids": 259,
+  "not_seen_in_final_run": 18,
+  "irq_counts": [
+    67681,
+    38922,
+    23961,
+    24256
+  ],
+  "pick_slot_reads": [
+    15152,
+    30861,
+    10679,
+    17138
+  ],
+  "timer30_read_samples": 10,
+  "local_copy": "vector0_1384",
+  "first_exception": {
+    "cpu": 3,
+    "pc": "0xb668a6",
+    "vector": "0x128190",
+    "address": "0xf3c90024",
+    "probe_ms": 49012
+  }
+}

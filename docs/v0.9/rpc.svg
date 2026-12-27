@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="610" viewBox="0 0 1160 610" role="img" aria-labelledby="title desc">
+<title id="title">命令 4 的第一次往返</title><desc id="desc">相对 AP 发起调用的宿主时间，单位为微秒，纵向顺序不等距。</desc>
+<rect width="1160" height="610" rx="22" fill="#101c28"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="40" y="52" fill="#f4f7fa" font-size="30" text-anchor="start" font-weight="700">命令 4 的第一次往返</text>
+<text x="1118" y="50" fill="#56e2c0" font-size="17" text-anchor="end" font-weight="600">ILCE-7RM5   /   4.00     +     166</text>
+<path d="M40 77H1120" stroke="#364859" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="41" y="115" fill="#bed0df" font-size="18" text-anchor="start" font-weight="400">相对时间 · μs</text>
+<text x="292" y="115" fill="#8fbaff" font-size="21" text-anchor="middle" font-weight="700">AP    AppFw</text>
+<text x="887" y="115" fill="#56e2c0" font-size="21" text-anchor="middle" font-weight="700">CP    任务 108</text>
+<path d="M292 134V533M887 134V533" stroke="#364859" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="159" y="165" fill="#bed0df" font-size="22" text-anchor="end" font-weight="500">0</text>
+<circle cx="292" cy="158" r="6" fill="#8fbaff"/>
+<text x="315" y="165" fill="#f4f7fa" font-size="20" text-anchor="start" font-weight="500">开始调用   ·   临时返回队列 0x811D61C1</text>
+<text x="159" y="216" fill="#bed0df" font-size="22" text-anchor="end" font-weight="500">254</text>
+<circle cx="292" cy="209" r="6" fill="#8fbaff"/>
+<text x="315" y="216" fill="#f4f7fa" font-size="20" text-anchor="start" font-weight="500">AppFw 等待临时队列</text>
+<text x="159" y="267" fill="#bed0df" font-size="22" text-anchor="end" font-weight="500">400</text>
+<path d="M292 275H883" stroke="#8fbaff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(883 275) rotate(0)" fill="#8fbaff"/>
+<text x="589" y="262" fill="#8fbaff" font-size="20" text-anchor="middle" font-weight="600">发布 8 字节请求   →   0x912503D0</text>
+<text x="159" y="318" fill="#bed0df" font-size="22" text-anchor="end" font-weight="500">1,882</text>
+<circle cx="887" cy="311" r="6" fill="#56e2c0"/>
+<text x="862" y="318" fill="#ffc168" font-size="20" text-anchor="end" font-weight="500">归还请求描述符   ·   传输层已收</text>
+<text x="159" y="369" fill="#bed0df" font-size="22" text-anchor="end" font-weight="500">2,454</text>
+<circle cx="887" cy="362" r="6" fill="#56e2c0"/>
+<text x="862" y="369" fill="#f4f7fa" font-size="20" text-anchor="end" font-weight="500">取出独立回复指针 0x01D1DF40</text>
+<text x="159" y="420" fill="#bed0df" font-size="22" text-anchor="end" font-weight="500">3,216</text>
+<path d="M887 428H296" stroke="#56e2c0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-11 -7L0 0L-11 7Z" transform="translate(296 428) rotate(180)" fill="#56e2c0"/>
+<text x="589" y="415" fill="#56e2c0" font-size="20" text-anchor="middle" font-weight="600">发布 8 字节回复   →   临时返回队列</text>
+<text x="159" y="471" fill="#bed0df" font-size="22" text-anchor="end" font-weight="500">3,821</text>
+<circle cx="292" cy="464" r="6" fill="#8fbaff"/>
+<text x="315" y="471" fill="#f4f7fa" font-size="20" text-anchor="start" font-weight="500">AP 读取回复</text>
+<text x="159" y="522" fill="#bed0df" font-size="22" text-anchor="end" font-weight="500">4,074</text>
+<circle cx="292" cy="515" r="6" fill="#8fbaff"/>
+<text x="315" y="522" fill="#f4f7fa" font-size="20" text-anchor="start" font-weight="500">释放消息   ·   业务往返完成</text>
+<text x="41" y="576" fill="#bed0df" font-size="19" text-anchor="start" font-weight="400">以 AP 调用为零点，纵轴按事件排列。任务处理、回传及释放发生在请求描述符归还之后。</text>
+</g></svg>

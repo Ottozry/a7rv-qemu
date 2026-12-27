@@ -1,0 +1,1337 @@
+{
+  "run": "166-stock-tour",
+  "memory": [
+    {
+      "request": {
+        "t": 38440841,
+        "side": "ap",
+        "slot": "0x403f83840",
+        "seq": 596,
+        "ptr": "0x56141e000",
+        "n": 40,
+        "dst": "0x9061003c",
+        "src": "0x80bd017a",
+        "status": 1,
+        "read": 38441936,
+        "ret": 38442532,
+        "data": "20000000010400000000000000000000",
+        "rc": 0,
+        "received": 40,
+        "segments": 1,
+        "read_seq": 533,
+        "ret_seq": 534
+      },
+      "task_254_loads": [
+        [
+          38442919,
+          "0xbdb848",
+          "0x2d0ef84",
+          "0x20"
+        ],
+        [
+          38443149,
+          "0xbdb642",
+          "0x2d0ef84",
+          "0x20"
+        ],
+        [
+          38443155,
+          "0xbdb8d0",
+          "0x2d0ef84",
+          "0x20"
+        ]
+      ],
+      "reply": {
+        "t": 38443632,
+        "side": "cp",
+        "slot": "0x803f83860",
+        "seq": 537,
+        "ptr": "0x1d1e240",
+        "n": 40,
+        "dst": "0x80bd017a",
+        "src": "0x61003c",
+        "status": 1,
+        "read": 38444662,
+        "ret": 38444860,
+        "data": "20800000000088000100000029840000",
+        "rc": 0,
+        "received": 40,
+        "segments": 1,
+        "read_seq": 599,
+        "ret_seq": 600
+      },
+      "handle": "0x8429",
+      "subsequent": [
+        {
+          "t": 38560944,
+          "side": "ap",
+          "slot": "0x403f83860",
+          "seq": 603,
+          "ptr": "0x56141e000",
+          "n": 40,
+          "dst": "0x9061003c",
+          "src": "0x82826116",
+          "status": 1,
+          "read": 38563130,
+          "ret": 38563863,
+          "data": "2a000000000000002984000000000000",
+          "rc": 0,
+          "received": 40,
+          "segments": 1,
+          "read_seq": 540,
+          "ret_seq": 541
+        },
+        {
+          "t": 38581989,
+          "side": "ap",
+          "slot": "0x403f83880",
+          "seq": 8069,
+          "ptr": "0x56141e000",
+          "n": 40,
+          "dst": "0x9061003c",
+          "src": "0x80bd017a",
+          "status": 1,
+          "read": 38582575,
+          "ret": 38583015,
+          "data": "25000000000000002984000000000000",
+          "rc": 0,
+          "received": 40,
+          "segments": 1,
+          "read_seq": 547,
+          "ret_seq": 548
+        }
+      ]
+    },
+    {
+      "request": {
+        "t": 38587813,
+        "side": "ap",
+        "slot": "0x403f838c0",
+        "seq": 8079,
+        "ptr": "0x56141e000",
+        "n": 40,
+        "dst": "0x9061003c",
+        "src": "0x80bd017a",
+        "status": 1,
+        "read": 38589354,
+        "ret": 38590501,
+        "data": "20000000003f1c000000000000000000",
+        "rc": 0,
+        "received": 40,
+        "segments": 1,
+        "read_seq": 558,
+        "ret_seq": 559
+      },
+      "task_254_loads": [
+        [
+          38591884,
+          "0xbdb848",
+          "0x2d0ef84",
+          "0x20"
+        ],
+        [
+          38592336,
+          "0xbdb642",
+          "0x2d0ef84",
+          "0x20"
+        ],
+        [
+          38592344,
+          "0xbdb8d0",
+          "0x2d0ef84",
+          "0x20"
+        ]
+      ],
+      "reply": {
+        "t": 38592995,
+        "side": "cp",
+        "slot": "0x803f838c0",
+        "seq": 562,
+        "ptr": "0x1d1e240",
+        "n": 40,
+        "dst": "0x80bd017a",
+        "src": "0x61003c",
+        "status": 1,
+        "read": 38594085,
+        "ret": 38594307,
+        "data": "2080000000008800010000002a840000",
+        "rc": 0,
+        "received": 40,
+        "segments": 1,
+        "read_seq": 8082,
+        "ret_seq": 8083
+      },
+      "handle": "0x842a",
+      "subsequent": [
+        {
+          "t": 38598255,
+          "side": "ap",
+          "slot": "0x403f838e0",
+          "seq": 8086,
+          "ptr": "0x56141e000",
+          "n": 40,
+          "dst": "0x9061003c",
+          "src": "0x82826116",
+          "status": 1,
+          "read": 38599733,
+          "ret": 38600393,
+          "data": "2a000000000000002a84000000000000",
+          "rc": 0,
+          "received": 40,
+          "segments": 1,
+          "read_seq": 565,
+          "ret_seq": 566
+        },
+        {
+          "t": 38604835,
+          "side": "ap",
+          "slot": "0x403f83c00",
+          "seq": 8502,
+          "ptr": "0x56141e000",
+          "n": 40,
+          "dst": "0x9061003c",
+          "src": "0x80bd017a",
+          "status": 1,
+          "read": 38605527,
+          "ret": 38605873,
+          "data": "25000000000000002a84000000000000",
+          "rc": 0,
+          "received": 40,
+          "segments": 1,
+          "read_seq": 572,
+          "ret_seq": 573
+        }
+      ]
+    }
+  ],
+  "lens": [
+    {
+      "request": {
+        "t": 42375956,
+        "side": "ap",
+        "slot": "0x403f828c0",
+        "seq": 8662,
+        "ptr": "0x5615fdb80",
+        "n": 8,
+        "dst": "0x912503d0",
+        "src": "0x811d61c1",
+        "status": 1,
+        "read": 42376806,
+        "ret": 42377438,
+        "data": "0400000000000000",
+        "rc": 0,
+        "received": 8,
+        "segments": 1,
+        "read_seq": 756,
+        "ret_seq": 757
+      },
+      "task_108_loads": [
+        [
+          42377664,
+          "0x3f5416",
+          "0x2bd9fcc",
+          "0x1d1dfc0"
+        ],
+        [
+          42377682,
+          "0x3f5424",
+          "0x2bd9fcc",
+          "0x1d1dfc0"
+        ],
+        [
+          42377879,
+          "0x3f542a",
+          "0x2bd9fcc",
+          "0x1d1dfc0"
+        ],
+        [
+          42378010,
+          "0x3f5528",
+          "0x2bd9fac",
+          "0x1d1df40"
+        ],
+        [
+          42378403,
+          "0x3f5438",
+          "0x2bd9fcc",
+          "0x1d1dfc0"
+        ]
+      ],
+      "task_to_dma": true,
+      "reply": {
+        "t": 42378772,
+        "side": "cp",
+        "slot": "0x803f824a0",
+        "seq": 760,
+        "ptr": "0x1d1df40",
+        "n": 8,
+        "dst": "0x811d61c1",
+        "src": "0x912503d0",
+        "status": 1,
+        "read": 42379377,
+        "ret": 42379535,
+        "data": "0400000000000000",
+        "rc": 0,
+        "received": 8,
+        "segments": 1,
+        "read_seq": 8665,
+        "ret_seq": 8666
+      },
+      "ap_calls": [
+        {
+          "t": 42375556,
+          "op": "send",
+          "dst": "0x912503d0",
+          "src": "0x811d61c1",
+          "lr": "0x7f55249984"
+        },
+        {
+          "t": 42375810,
+          "op": "wait",
+          "dst": "0x811d61c1",
+          "src": null,
+          "lr": "0x7f552499c0"
+        },
+        {
+          "t": 42379630,
+          "op": "free",
+          "dst": "0x811d61c1",
+          "src": "0x912503d0",
+          "lr": "0x7f552499f0"
+        }
+      ],
+      "ap_matched": true,
+      "request_edge": {
+        "tx": 42376210,
+        "rx": 42376264,
+        "irq": 42376271,
+        "seq": 222,
+        "level": 1,
+        "receiver": "cp"
+      },
+      "reply_edge": {
+        "tx": 42379232,
+        "rx": 42379247,
+        "irq": 42379252,
+        "seq": 223,
+        "level": 0,
+        "receiver": "ap"
+      }
+    },
+    {
+      "request": {
+        "t": 42825104,
+        "side": "ap",
+        "slot": "0x403f82c40",
+        "seq": 8682,
+        "ptr": "0x5615fdb00",
+        "n": 8,
+        "dst": "0x912503d0",
+        "src": "0x811d61d1",
+        "status": 1,
+        "read": 42826038,
+        "ret": 42827063,
+        "data": "0400000000000000",
+        "rc": 0,
+        "received": 8,
+        "segments": 1,
+        "read_seq": 783,
+        "ret_seq": 784
+      },
+      "task_108_loads": [
+        [
+          42827395,
+          "0x3f5416",
+          "0x2bd9fcc",
+          "0x1d1e140"
+        ],
+        [
+          42827396,
+          "0x3f5424",
+          "0x2bd9fcc",
+          "0x1d1e140"
+        ],
+        [
+          42827401,
+          "0x3f542a",
+          "0x2bd9fcc",
+          "0x1d1e140"
+        ],
+        [
+          42827453,
+          "0x3f5528",
+          "0x2bd9fac",
+          "0x1d1e0c0"
+        ],
+        [
+          42827532,
+          "0x3f5438",
+          "0x2bd9fcc",
+          "0x1d1e140"
+        ]
+      ],
+      "task_to_dma": true,
+      "reply": {
+        "t": 42828418,
+        "side": "cp",
+        "slot": "0x803f824e0",
+        "seq": 787,
+        "ptr": "0x1d1e0c0",
+        "n": 8,
+        "dst": "0x811d61d1",
+        "src": "0x912503d0",
+        "status": 1,
+        "read": 42829504,
+        "ret": 42829677,
+        "data": "0400000000000000",
+        "rc": 0,
+        "received": 8,
+        "segments": 1,
+        "read_seq": 8685,
+        "ret_seq": 8686
+      },
+      "ap_calls": [
+        {
+          "t": 42824772,
+          "op": "send",
+          "dst": "0x912503d0",
+          "src": "0x811d61d1",
+          "lr": "0x7f55249984"
+        },
+        {
+          "t": 42824974,
+          "op": "wait",
+          "dst": "0x811d61d1",
+          "src": null,
+          "lr": "0x7f552499c0"
+        },
+        {
+          "t": 42829983,
+          "op": "free",
+          "dst": "0x811d61d1",
+          "src": "0x912503d0",
+          "lr": "0x7f552499f0"
+        }
+      ],
+      "ap_matched": true,
+      "request_edge": {
+        "tx": 42825381,
+        "rx": 42825417,
+        "irq": 42825424,
+        "seq": 228,
+        "level": 1,
+        "receiver": "cp"
+      },
+      "reply_edge": {
+        "tx": 42829300,
+        "rx": 42829350,
+        "irq": 42829356,
+        "seq": 229,
+        "level": 0,
+        "receiver": "ap"
+      }
+    },
+    {
+      "request": {
+        "t": 43584385,
+        "side": "ap",
+        "slot": "0x403f83400",
+        "seq": 13900,
+        "ptr": "0x5615fdb00",
+        "n": 8,
+        "dst": "0x912503d0",
+        "src": "0x811d61d2",
+        "status": 1,
+        "read": 43585694,
+        "ret": 43586916,
+        "data": "0400000000000000",
+        "rc": 0,
+        "received": 8,
+        "segments": 1,
+        "read_seq": 901,
+        "ret_seq": 902
+      },
+      "task_108_loads": [
+        [
+          43586791,
+          "0x3f5416",
+          "0x2bd9fcc",
+          "0x1d1de40"
+        ],
+        [
+          43586793,
+          "0x3f5424",
+          "0x2bd9fcc",
+          "0x1d1de40"
+        ],
+        [
+          43586796,
+          "0x3f542a",
+          "0x2bd9fcc",
+          "0x1d1de40"
+        ],
+        [
+          43586840,
+          "0x3f5528",
+          "0x2bd9fac",
+          "0x1d1dd40"
+        ],
+        [
+          43587582,
+          "0x3f5438",
+          "0x2bd9fcc",
+          "0x1d1de40"
+        ]
+      ],
+      "task_to_dma": true,
+      "reply": {
+        "t": 43588414,
+        "side": "cp",
+        "slot": "0x803f82ca0",
+        "seq": 905,
+        "ptr": "0x1d1dd40",
+        "n": 8,
+        "dst": "0x811d61d2",
+        "src": "0x912503d0",
+        "status": 1,
+        "read": 43589223,
+        "ret": 43589400,
+        "data": "0400000000000000",
+        "rc": 0,
+        "received": 8,
+        "segments": 1,
+        "read_seq": 13903,
+        "ret_seq": 13904
+      },
+      "ap_calls": [
+        {
+          "t": 43584269,
+          "op": "send",
+          "dst": "0x912503d0",
+          "src": "0x811d61d2",
+          "lr": "0x7f55249984"
+        },
+        {
+          "t": 43584351,
+          "op": "wait",
+          "dst": "0x811d61d2",
+          "src": null,
+          "lr": "0x7f552499c0"
+        },
+        {
+          "t": 43589486,
+          "op": "free",
+          "dst": "0x811d61d2",
+          "src": "0x912503d0",
+          "lr": "0x7f552499f0"
+        }
+      ],
+      "ap_matched": true,
+      "request_edge": {
+        "tx": 43584532,
+        "rx": 43584552,
+        "irq": 43584558,
+        "seq": 0,
+        "level": 1,
+        "receiver": "cp"
+      },
+      "reply_edge": {
+        "tx": 43589080,
+        "rx": 43589092,
+        "irq": 43589097,
+        "seq": 1,
+        "level": 0,
+        "receiver": "ap"
+      }
+    },
+    {
+      "request": {
+        "t": 44106397,
+        "side": "ap",
+        "slot": "0x403f82440",
+        "seq": 14036,
+        "ptr": "0x5615fd9c0",
+        "n": 8,
+        "dst": "0x912503d0",
+        "src": "0x811d61d3",
+        "status": 1,
+        "read": 44107257,
+        "ret": 44108117,
+        "data": "04000000ffff0000",
+        "rc": 0,
+        "received": 8,
+        "segments": 1,
+        "read_seq": 1061,
+        "ret_seq": 1062
+      },
+      "task_108_loads": [
+        [
+          44108170,
+          "0x3f5416",
+          "0x2bd9fcc",
+          "0x1d1dfc0"
+        ],
+        [
+          44108171,
+          "0x3f5424",
+          "0x2bd9fcc",
+          "0x1d1dfc0"
+        ],
+        [
+          44108176,
+          "0x3f542a",
+          "0x2bd9fcc",
+          "0x1d1dfc0"
+        ],
+        [
+          44108681,
+          "0x3f5528",
+          "0x2bd9fac",
+          "0x1d1df40"
+        ],
+        [
+          44109179,
+          "0x3f5438",
+          "0x2bd9fcc",
+          "0x1d1dfc0"
+        ]
+      ],
+      "task_to_dma": true,
+      "reply": {
+        "t": 44110143,
+        "side": "cp",
+        "slot": "0x803f830e0",
+        "seq": 1065,
+        "ptr": "0x1d1df40",
+        "n": 8,
+        "dst": "0x811d61d3",
+        "src": "0x912503d0",
+        "status": 1,
+        "read": 44111391,
+        "ret": 44111598,
+        "data": "0400000000000000",
+        "rc": 0,
+        "received": 8,
+        "segments": 1,
+        "read_seq": 14039,
+        "ret_seq": 14040
+      },
+      "ap_calls": [
+        {
+          "t": 44106225,
+          "op": "send",
+          "dst": "0x912503d0",
+          "src": "0x811d61d3",
+          "lr": "0x7f55249984"
+        },
+        {
+          "t": 44106324,
+          "op": "wait",
+          "dst": "0x811d61d3",
+          "src": null,
+          "lr": "0x7f552499c0"
+        },
+        {
+          "t": 44111666,
+          "op": "free",
+          "dst": "0x811d61d3",
+          "src": "0x912503d0",
+          "lr": "0x7f552499f0"
+        }
+      ],
+      "ap_matched": true,
+      "request_edge": {
+        "tx": 44106620,
+        "rx": 44106637,
+        "irq": 44106645,
+        "seq": 42,
+        "level": 1,
+        "receiver": "cp"
+      },
+      "reply_edge": {
+        "tx": 44111197,
+        "rx": 44111214,
+        "irq": 44111220,
+        "seq": 43,
+        "level": 0,
+        "receiver": "ap"
+      }
+    },
+    {
+      "request": {
+        "t": 44261173,
+        "side": "ap",
+        "slot": "0x403f83040",
+        "seq": 14152,
+        "ptr": "0x5615fce80",
+        "n": 8,
+        "dst": "0x912503d0",
+        "src": "0x811d61d3",
+        "status": 1,
+        "read": 44264344,
+        "ret": 44267524,
+        "data": "04000000c1ffffff",
+        "rc": 0,
+        "received": 8,
+        "segments": 1,
+        "read_seq": 1193,
+        "ret_seq": 1194
+      },
+      "task_108_loads": [
+        [
+          44267589,
+          "0x3f5416",
+          "0x2bd9fcc",
+          "0x1d1db40"
+        ],
+        [
+          44267590,
+          "0x3f5424",
+          "0x2bd9fcc",
+          "0x1d1db40"
+        ],
+        [
+          44267595,
+          "0x3f542a",
+          "0x2bd9fcc",
+          "0x1d1db40"
+        ],
+        [
+          44267613,
+          "0x3f5528",
+          "0x2bd9fac",
+          "0x1d1dac0"
+        ],
+        [
+          44267968,
+          "0x3f5438",
+          "0x2bd9fcc",
+          "0x1d1db40"
+        ]
+      ],
+      "task_to_dma": true,
+      "reply": {
+        "t": 44269104,
+        "side": "cp",
+        "slot": "0x803f83860",
+        "seq": 1197,
+        "ptr": "0x1d1dac0",
+        "n": 8,
+        "dst": "0x811d61d3",
+        "src": "0x912503d0",
+        "status": 1,
+        "read": 44269988,
+        "ret": 44270174,
+        "data": "0400000000000000",
+        "rc": 0,
+        "received": 8,
+        "segments": 1,
+        "read_seq": 14165,
+        "ret_seq": 14166
+      },
+      "ap_calls": [
+        {
+          "t": 44260918,
+          "op": "send",
+          "dst": "0x912503d0",
+          "src": "0x811d61d3",
+          "lr": "0x7f55249984"
+        },
+        {
+          "t": 44261158,
+          "op": "wait",
+          "dst": "0x811d61d3",
+          "src": null,
+          "lr": "0x7f552499c0"
+        },
+        {
+          "t": 44270228,
+          "op": "free",
+          "dst": "0x811d61d3",
+          "src": "0x912503d0",
+          "lr": "0x7f552499f0"
+        }
+      ],
+      "ap_matched": true,
+      "request_edge": {
+        "tx": 44261430,
+        "rx": 44261444,
+        "irq": 44261449,
+        "seq": 77,
+        "level": 0,
+        "receiver": "cp"
+      },
+      "reply_edge": {
+        "tx": 44269785,
+        "rx": 44269799,
+        "irq": 44269805,
+        "seq": 79,
+        "level": 0,
+        "receiver": "ap"
+      }
+    }
+  ],
+  "audio": [
+    {
+      "request": {
+        "t": 43255725,
+        "side": "ap",
+        "slot": "0x403f83000",
+        "seq": 8728,
+        "ptr": "0x5615fdb00",
+        "n": 10,
+        "dst": "0x92840747",
+        "src": "0x81cf61d0",
+        "status": 1,
+        "read": 43256444,
+        "ret": 43257048,
+        "data": "0d202d030a0001800000",
+        "rc": 0,
+        "received": 10,
+        "segments": 1,
+        "read_seq": 843,
+        "ret_seq": 844
+      },
+      "handler": [
+        [
+          43259776,
+          "0x1c4824",
+          "0x2b41f8c",
+          "0x0"
+        ],
+        [
+          43259778,
+          "0x1c4840",
+          "0x1d1dfc8",
+          "0x0"
+        ],
+        [
+          43259797,
+          "0x1c486c",
+          "0x2b41f8c",
+          "0x0"
+        ]
+      ],
+      "format_seen": true,
+      "task_33_store": true,
+      "reply": {
+        "t": 43264203,
+        "side": "cp",
+        "slot": "0x803f828c0",
+        "seq": 847,
+        "ptr": "0x1d1ddc0",
+        "n": 12,
+        "dst": "0x81cf61d0",
+        "src": "0x92840747",
+        "status": 1,
+        "read": 43264802,
+        "ret": 43264985,
+        "data": "0d202d130c00018000005800",
+        "rc": 0,
+        "received": 12,
+        "segments": 1,
+        "read_seq": 8731,
+        "ret_seq": 8732
+      },
+      "ap_calls": [
+        {
+          "t": 43255438,
+          "op": "send",
+          "dst": "0x92840747",
+          "src": "0x81cf61d0",
+          "lr": "0x7f5cdd9418"
+        },
+        {
+          "t": 43255714,
+          "op": "wait",
+          "dst": "0x81cf61d0",
+          "src": null,
+          "lr": "0x7f5cdd9444"
+        },
+        {
+          "t": 43265074,
+          "op": "free",
+          "dst": "0x81cf61d0",
+          "src": "0x92840747",
+          "lr": "0x7f5cdd9464"
+        }
+      ],
+      "ap_matched": true,
+      "request_edge": {
+        "tx": 43255900,
+        "rx": 43255918,
+        "irq": 43255924,
+        "seq": 241,
+        "level": 0,
+        "receiver": "cp"
+      },
+      "reply_edge": {
+        "tx": 43264626,
+        "rx": 43264639,
+        "irq": 43264645,
+        "seq": 242,
+        "level": 1,
+        "receiver": "ap"
+      }
+    }
+  ],
+  "panel": [
+    {
+      "request": {
+        "t": 45360178,
+        "side": "ap",
+        "slot": "0x403f828e0",
+        "seq": 15141,
+        "ptr": "0x5615fd880",
+        "n": 28,
+        "dst": "0x92840747",
+        "src": "0x81cf61d2",
+        "status": 1,
+        "read": 45368955,
+        "ret": 45369871,
+        "data": "0d2019011c0001800101000000000000",
+        "rc": 0,
+        "received": 28,
+        "segments": 1,
+        "read_seq": 2243,
+        "ret_seq": 2244
+      },
+      "handler": [
+        [
+          45370727,
+          "0x1c61f8",
+          1
+        ],
+        [
+          45371937,
+          "0x6ad770",
+          1
+        ],
+        [
+          45732802,
+          "0x6ad95a",
+          1
+        ]
+      ],
+      "ordered": true,
+      "reply": {
+        "t": 45743747,
+        "side": "cp",
+        "slot": "0x803f83040",
+        "seq": 2305,
+        "ptr": "0x1d17b00",
+        "n": 12,
+        "dst": "0x81cf61d2",
+        "src": "0x92840747",
+        "status": 1,
+        "read": 45744508,
+        "ret": 45744829,
+        "data": "0d2019110c00018000000000",
+        "rc": 0,
+        "received": 12,
+        "segments": 1,
+        "read_seq": 15189,
+        "ret_seq": 15190
+      },
+      "ap_calls": [
+        {
+          "t": 45359974,
+          "op": "send",
+          "dst": "0x92840747",
+          "src": "0x81cf61d2",
+          "lr": "0x7f5cdd9418"
+        },
+        {
+          "t": 45360719,
+          "op": "wait",
+          "dst": "0x81cf61d2",
+          "src": null,
+          "lr": "0x7f5cdd9444"
+        },
+        {
+          "t": 45744924,
+          "op": "free",
+          "dst": "0x81cf61d2",
+          "src": "0x92840747",
+          "lr": "0x7f5cdd9464"
+        }
+      ],
+      "ap_matched": true,
+      "request_edge": {
+        "tx": 45360509,
+        "rx": 45360514,
+        "irq": 45360520,
+        "seq": 112,
+        "level": 0,
+        "receiver": "cp"
+      },
+      "reply_edge": {
+        "tx": 45744307,
+        "rx": 45744321,
+        "irq": 45744328,
+        "seq": 127,
+        "level": 1,
+        "receiver": "ap"
+      }
+    },
+    {
+      "request": {
+        "t": 45772891,
+        "side": "ap",
+        "slot": "0x403f830a0",
+        "seq": 15199,
+        "ptr": "0x5615fd8c0",
+        "n": 28,
+        "dst": "0x92840747",
+        "src": "0x81cf61d4",
+        "status": 1,
+        "read": 45777243,
+        "ret": 45777839,
+        "data": "0d2019011c0001800101000000000000",
+        "rc": 0,
+        "received": 28,
+        "segments": 1,
+        "read_seq": 2316,
+        "ret_seq": 2317
+      },
+      "handler": [
+        [
+          45778529,
+          "0x1c61f8",
+          1
+        ],
+        [
+          45779373,
+          "0x6ad770",
+          1
+        ],
+        [
+          46528942,
+          "0x6ad95a",
+          1
+        ]
+      ],
+      "ordered": true,
+      "reply": {
+        "t": 46569945,
+        "side": "cp",
+        "slot": "0x803f830e0",
+        "seq": 2445,
+        "ptr": "0x1d10a40",
+        "n": 12,
+        "dst": "0x81cf61d4",
+        "src": "0x92840747",
+        "status": 1,
+        "read": 46571202,
+        "ret": 46571351,
+        "data": "0d2019110c00018000000000",
+        "rc": 0,
+        "received": 12,
+        "segments": 1,
+        "read_seq": 20398,
+        "ret_seq": 20399
+      },
+      "ap_calls": [
+        {
+          "t": 45772733,
+          "op": "send",
+          "dst": "0x92840747",
+          "src": "0x81cf61d4",
+          "lr": "0x7f5cdd9418"
+        },
+        {
+          "t": 45773144,
+          "op": "wait",
+          "dst": "0x81cf61d4",
+          "src": null,
+          "lr": "0x7f5cdd9444"
+        },
+        {
+          "t": 46571409,
+          "op": "free",
+          "dst": "0x81cf61d4",
+          "src": "0x92840747",
+          "lr": "0x7f5cdd9464"
+        }
+      ],
+      "ap_matched": true,
+      "request_edge": {
+        "tx": 45773235,
+        "rx": 45773250,
+        "irq": 45773255,
+        "seq": 130,
+        "level": 0,
+        "receiver": "cp"
+      },
+      "reply_edge": {
+        "tx": 46571061,
+        "rx": 46571073,
+        "irq": 46571079,
+        "seq": 155,
+        "level": 1,
+        "receiver": "ap"
+      }
+    },
+    {
+      "request": {
+        "t": 59218277,
+        "side": "ap",
+        "slot": "0x403f82ca0",
+        "seq": 121029,
+        "ptr": "0x5615fd500",
+        "n": 28,
+        "dst": "0x92840747",
+        "src": "0x81cf61d6",
+        "status": 1,
+        "read": 59223319,
+        "ret": 59224218,
+        "data": "0d2019011c0001800101000000000000",
+        "rc": 0,
+        "received": 28,
+        "segments": 1,
+        "read_seq": 6963,
+        "ret_seq": 6964
+      },
+      "handler": [
+        [
+          59225366,
+          "0x1c61f8",
+          1
+        ],
+        [
+          59228296,
+          "0x6ad770",
+          1
+        ],
+        [
+          59474632,
+          "0x6ad95a",
+          1
+        ]
+      ],
+      "ordered": true,
+      "reply": {
+        "t": 59497119,
+        "side": "cp",
+        "slot": "0x803f82040",
+        "seq": 7093,
+        "ptr": "0x1d05b00",
+        "n": 12,
+        "dst": "0x81cf61d6",
+        "src": "0x92840747",
+        "status": 1,
+        "read": 59498338,
+        "ret": 59499329,
+        "data": "0d2019110c00018000000000",
+        "rc": 0,
+        "received": 12,
+        "segments": 1,
+        "read_seq": 131371,
+        "ret_seq": 131372
+      },
+      "ap_calls": [
+        {
+          "t": 59218079,
+          "op": "send",
+          "dst": "0x92840747",
+          "src": "0x81cf61d6",
+          "lr": "0x7f5cdd9418"
+        },
+        {
+          "t": 59218244,
+          "op": "wait",
+          "dst": "0x81cf61d6",
+          "src": null,
+          "lr": "0x7f5cdd9444"
+        },
+        {
+          "t": 59501297,
+          "op": "free",
+          "dst": "0x81cf61d6",
+          "src": "0x92840747",
+          "lr": "0x7f5cdd9464"
+        }
+      ],
+      "ap_matched": true,
+      "request_edge": {
+        "tx": 59218436,
+        "rx": 59218446,
+        "irq": 59218452,
+        "seq": 242,
+        "level": 0,
+        "receiver": "cp"
+      },
+      "reply_edge": {
+        "tx": 59498006,
+        "rx": 59498022,
+        "irq": 59498027,
+        "seq": 17,
+        "level": 1,
+        "receiver": "ap"
+      }
+    }
+  ],
+  "background": [
+    {
+      "request": {
+        "t": 45747520,
+        "side": "ap",
+        "slot": "0x403f83060",
+        "seq": 15193,
+        "ptr": "0x5615fda80",
+        "n": 24,
+        "dst": "0x90030001",
+        "src": "0x810261d2",
+        "status": 1,
+        "read": 45748785,
+        "ret": 45749742,
+        "data": "00db0730c1ffffffc0000000fc08a292",
+        "rc": 0,
+        "received": 24,
+        "segments": 1,
+        "read_seq": 2308,
+        "ret_seq": 2309
+      },
+      "handler": [
+        [
+          45750902,
+          "0x4967b4",
+          2
+        ],
+        [
+          45751063,
+          "0x496cbe",
+          2
+        ],
+        [
+          49251668,
+          "0x497c20",
+          2
+        ],
+        [
+          49251707,
+          "0xaf21b2",
+          2
+        ],
+        [
+          49251728,
+          "0x498d0c",
+          2
+        ]
+      ],
+      "changes": [
+        [
+          45751097,
+          "0x496ccc",
+          "0x1d17e48",
+          "0xffffffc1"
+        ],
+        [
+          45751269,
+          "0x494ee0",
+          "0x19154e0",
+          "0x3007"
+        ],
+        [
+          45751270,
+          "0x494ee4",
+          "0x19d1777",
+          "0x1"
+        ],
+        [
+          46503657,
+          "0x494f96",
+          "0x19154e0",
+          "0x3007"
+        ],
+        [
+          46503658,
+          "0x494f98",
+          "0x19154e4",
+          "0x0"
+        ],
+        [
+          48127673,
+          "0xaeeb40",
+          "0x19154e4",
+          "0x57"
+        ],
+        [
+          49017108,
+          "0xaeeb40",
+          "0x19154e4",
+          "0x0"
+        ],
+        [
+          49017200,
+          "0xaeebc0",
+          "0x19d1777",
+          "0x0"
+        ]
+      ],
+      "reply": {
+        "t": 49256633,
+        "side": "cp",
+        "slot": "0x803f83860",
+        "seq": 3308,
+        "ptr": "0x1cef440",
+        "n": 12,
+        "dst": "0x810261d2",
+        "src": "0x90030001",
+        "status": 1,
+        "read": 49258485,
+        "ret": 49258863,
+        "data": "01000730c1ffffff00f00000",
+        "rc": 0,
+        "received": 12,
+        "segments": 1,
+        "read_seq": 36235,
+        "ret_seq": 36236
+      },
+      "ap_calls": [
+        {
+          "t": 45747260,
+          "op": "send",
+          "dst": "0x90030001",
+          "src": "0x810261d2",
+          "lr": "0x7f8ae8acdc"
+        },
+        {
+          "t": 45748688,
+          "op": "wait",
+          "dst": "0x810261d2",
+          "src": null,
+          "lr": "0x7f8ae8ad18"
+        },
+        {
+          "t": 49259322,
+          "op": "free",
+          "dst": "0x810261d2",
+          "src": "0x90030001",
+          "lr": "0x7f8ae8ad7c"
+        }
+      ],
+      "ap_matched": true,
+      "request_edge": {
+        "tx": 45748171,
+        "rx": 45748186,
+        "irq": 45748191,
+        "seq": 128,
+        "level": 0,
+        "receiver": "cp"
+      },
+      "reply_edge": {
+        "tx": 49258279,
+        "rx": 49258292,
+        "irq": 49258298,
+        "seq": 53,
+        "level": 1,
+        "receiver": "ap"
+      }
+    }
+  ],
+  "ap_requests": 16957,
+  "ap_posted": 16957,
+  "cp_posted": 7034,
+  "cp_read_and_returned": 7034
+}
