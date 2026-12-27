@@ -2,7 +2,7 @@
 
 **让相机自己决定曝光。** 在电脑上冷启动 Sony ILCE-7RM5 原厂 4.00 的两套系统。把照在同一张标板上的光增强到原来的三倍，协处理器自行测光、缩短曝光，新快门值回传主处理器，虚拟感光面按更新后的设置读出图像。再把光照调回去，原厂任务也会反向调节。
 
-[751 次扫描交互图](docs/v0.9/trace.html) · [20 张关键画面](R5_lab/phase4/peer/proof/v9c/checkpoint-166/index.html) · [硬件交互](docs/v0.9/hardware.md) · [实验发现与反例](docs/v0.9/findings.md) · [11 项验收](R5_lab/phase4/peer/proof/v9c/checkpoint-166/README.md) · [运行与复核](R5_lab/phase4/peer/proof/v9c/checkpoint-166/REPRODUCE.md) · [版本说明](docs/releases/v0.9.md)
+[751 次扫描交互图](https://ottozry.github.io/a7rv-qemu/v0.9/trace.html) · [20 张关键画面](https://ottozry.github.io/a7rv-qemu/v0.9/index.html) · [硬件交互](docs/v0.9/hardware.md) · [实验发现与反例](docs/v0.9/findings.md) · [11 项验收](R5_lab/phase4/peer/proof/v9c/checkpoint-166/README.md) · [运行与复核](R5_lab/phase4/peer/proof/v9c/checkpoint-166/REPRODUCE.md) · [版本说明](docs/releases/v0.9.md)
 
 ![原厂面板第 94 帧。M 档后左拨轮一格，快门刚变为高亮的 1/320，取景仍在显示调整前的传感器数据。](R5_lab/phase4/peer/proof/v9c/checkpoint-166/frames/94.png)
 
@@ -118,7 +118,9 @@ v0.8 已经能拍一张照片再读回来。但在那条路径中，电脑端程
 
 ## 怎样查看和运行
 
-**只看成果**　解压源码，先打开 [751 次扫描交互图](docs/v0.9/trace.html)，拖动时间轴，比对同一时刻的积分行、入射照度、图像地址和扫描结果。GitHub 文件页显示 HTML 源码，请在本地浏览器查看。再打开 [20 张关键画面](R5_lab/phase4/peer/proof/v9c/checkpoint-166/index.html)，用左右方向键逐张比较。无需安装模拟器。使用 Python 3.10+ 在仓库根目录执行 `python -I -B docs/v0.9/verify_public.py` 可核对公开数据。完整运行日志和内存快照另存于实验机。
+**在线查看**　打开 [751 次扫描交互图](https://ottozry.github.io/a7rv-qemu/v0.9/trace.html)，拖动时间轴，比对同一时刻的积分行、入射照度、图像地址和扫描结果。打开 [20 张关键画面](https://ottozry.github.io/a7rv-qemu/v0.9/index.html)，用左右方向键逐张比较。无需安装模拟器。也可以从[实录首页](https://ottozry.github.io/a7rv-qemu/)浏览历版演示。
+
+**离线查看**　下载并完整解压 [v0.9 展示包](https://github.com/Ottozry/a7rv-qemu/releases/download/v0.9/a7rv-v0.9-viewer.zip)，用浏览器打开 `index.html`。如需检查数据，请在源码根目录用 Python 3.10+ 执行 `python -I -B docs/v0.9/verify_public.py`。完整运行日志和内存快照另存于实验机。
 
 **启动原厂系统**　需自行准备有权使用的 4.00 固件、工厂配置、光场、WSL 与配套构建。仅有源码还无法启动系统。依赖、所需磁盘空间与限制见[环境说明](R5_lab/phase4/peer/proof/v9c/checkpoint-166/REPRODUCE.md)。
 

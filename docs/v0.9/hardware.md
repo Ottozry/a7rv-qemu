@@ -1,6 +1,6 @@
 # 机身内部怎样协作 · 从输入触点到面板
 
-[返回首页](../../README.md) · [48 条硬件事件摘录](hardware-events.tsv) · [逐次查看 751 次扫描](trace.html) · [原厂运行规律](findings.md)
+[返回首页](../../README.md) · [48 条硬件事件摘录](hardware-events.tsv) · [逐次查看 751 次扫描](https://ottozry.github.io/a7rv-qemu/v0.9/trace.html) · [原厂运行规律](findings.md)
 
 第 166 组运行了 4.00 的原厂 AP 和 CP 程序。我们可以跟踪驱动访问、任务调度和设备模型收到的请求，并据此复原接口之间的关系。下图中的引脚是**虚拟板中的 GPIO 组号与位号**，不能直接用作实体主板测试点。物理走线、电压、传感器型号和电源时序仍需实物核验。
 
@@ -83,7 +83,7 @@ AP、CP 使用各自的内存。PCIe 窗口让 DMA 按描述符传送数据。�
 
 原厂菜单期间有 34 次扫描仍能在 R4 找到图像，但最终面板的取景开口为零。MENU 返回后，第 137、139、141 次 LCD 扫描分别关联 ADC 183、185、187。诊断黑屏时可以依次检查面板使能、VPH 读地址、同槽最近完成的写入、菜单遮挡与面板输出。
 
-[DSI 命令](../../R5_lab/phase4/peer/v9c/dsi.inc) · [面板相位](../../R5_lab/phase4/peer/v9c/panel-time.h) · [扫描设备](../../R5_lab/phase4/peer/v9c/scanout.inc) · [屏幕实录](../../R5_lab/phase4/peer/proof/v9c/checkpoint-166/index.html)
+[DSI 命令](../../R5_lab/phase4/peer/v9c/dsi.inc) · [面板相位](../../R5_lab/phase4/peer/v9c/panel-time.h) · [扫描设备](../../R5_lab/phase4/peer/v9c/scanout.inc) · [屏幕实录](https://ottozry.github.io/a7rv-qemu/v0.9/index.html)
 
 ## 记录如何复查
 

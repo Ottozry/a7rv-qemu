@@ -2,7 +2,7 @@
 
 **通过。** ILCE-7RM5 4.00 在 `166-stock-tour` 的同一次双板冷启动中，用原厂任务完成了取景调度、菜单往返、M 模式快门调节与自动测光反馈。上述链路评为 **L4**。第 166 组到此停止。累计 166/328 组、175 次实际启动，余 162 组未使用。
 
-[看 20 张面板实录](index.html)　[11 项判定](acceptance.json)　[启动、复核与重建](REPRODUCE.md)　[运行记录](records/ledger.tsv)
+[看 20 张面板实录](https://ottozry.github.io/a7rv-qemu/v0.9/index.html)　[11 项判定](acceptance.json)　[启动、复核与重建](REPRODUCE.md)　[运行记录](records/ledger.tsv)
 
 ## 在已配置的实验机使用
 

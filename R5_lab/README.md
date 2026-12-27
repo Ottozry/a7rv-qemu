@@ -6,7 +6,7 @@
 
 在已经具备原厂输入、光场和配套构建的实验机上，双击 [启动 A7R V v0.9.cmd](<启动 A7R V v0.9.cmd>)。等待英文首设完成。按 5 切 M 档，按 [ 或 ] 操作后左拨轮，M 进出菜单。临时机身只供隔离实验。虚拟卡、成片和回放请使用保留的 v0.8 兼容入口。
 
-无固件时可打开[关键画面](phase4/peer/proof/v9c/checkpoint-166/index.html)。从上一层目录运行公开版复核程序。
+无固件时可打开[关键画面](https://ottozry.github.io/a7rv-qemu/v0.9/index.html)。从上一层目录运行公开版复核程序。
 
 ## v0.8 兼容版
 
@@ -19,6 +19,6 @@
 
 本版通过了原厂 4.00 的五次拍摄、六份原件与两次冷启动回放核对。虚拟传感器、编码、卡设备和回放解码由模拟器提供。ARW 使用 14 位未压缩 RGGB 数据，回放读取其内嵌预览。图像输入为普通图片，输出 ARW 便于调试。视频或摄像头输入只支持取景尺寸的 JPEG。
 
-[使用说明与限制](phase4/peer/v0.8.md)　·　[查看虚拟机界面与样片](phase4/peer/proof/v8/index.html)　·　[纯 RAW 样片](https://github.com/Ottozry/a7rv-qemu/releases/download/v0.8/a7rv-v0.8-ARW.zip)　·　[阶段计划](ROADMAP.md)
+[使用说明与限制](phase4/peer/v0.8.md)　·　[查看虚拟机界面与样片](https://ottozry.github.io/a7rv-qemu/v0.8/index.html)　·　[纯 RAW 样片](https://github.com/Ottozry/a7rv-qemu/releases/download/v0.8/a7rv-v0.8-ARW.zip)　·　[阶段计划](ROADMAP.md)
 
 ![v0.8 重新开机后，原厂界面回放第二张纯 RAW 照片](phase4/peer/proof/v8/play-2-window.png)
