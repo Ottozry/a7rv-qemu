@@ -1,0 +1,38 @@
+[
+  {
+    "SourceFile": "proof/v8/samples/ARW/DSC00001.ARW",
+    "Validate": "OK",
+    "FileType": "ARW",
+    "FileFormat": "ARW 4.0",
+    "RAWFileType": "Uncompressed RAW",
+    "SonyRawFileType": "Sony Uncompressed 14-bit RAW",
+    "SonyModelID": "ILCE-7RM5",
+    "SonyCropTopLeft": "32 20",
+    "SonyCropSize": "9504 6336",
+    "ImageWidth": 9600,
+    "ImageHeight": 6376,
+    "PreviewImage": "(Binary data 214511 bytes, use -b option to extract)",
+    "BitsPerSample": 16,
+    "Make": "SONY",
+    "Model": "ILCE-7RM5",
+    "BlackLevel": "512 512 512 512"
+  },
+  {
+    "SourceFile": "proof/v8/samples/ARW/DSC00002.ARW",
+    "Validate": "OK",
+    "FileType": "ARW",
+    "FileFormat": "ARW 4.0",
+    "RAWFileType": "Uncompressed RAW",
+    "SonyRawFileType": "Sony Uncompressed 14-bit RAW",
+    "SonyModelID": "ILCE-7RM5",
+    "SonyCropTopLeft": "32 20",
+    "SonyCropSize": "9504 6336",
+    "ImageWidth": 9600,
+    "ImageHeight": 6376,
+    "PreviewImage": "(Binary data 214487 bytes, use -b option to extract)",
+    "BitsPerSample": 16,
+    "Make": "SONY",
+    "Model": "ILCE-7RM5",
+    "BlackLevel": "512 512 512 512"
+  }
+]

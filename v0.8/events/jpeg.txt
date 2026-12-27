@@ -1,0 +1,105 @@
+r5_261226_152140_e5b811
+
+[power.tsv]
+0.011	slot1 blank
+0.039	loaded 4f54005aaef6e3195054bc178adc5531fecb5a14bc4a53daac1d526b5710ec86
+6.770	cp7 RTOS initialized, ARM jobs ready
+43.417	slot1 saved ee1d7b3695a9009294f5b69c1dd3f79c50558567e168aec2bad9a73879d59d63 photos=1
+81.157	slot1 saved 0e9b07f6cad22a7056e99dfa295e19c1adffbb864111b71141a80bfb4989b4ba photos=2
+105.361	slot1 saved 709489a574fa4fa5e4ac7a8efd792253bcb8f1a8f0715946825166abc9116b61 photos=3
+116.223	slot1 saved 709489a574fa4fa5e4ac7a8efd792253bcb8f1a8f0715946825166abc9116b61 photos=3
+118.914	saved 5d12a34aae90abfd1b2700e9d5c91233fcfafc568d2ed2b5717915b148554932
+
+[events.tsv]
+28.38	open screen: scr0039_boot -> rep_boot
+28.64	open screen: rep_boot -> rep_shooting
+28.64	open screen: rep_shooting -> scr0132_0001
+30.17	open screen: scr0132_0001 -> scr0008_0003
+30.68	open screen: scr0008_0003 -> rep_shooting
+30.68	open screen: rep_shooting -> scr0132_0001
+58.55	open screen: scr0132_0001 -> rep_menu
+58.80	open screen: rep_menu -> scr7001_1003
+61.60	open screen: scr7001_1003 -> scr7223_1001
+67.70	open screen: scr7223_1001 -> scr7001_1005
+73.79	open screen: scr7223_1001 -> rep_menu
+73.79	open screen: rep_menu -> scr7001_1003
+75.31	open screen: scr7001_1003 -> rep_shooting
+75.31	open screen: rep_shooting -> scr0132_0001
+84.73	open screen: scr0132_0001 -> rep_menu
+84.73	open screen: rep_menu -> scr7001_1003
+86.26	open screen: scr7001_1003 -> scr7223_1001
+92.35	open screen: scr7223_1001 -> scr7001_1005
+98.45	open screen: scr7223_1001 -> rep_menu
+98.45	open screen: rep_menu -> scr7001_1003
+99.74	open screen: scr7001_1003 -> rep_
+99.99	open screen: scr7001_1003 -> rep_shooting
+99.99	open screen: rep_shooting -> scr0132_0001
+115.99	open screen: scr0132_0001 -> scr0039_shutdown
+116.25	open screen: scr0039_shutdown -> scr0039_boot
+118.03	open screen: scr0039_boot -> rep_boot
+118.28	open screen: rep_boot -> rep_shooting
+118.28	open screen: rep_shooting -> scr0132_0001
+
+[guest.log]
+R5_SD8 476 RTC read=2 2026-12-26 15:22 zone=480
+R5_SD8 476 RTC read=2 2026-12-26 15:22 zone=480
+R5_SD8 476 RTC read=2 2026-12-26 15:22 zone=480
+R5_SD8 476 RTC read=2 2026-12-26 15:22 zone=480
+R5_SD8 476 Fsys_Mount /nondev/rm3 0x300 drive=0x41 rc=0
+R5_SD8 476 S1 AP state=1
+R5_SD8 476 S2 AP state=1 gate=1 drive=65 pending=0
+R5_SD8 476 AP clock state=0 shutter_inhibit=0
+R5_SD8 476 S2 model 051d=0 jh=0 aspect=0 format=3 raw=5 quality=1 slot1=0
+R5_SD8 476 S2 AP state=0 gate=1 drive=65 pending=1
+R5_SD8 476 S1 AP state=0
+R5_SD8 476 photo seq=1 file=A:/DCIM/100MSDCF/DSC00001.JPG bytes=3898669 verified=1
+R5_SD8 476 sidb parse rc=0 media=0x1000 slot=0 kind=0 date=2026 dir=0 fn=0
+R5_SD8 476 sidb issue rc=0 uid=0x41020001
+R5_SD8 476 sidb update rc=0
+R5_SD8 476 sidb flush rc=0
+R5_SD8 476 sidb select rc=0 uid=0x41020001 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=
+R5_SD8 476 snapshot bytes=13660160 reason=2 rc=0
+R5_SD8 476 capture seq=1 status=0
+R5_SD8 476 S1 AP state=1
+R5_SD8 476 S2 AP state=1 gate=1 drive=65 pending=0
+R5_SD8 476 AP clock state=0 shutter_inhibit=0
+R5_SD8 476 S2 model 051d=1 jh=0 aspect=0 format=3 raw=5 quality=1 slot1=0
+R5_SD8 476 S2 AP state=0 gate=1 drive=65 pending=1
+R5_SD8 476 S1 AP state=0
+R5_SD8 476 photo seq=2 file=A:/DCIM/100MSDCF/DSC00002.JPG bytes=2254539 verified=1
+R5_SD8 476 sidb parse rc=0 media=0x1000 slot=0 kind=0 date=2026 dir=0 fn=0
+R5_SD8 476 sidb issue rc=0 uid=0x41020004
+R5_SD8 476 sidb update rc=0
+R5_SD8 476 sidb flush rc=0
+R5_SD8 476 sidb select rc=0 uid=0x41020004 jpg=A:/DCIM/100MSDCF/DSC00002.JPG arw=
+R5_SD8 476 snapshot bytes=15917056 reason=2 rc=0
+R5_SD8 476 capture seq=2 status=0
+R5_SD8 476 S1 AP state=1
+R5_SD8 476 S2 AP state=1 gate=1 drive=65 pending=0
+R5_SD8 476 AP clock state=0 shutter_inhibit=0
+R5_SD8 476 S2 model 051d=2 jh=0 aspect=0 format=3 raw=5 quality=1 slot1=0
+R5_SD8 476 photo seq=3 file=A:/DCIM/100MSDCF/DSC00003.JPG bytes=1471352 verified=1
+R5_SD8 476 sidb parse rc=0 media=0x1000 slot=0 kind=0 date=2026 dir=0 fn=0
+R5_SD8 476 sidb issue rc=0 uid=0x41020006
+R5_SD8 476 sidb update rc=0
+R5_SD8 476 sidb flush rc=0
+R5_SD8 476 sidb select rc=0 uid=0x41020006 jpg=A:/DCIM/100MSDCF/DSC00003.JPG arw=
+R5_SD8 476 S2 AP state=0 gate=1 drive=65 pending=1
+R5_SD8 476 S1 AP state=0
+R5_SD8 476 snapshot bytes=17399808 reason=2 rc=0
+R5_SD8 476 capture seq=3 status=0
+R5_SD8 476 snapshot bytes=17399808 reason=1 rc=0
+R5_SD8 476 Fsys_Mount /nondev/rm3 0x300 drive=0 rc=0x80000021
+
+[dial.log]
+AP8 2602980 a=51704998 b=1 c=496eab70 1c9c5c4 1bd9434 21e1cd4 1ec6a38 1ec7624 1ec78a4 1801edc 17ff078 3702ad0
+AP8 2602980 a=51704998 b=2 c=496eab70 1c9c5c4 1bd9434 21e1cd4 1ec6a38 1ec7624 1ec78a4 1801edc 17ff078 3702ad0
+
+[gpe.log]
+SD8_EXPOSE seq=1 frame=242 640x426 sensor=4266a106 ap=52 av=560 tv=100 iso=160
+SD8_EXPOSE seq=2 frame=746 640x426 sensor=4266a106 ap=191 av=560 tv=100 iso=160
+SD8_EXPOSE seq=3 frame=968 640x426 sensor=4266a106 ap=262 av=560 tv=100 iso=160
+LINK_DECLINED n=5463 dst=9004015e src=803061d1 rc=-6
+LINK_DMA_SUM w0=6867 r0=1104 r4=1 w5=354 fault=0
+IM_SUM sent=8 ack=8 ap_read=6 fail=0 frames=1259 commits=348 params=37 turns=0 drops=0 warnings=0 pending=0
+LINK_SUM accepted=5763 handled=5121 unmodeled=642 done=1104 negative=0 bells=6868 irq=5669/0 presents=348 stopped=0

@@ -1,0 +1,1368 @@
+{
+  "run": "166-stock-tour",
+  "build": {
+    "observer": "de2b935beed89b8350b6e3f87c8c4aa3d89d583d94e275b347799ca72cf31452",
+    "board": "qemu-r5-cp9dual",
+    "executable": "a30bfaf7044fdfcdb61987c8d6778de223b493481cc8103fd7090fdc9c6c20c9",
+    "campaign": "v0.9-c",
+    "external_exposure": false,
+    "service_emulator": false,
+    "elapsed": 685.00302,
+    "requested_seconds": 685.0,
+    "target": "0043d2bd139499e81489dd18b1bdd90cb54d52c76b62e500dc33650f7c42cd6a",
+    "exit": 0,
+    "isolation": "two private boards"
+  },
+  "ap_boot": {
+    "service_proxy": false,
+    "external_exposure": false,
+    "optical_input": {
+      "stationary": false,
+      "steps": "0=4096,16=12288,32=4096",
+      "motion_after": 45
+    },
+    "executable": "a7d608190b045782a61c02fb4b15b7965f06c31bff84502615ee55b5f19a36c8",
+    "lens_injection": false,
+    "external_init": false,
+    "power_write": false,
+    "start_us": 28130448,
+    "end_us": 710146558,
+    "exit": 0,
+    "physical_m_test": true,
+    "observed_us": 682016110
+  },
+  "inputs": {
+    "result.json": "a43cb62f324c96ec84a1ed0407a25d1bca11319140ae4014bcf9360e63d7af8a",
+    "cp.tsv": "da898493ff3c01180f724d727f0dac8b95fc317ff0a2a05931562691f3eb1288",
+    "exceptions.log": "49cc899174c03909116b87d4084bfa5473d6a0760f9f73e0d65c7f6070297aa2",
+    "osal.tsv": "a4634b2ec4ba5f8c6ea660403b14ac5fdbf51c946593e2fd8bd527ff1c47204e",
+    "ap-bus.tsv": "eba7b583c028f57d84eeac2b3efa72cd0d417c06e9115e34a3d5e6290b3a7d21",
+    "cp-bus.tsv": "1dde52426965c75ff85e5ce57e108372cdc17ebd975a2564068dcbc5e15456a2",
+    "actions.tsv": "7f9fab84fc82668e083e253f6c41c8d6a55bb90dcbb254aa5a6a0523b042cdc8",
+    "ap.log": "6a83c733b36961d8746b5944e952b6ce9c40f5b8a647bdea61eb9b060e131fc8"
+  },
+  "reports": {
+    "166-joint.json": "4f46330ab63bac9cda20c69421acb99cb2007d015a4c2d4a53b53d3fb4251c55",
+    "166-imager.json": "f8423906f1a1f78a86ea3faf53f0c2d9cf578f789ed5506232b706e199281827",
+    "tour-166.json": "9cf9667d85f2d1438456df4e6d53bde60e60d70c9b2c5512968ccbcd3303af46"
+  },
+  "cp_image_sha256": "3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8",
+  "trace_sites": {
+    "publish": {
+      "pc": "859b94",
+      "address": "1f0bb6a",
+      "kind": "edge_W"
+    },
+    "correction": {
+      "pc": "855416",
+      "address": "1f0bb6a",
+      "kind": "edge_R"
+    },
+    "result": {
+      "pc": "855446",
+      "address": "1f0bc4a",
+      "kind": "edge_W"
+    },
+    "result_read": {
+      "pc": "854d64",
+      "address": "1f0bc4a",
+      "kind": "edge_R"
+    },
+    "decision": {
+      "pc": "30e454",
+      "address": "1729f9e",
+      "kind": "edge_W"
+    },
+    "component2": {
+      "pc": "30f682",
+      "address": "1729fd2",
+      "kind": "edge_W"
+    },
+    "tv": {
+      "pc": "30f686",
+      "address": "1729fd0",
+      "kind": "edge_W"
+    },
+    "component1": {
+      "pc": "30f68a",
+      "address": "1729fce",
+      "kind": "edge_W"
+    },
+    "component0": {
+      "pc": "30f68e",
+      "address": "1729fcc",
+      "kind": "edge_W"
+    },
+    "copied": {
+      "pc": "31b1e8",
+      "address": "1f0bc7a",
+      "kind": "edge_R"
+    },
+    "converted_input": {
+      "pc": "31ef82",
+      "address": "1729fd0",
+      "kind": "edge_R"
+    },
+    "numerator": {
+      "pc": "865360",
+      "address": "1f0b6e8",
+      "kind": "edge_W"
+    },
+    "denominator": {
+      "pc": "865364",
+      "address": "1f0b6ec",
+      "kind": "edge_W"
+    }
+  },
+  "automatic": [
+    {
+      "idt": {
+        "before": {
+          "frame": 85,
+          "staged": 83,
+          "tx": 25,
+          "lines": 102,
+          "agd": 2064,
+          "lux_q12": 4096,
+          "q16": 49138,
+          "pan": 0,
+          "gate_us": 79652712,
+          "adc_us": 81393645,
+          "dma_us": 82416147,
+          "pick_us": 83291591,
+          "center": 37523,
+          "crop": 18761,
+          "weighted": 10942,
+          "correction": 7,
+          "result": 18535,
+          "gate": 1,
+          "tag_ok": true,
+          "published_us": 83293365,
+          "decision_us": 83294183,
+          "first_field": 174,
+          "r4": "8f987ee2",
+          "scan_us": 82073234
+        },
+        "step": {
+          "frame": 87,
+          "staged": 85,
+          "tx": 27,
+          "lines": 102,
+          "agd": 2064,
+          "lux_q12": 12288,
+          "q16": 49138,
+          "pan": 0,
+          "gate_us": 81393628,
+          "adc_us": 83143023,
+          "dma_us": 84135851,
+          "pick_us": 85002742,
+          "center": 101180,
+          "crop": 50590,
+          "weighted": 28403,
+          "correction": 357,
+          "result": 18886,
+          "gate": 1,
+          "tag_ok": true,
+          "published_us": 85004649,
+          "decision_us": 85005552,
+          "first_field": 178,
+          "r4": "1de7b789",
+          "scan_us": 83801972
+        },
+        "incident_delta": 8192
+      },
+      "previous_tv": {
+        "t": 72548692,
+        "store": 72548720,
+        "task": "19d82e4",
+        "raw": 6239,
+        "num": 1,
+        "den": 320
+      },
+      "cam_ae": {
+        "cpu": 3,
+        "task": "19d82e4",
+        "values": {
+          "publish": 357,
+          "correction": 357,
+          "result": 18886,
+          "result_read": 18886,
+          "decision": 0,
+          "component2": 4096,
+          "tv": 6598,
+          "component1": 4096,
+          "component0": 4096,
+          "copied": 18886,
+          "converted_input": 6598,
+          "numerator": 1,
+          "denominator": 800
+        },
+        "us": {
+          "publish": 85004650,
+          "correction": 85004865,
+          "result": 85004871,
+          "result_read": 85004875,
+          "decision": 85005553,
+          "component2": 85005666,
+          "tv": 85005667,
+          "component1": 85005668,
+          "component0": 85005669,
+          "copied": 85006469,
+          "converted_input": 85006489,
+          "numerator": 85006508,
+          "denominator": 85006508
+        },
+        "table": {
+          "index": 29,
+          "table": "fast",
+          "numerator": 1,
+          "denominator": 800
+        },
+        "signed_correction": 357
+      },
+      "ap_receipt": {
+        "event": {
+          "seq": 12257,
+          "key": "tv",
+          "entered": 86779395,
+          "obj": "cdc5a0",
+          "post": 86779438,
+          "done": 86781339,
+          "same_call": {
+            "data_sp": "7f57b4cd70",
+            "done_sp": "7f57b4ce10",
+            "local_copy": "7f57b4cf20",
+            "data_t": 86780147
+          },
+          "numerator": 1,
+          "denominator": 800,
+          "matches": true
+        },
+        "wire": {
+          "t": 86776932,
+          "seq": 12257,
+          "op": "0x200e",
+          "packet": "06000e20000000000100200320030000",
+          "read": 86778618,
+          "ret": 86778828,
+          "rc": 0
+        },
+        "sender": {
+          "t": 86770980,
+          "key": "tv",
+          "task": "19d9af4",
+          "tick": 62874,
+          "prior": 81,
+          "frame": 93,
+          "delta": 12,
+          "gate_write": 86770989,
+          "gate_value": 93,
+          "first_write": 86771046,
+          "num": 1,
+          "den": 800,
+          "seq": 12257,
+          "matches": true
+        },
+        "ap_completed": true,
+        "sender_and_model": true,
+        "vd": {
+          "t": 85323676,
+          "task": "19d9b4c",
+          "num": 1,
+          "den": 800
+        }
+      },
+      "device": {
+        "source": {
+          "tx": 27,
+          "gate": 85,
+          "gate_t": 81393628,
+          "shr": 1042,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2064,
+          "lines": 102,
+          "ns": 2975000,
+          "q16": 49138,
+          "wire_t": 81343771,
+          "exp_t": 81322667,
+          "gain_t": 81322758,
+          "agc": 3837,
+          "adc": 87,
+          "adc_t": 83143023,
+          "lux_q12": 12288,
+          "pan": 0
+        },
+        "already_programmed": [
+          {
+            "tx": 29,
+            "gate": 87,
+            "gate_t": 83143006,
+            "shr": 1042,
+            "svr": 1,
+            "spl": 1,
+            "agd": 2059,
+            "lines": 102,
+            "ns": 2975000,
+            "q16": 49018,
+            "wire_t": 83091107,
+            "exp_t": 83068854,
+            "gain_t": 83069002,
+            "agc": 3838,
+            "adc": 89,
+            "adc_t": 84860085,
+            "lux_q12": 12288,
+            "pan": 0
+          },
+          {
+            "tx": 31,
+            "gate": 89,
+            "gate_t": 84860067,
+            "shr": 1042,
+            "svr": 1,
+            "spl": 1,
+            "agd": 2059,
+            "lines": 102,
+            "ns": 2975000,
+            "q16": 49018,
+            "wire_t": 84803545,
+            "exp_t": 84771209,
+            "gain_t": 84771822,
+            "agc": 3838,
+            "adc": 91,
+            "adc_t": 86613663,
+            "lux_q12": 12288,
+            "pan": 0
+          }
+        ],
+        "first_post_decision": {
+          "tx": 33,
+          "gate": 91,
+          "gate_t": 86613646,
+          "shr": 1057,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2059,
+          "lines": 87,
+          "ns": 2537500,
+          "q16": 41809,
+          "wire_t": 86565567,
+          "exp_t": 86540554,
+          "gain_t": 86540634,
+          "agc": 3838,
+          "adc": 93,
+          "adc_t": 88378827,
+          "lux_q12": 12288,
+          "pan": 0
+        },
+        "next_gate_opposes_previous": true,
+        "first_response_past_initial": {
+          "tx": 33,
+          "gate": 91,
+          "gate_t": 86613646,
+          "shr": 1057,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2059,
+          "lines": 87,
+          "ns": 2537500,
+          "q16": 41809,
+          "wire_t": 86565567,
+          "exp_t": 86540554,
+          "gain_t": 86540634,
+          "agc": 3838,
+          "adc": 93,
+          "adc_t": 88378827,
+          "lux_q12": 12288,
+          "pan": 0
+        },
+        "first_post_decision_offset": 3,
+        "fixed_scene_adc_sequence": [
+          89,
+          91,
+          93,
+          95,
+          97
+        ]
+      },
+      "ydet_late": {
+        "first_frame": 89,
+        "us": 85285427,
+        "after_tv_us": 278919
+      },
+      "further_reports": [
+        {
+          "idt": {
+            "frame": 93,
+            "staged": 91,
+            "tx": 33,
+            "lines": 87,
+            "agd": 2059,
+            "lux_q12": 12288,
+            "q16": 41809,
+            "pan": 0,
+            "gate_us": 86613646,
+            "adc_us": 88378827,
+            "dma_us": 89388349,
+            "pick_us": 90290646,
+            "center": 89791,
+            "crop": 44895,
+            "weighted": 25493,
+            "correction": 319,
+            "result": 18906,
+            "gate": 1,
+            "tag_ok": true,
+            "published_us": 90293044,
+            "decision_us": 90294093,
+            "first_field": 190,
+            "r4": "ce79927c",
+            "scan_us": 89062553
+          },
+          "cam_ae": {
+            "cpu": 3,
+            "task": "19d82e4",
+            "values": {
+              "publish": 319,
+              "correction": 319,
+              "result": 18906,
+              "result_read": 18906,
+              "decision": 0,
+              "component2": 4096,
+              "tv": 6618,
+              "component1": 4096,
+              "component0": 4096,
+              "copied": 18906,
+              "converted_input": 6618,
+              "numerator": 1,
+              "denominator": 1000
+            },
+            "us": {
+              "publish": 90293046,
+              "correction": 90293383,
+              "result": 90293392,
+              "result_read": 90293397,
+              "decision": 90294094,
+              "component2": 90294239,
+              "tv": 90294245,
+              "component1": 90294247,
+              "component0": 90294248,
+              "copied": 90295354,
+              "converted_input": 90295376,
+              "numerator": 90295395,
+              "denominator": 90295396
+            },
+            "table": {
+              "index": 30,
+              "table": "fast",
+              "numerator": 1,
+              "denominator": 1000
+            },
+            "signed_correction": 319
+          },
+          "ap_receipt": {
+            "event": {
+              "seq": 13914,
+              "key": "tv",
+              "entered": 97169988,
+              "obj": "cdc5a0",
+              "post": 97170003,
+              "done": 97171173,
+              "same_call": {
+                "data_sp": "7f57b4cd70",
+                "done_sp": "7f57b4ce10",
+                "local_copy": "7f57b4cf20",
+                "data_t": 97170537
+              },
+              "numerator": 1,
+              "denominator": 1000,
+              "matches": true
+            },
+            "wire": {
+              "t": 97168329,
+              "seq": 13914,
+              "op": "0x200e",
+              "packet": "06000e20000000000100e803e8030000",
+              "read": 97169147,
+              "ret": 97169581,
+              "rc": 0
+            },
+            "sender": {
+              "t": 97156471,
+              "key": "tv",
+              "task": "19d9af4",
+              "tick": 73260,
+              "prior": 93,
+              "frame": 105,
+              "delta": 12,
+              "gate_write": 97156479,
+              "gate_value": 105,
+              "first_write": 97156481,
+              "num": 1,
+              "den": 1000,
+              "seq": 13914,
+              "matches": true
+            },
+            "ap_completed": true,
+            "sender_and_model": true,
+            "vd": {
+              "t": 90643714,
+              "task": "19d9b4c",
+              "num": 1,
+              "den": 1000
+            }
+          },
+          "sent_after_next_light_step": true
+        }
+      ]
+    },
+    {
+      "idt": {
+        "before": {
+          "frame": 101,
+          "staged": 99,
+          "tx": 41,
+          "lines": 63,
+          "agd": 2053,
+          "lux_q12": 12288,
+          "q16": 30187,
+          "pan": 0,
+          "gate_us": 93641794,
+          "adc_us": 95365003,
+          "dma_us": 96363090,
+          "pick_us": 97151867,
+          "center": 69145,
+          "crop": 34572,
+          "weighted": 20171,
+          "correction": 233,
+          "result": 18936,
+          "gate": 1,
+          "tag_ok": true,
+          "published_us": 97160358,
+          "decision_us": 97161103,
+          "first_field": 206,
+          "r4": "fcf302bb",
+          "scan_us": 96036119
+        },
+        "step": {
+          "frame": 103,
+          "staged": 101,
+          "tx": 43,
+          "lines": 60,
+          "agd": 2075,
+          "lux_q12": 4096,
+          "q16": 29062,
+          "pan": 0,
+          "gate_us": 95364986,
+          "adc_us": 97012842,
+          "dma_us": 97932277,
+          "pick_us": 98693888,
+          "center": 22190,
+          "crop": 11095,
+          "weighted": 6473,
+          "correction": -186,
+          "result": 18538,
+          "gate": 1,
+          "tag_ok": true,
+          "published_us": 98695486,
+          "decision_us": 98696287,
+          "first_field": 210,
+          "r4": "8a7c663a",
+          "scan_us": 97627705
+        },
+        "incident_delta": -8192
+      },
+      "previous_tv": {
+        "t": 90295376,
+        "store": 90295396,
+        "task": "19d82e4",
+        "raw": 6618,
+        "num": 1,
+        "den": 1000
+      },
+      "cam_ae": {
+        "cpu": 3,
+        "task": "19d82e4",
+        "values": {
+          "publish": 65350,
+          "correction": 65350,
+          "result": 18538,
+          "result_read": 18538,
+          "decision": 0,
+          "component2": 4096,
+          "tv": 6250,
+          "component1": 4096,
+          "component0": 4096,
+          "copied": 18538,
+          "converted_input": 6250,
+          "numerator": 1,
+          "denominator": 320
+        },
+        "us": {
+          "publish": 98695487,
+          "correction": 98695683,
+          "result": 98695689,
+          "result_read": 98695692,
+          "decision": 98696288,
+          "component2": 98696393,
+          "tv": 98696393,
+          "component1": 98696394,
+          "component0": 98696395,
+          "copied": 98697114,
+          "converted_input": 98697132,
+          "numerator": 98697149,
+          "denominator": 98697150
+        },
+        "table": {
+          "index": 25,
+          "table": "fast",
+          "numerator": 1,
+          "denominator": 320
+        },
+        "signed_correction": -186
+      },
+      "ap_receipt": {
+        "event": {
+          "seq": 15390,
+          "key": "tv",
+          "entered": 107115071,
+          "obj": "cdc5a0",
+          "post": 107115083,
+          "done": 107116626,
+          "same_call": {
+            "data_sp": "7f57b4cd70",
+            "done_sp": "7f57b4ce10",
+            "local_copy": "7f57b4cf20",
+            "data_t": 107115780
+          },
+          "numerator": 1,
+          "denominator": 320,
+          "matches": true
+        },
+        "wire": {
+          "t": 107099789,
+          "seq": 15390,
+          "op": "0x200e",
+          "packet": "06000e20000000000100400140010000",
+          "read": 107114314,
+          "ret": 107114583,
+          "rc": 0
+        },
+        "sender": {
+          "t": 107099627,
+          "key": "tv",
+          "task": "19d9af4",
+          "tick": 83203,
+          "prior": 105,
+          "frame": 117,
+          "delta": 12,
+          "gate_write": 107099635,
+          "gate_value": 117,
+          "first_write": 107099638,
+          "num": 1,
+          "den": 320,
+          "seq": 15390,
+          "matches": true
+        },
+        "ap_completed": true,
+        "sender_and_model": true,
+        "vd": {
+          "t": 98997863,
+          "task": "19d9b4c",
+          "num": 1,
+          "den": 320
+        }
+      },
+      "device": {
+        "source": {
+          "tx": 43,
+          "gate": 101,
+          "gate_t": 95364986,
+          "shr": 1084,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2075,
+          "lines": 60,
+          "ns": 1750000,
+          "q16": 29062,
+          "wire_t": 95324441,
+          "exp_t": 95300367,
+          "gain_t": 95300439,
+          "agc": 3835,
+          "adc": 103,
+          "adc_t": 97012842,
+          "lux_q12": 4096,
+          "pan": 0
+        },
+        "already_programmed": [
+          {
+            "tx": 45,
+            "gate": 103,
+            "gate_t": 97012826,
+            "shr": 1087,
+            "svr": 1,
+            "spl": 1,
+            "agd": 2059,
+            "lines": 57,
+            "ns": 1662500,
+            "q16": 27392,
+            "wire_t": 96966653,
+            "exp_t": 96945030,
+            "gain_t": 96945856,
+            "agc": 3838,
+            "adc": 105,
+            "adc_t": 98558885,
+            "lux_q12": 4096,
+            "pan": 0
+          },
+          {
+            "tx": 47,
+            "gate": 105,
+            "gate_t": 98558870,
+            "shr": 1090,
+            "svr": 1,
+            "spl": 1,
+            "agd": 2053,
+            "lines": 54,
+            "ns": 1575000,
+            "q16": 25874,
+            "wire_t": 98514497,
+            "exp_t": 98494650,
+            "gain_t": 98494717,
+            "agc": 3839,
+            "adc": 107,
+            "adc_t": 100174086,
+            "lux_q12": 4096,
+            "pan": 0
+          }
+        ],
+        "first_post_decision": {
+          "tx": 49,
+          "gate": 107,
+          "gate_t": 100174071,
+          "shr": 1087,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2064,
+          "lines": 57,
+          "ns": 1662500,
+          "q16": 27460,
+          "wire_t": 100126408,
+          "exp_t": 100107285,
+          "gain_t": 100107361,
+          "agc": 3837,
+          "adc": 109,
+          "adc_t": 101785942,
+          "lux_q12": 4096,
+          "pan": 0
+        },
+        "next_gate_opposes_previous": true,
+        "first_response_past_initial": {
+          "tx": 53,
+          "gate": 111,
+          "gate_t": 103412789,
+          "shr": 1081,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2070,
+          "lines": 63,
+          "ns": 1837500,
+          "q16": 30440,
+          "wire_t": 103361661,
+          "exp_t": 103338387,
+          "gain_t": 103338806,
+          "agc": 3836,
+          "adc": 113,
+          "adc_t": 105167589,
+          "lux_q12": 4096,
+          "pan": 0
+        },
+        "first_post_decision_offset": 3,
+        "fixed_scene_adc_sequence": [
+          105,
+          107,
+          109,
+          111,
+          113
+        ]
+      },
+      "ydet_late": {
+        "first_frame": 107,
+        "us": 100554464,
+        "after_tv_us": 1857314
+      },
+      "further_reports": []
+    }
+  ],
+  "manual": [
+    {
+      "contact": {
+        "edge": "1",
+        "direction": 1,
+        "start": 127973505,
+        "fg0": 128164845,
+        "cp_dial": 128662008,
+        "raw": 1028,
+        "seq": 18688,
+        "ap_input": 128668733,
+        "dial_args": 128742631,
+        "steps": 1,
+        "ap_handler": 128743185
+      },
+      "fields": {
+        "step": "1",
+        "kind": "1",
+        "selector": "4",
+        "m0": "0",
+        "m1": "0",
+        "m2": "1",
+        "dispatch": "1",
+        "swap": "0",
+        "route": "0",
+        "tv_kind": "0",
+        "iso_request": "0",
+        "tv_block": "0",
+        "tv_alt": "1",
+        "av_block": "1",
+        "shift": "1",
+        "tv_requests": "0",
+        "av_requests": "0"
+      },
+      "stages": {
+        "tv_model": {
+          "t": 128745695,
+          "arg": 1
+        },
+        "tv_sequence": {
+          "t": 128752740,
+          "arg": 1
+        },
+        "tv_execute": {
+          "t": 128759673
+        },
+        "tv_pack": {
+          "t": 128760316,
+          "arg": 1
+        }
+      },
+      "command": {
+        "t": 128760610,
+        "key": "tv",
+        "op": "0x401c",
+        "seq": 1754834,
+        "arg": 1,
+        "token": "80000065",
+        "read": 128761470,
+        "ret": 128762057,
+        "rc": 0,
+        "writer": {
+          "t": 128762612,
+          "task": "19d90a4",
+          "pc": "33e1ae",
+          "address": "157ace4",
+          "key": "tv",
+          "tick": 104866,
+          "cpu": 2,
+          "stage": "write",
+          "value": 1,
+          "occurrence": 3
+        },
+        "observed_accumulator_delta": 1,
+        "accepted_arg_matches": true,
+        "reader": {
+          "t": 129105288,
+          "task": "19d82e4",
+          "pc": "861c06",
+          "address": "1653f3c",
+          "key": "tv",
+          "tick": 105208,
+          "cpu": 3,
+          "stage": "read",
+          "value": 1,
+          "occurrence": 74
+        },
+        "before": {
+          "t": 120117744,
+          "task": "19d82e4",
+          "pc": "861c06",
+          "address": "1653f3c",
+          "key": "tv",
+          "tick": 96221,
+          "cpu": 3,
+          "stage": "read",
+          "value": 0,
+          "occurrence": 64
+        },
+        "nearby_cam_ae_stores": [
+          {
+            "t": 129105289,
+            "task": "19d82e4",
+            "pc": "861c0c",
+            "address": "1f0abcc",
+            "key": "tv",
+            "tick": 105208,
+            "cpu": 3,
+            "stage": "delta",
+            "value": 1,
+            "occurrence": 74
+          },
+          {
+            "t": 129105290,
+            "task": "19d82e4",
+            "pc": "861c14",
+            "address": "1f0abd0",
+            "key": "tv",
+            "tick": 105208,
+            "cpu": 3,
+            "stage": "remember",
+            "value": 1,
+            "occurrence": 74
+          }
+        ]
+      },
+      "response": {
+        "start": 129105289,
+        "stop": null,
+        "before": {
+          "t": 116511802,
+          "store": 116511823,
+          "task": "19d82e4",
+          "raw": 6144,
+          "num": 1,
+          "den": 250
+        },
+        "converted": {
+          "t": 129112681,
+          "store": 129112701,
+          "task": "19d82e4",
+          "raw": 6229,
+          "num": 1,
+          "den": 320
+        },
+        "vd": {
+          "t": 129424025,
+          "task": "19d9b4c",
+          "num": 1,
+          "den": 320
+        },
+        "ap_seq": 20625,
+        "ap_done": 139855106,
+        "prior_settings": {
+          "tx": 81,
+          "gate": 139,
+          "gate_t": 128949949,
+          "shr": 1011,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2059,
+          "lines": 133,
+          "ns": 3879167,
+          "q16": 63915,
+          "wire_t": 128894053,
+          "exp_t": 128868924,
+          "gain_t": 128869006,
+          "agc": 3838,
+          "adc": 141,
+          "adc_t": 130703291,
+          "lux_q12": 4096,
+          "pan": 130
+        },
+        "next_settings": {
+          "tx": 83,
+          "gate": 141,
+          "gate_t": 130703274,
+          "shr": 1039,
+          "svr": 1,
+          "spl": 1,
+          "agd": 2059,
+          "lines": 105,
+          "ns": 3062500,
+          "q16": 50459,
+          "wire_t": 130654603,
+          "exp_t": 130631441,
+          "gain_t": 130631523,
+          "agc": 3838,
+          "adc": 143,
+          "adc_t": 132473882,
+          "lux_q12": 4096,
+          "pan": 140
+        },
+        "same_light": true,
+        "exposure_direction_matches": true
+      },
+      "raw_tv_change": 85,
+      "direction_matches_dial": true,
+      "ap_receipt": {
+        "event": {
+          "seq": 20625,
+          "key": "tv",
+          "entered": 139852425,
+          "obj": "cdcdb0",
+          "post": 139852436,
+          "done": 139855106,
+          "same_call": {
+            "data_sp": "7f57b4cd70",
+            "done_sp": "7f57b4ce10",
+            "local_copy": "7f57b4cf20",
+            "data_t": 139853271
+          },
+          "numerator": 1,
+          "denominator": 320,
+          "matches": true
+        },
+        "wire": {
+          "t": 139840895,
+          "seq": 20625,
+          "op": "0x200e",
+          "packet": "06000e20000000000100400140010000",
+          "read": 139851397,
+          "ret": 139851965,
+          "rc": 0
+        },
+        "sender": {
+          "t": 139840652,
+          "key": "tv",
+          "task": "19d9af4",
+          "tick": 115944,
+          "prior": 141,
+          "frame": 153,
+          "delta": 12,
+          "gate_write": 139840690,
+          "gate_value": 153,
+          "first_write": 139840714,
+          "num": 1,
+          "den": 320,
+          "seq": 20625,
+          "matches": true
+        },
+        "ap_completed": true,
+        "sender_and_model": true
+      },
+      "readouts": [
+        {
+          "frame": 141,
+          "staged": 139,
+          "tx": 81,
+          "lines": 133,
+          "agd": 2059,
+          "lux_q12": 4096,
+          "q16": 63915,
+          "pan": 130,
+          "gate_us": 128949949,
+          "adc_us": 130703291,
+          "dma_us": 131752406,
+          "pick_us": 132619227,
+          "center": 48521,
+          "crop": 24260,
+          "weighted": 14465,
+          "correction": 112,
+          "result": 18544,
+          "gate": 1,
+          "tag_ok": true,
+          "published_us": 132621111,
+          "decision_us": 132622065,
+          "first_field": 286,
+          "r4": "ae2b141a",
+          "scan_us": 131409563
+        },
+        {
+          "frame": 143,
+          "staged": 141,
+          "tx": 83,
+          "lines": 105,
+          "agd": 2059,
+          "lux_q12": 4096,
+          "q16": 50459,
+          "pan": 140,
+          "gate_us": 130703274,
+          "adc_us": 132473882,
+          "dma_us": 133525845,
+          "pick_us": 134488199,
+          "center": 38639,
+          "crop": 19319,
+          "weighted": 11417,
+          "correction": 25,
+          "result": 18542,
+          "gate": 1,
+          "tag_ok": true,
+          "published_us": 134503760,
+          "decision_us": 134506353,
+          "first_field": 290,
+          "r4": "2362d878",
+          "scan_us": 133156836
+        }
+      ]
+    }
+  ],
+  "iso_av_commands": [],
+  "timer": {
+    "registered_seconds": {
+      "60": 13,
+      "1800": 3
+    },
+    "requests_1800": [
+      {
+        "t": 163268012,
+        "idx": 1,
+        "seconds": 1800,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 163266801,
+        "pref": 1,
+        "apply_t": 163266829,
+        "applied": 1,
+        "matches_choice": true,
+        "request": {
+          "t": 163268065,
+          "op": "00920118",
+          "arg": 1800,
+          "expected_sender": true,
+          "ack_t": 163268161,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 163268178,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 163268180,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 163314851,
+        "idx": 1,
+        "seconds": 1800,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 163313641,
+        "pref": 1,
+        "apply_t": 163313674,
+        "applied": 1,
+        "matches_choice": true,
+        "request": {
+          "t": 163314876,
+          "op": "00920118",
+          "arg": 1800,
+          "expected_sender": true,
+          "ack_t": 163315009,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 163315026,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 163315028,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      },
+      {
+        "t": 165289470,
+        "idx": 1,
+        "seconds": 1800,
+        "sp": "7f3c3d8840",
+        "expected_caller": true,
+        "source": "sequence_set_power_save_start_time",
+        "pref_t": 165288520,
+        "pref": 1,
+        "apply_t": 165288554,
+        "applied": 1,
+        "matches_choice": true,
+        "request": {
+          "t": 165289492,
+          "op": "00920118",
+          "arg": 1800,
+          "expected_sender": true,
+          "ack_t": 165289644,
+          "transport": 0,
+          "expected_ack": true,
+          "handle_t": 165289720,
+          "handle": "2"
+        },
+        "matches_seconds": true,
+        "done_t": 165289726,
+        "result": 0,
+        "expected_return": true,
+        "registration_verified": true
+      }
+    ],
+    "last_accepted": {
+      "t": 165289470,
+      "idx": 1,
+      "seconds": 1800,
+      "sp": "7f3c3d8840",
+      "expected_caller": true,
+      "source": "sequence_set_power_save_start_time",
+      "pref_t": 165288520,
+      "pref": 1,
+      "apply_t": 165288554,
+      "applied": 1,
+      "matches_choice": true,
+      "request": {
+        "t": 165289492,
+        "op": "00920118",
+        "arg": 1800,
+        "expected_sender": true,
+        "ack_t": 165289644,
+        "transport": 0,
+        "expected_ack": true,
+        "handle_t": 165289720,
+        "handle": "2"
+      },
+      "matches_seconds": true,
+      "done_t": 165289726,
+      "result": 0,
+      "expected_return": true,
+      "registration_verified": true
+    },
+    "shutdown": []
+  },
+  "osd": {
+    "requests": 2879,
+    "replies": 2878,
+    "ends": 2878,
+    "request_to_reply_p95_us": 381124,
+    "max_request_to_reply_us": 527747,
+    "first_open_seq": 14835200,
+    "first_missing": "7001",
+    "common_trace_horizon": 710061342,
+    "common_descriptor_horizon": 710035736,
+    "all_read_and_returned": 2878,
+    "unmatched": 0,
+    "first": {
+      "src": "828061d1",
+      "request": {
+        "t": 43457514,
+        "seq": 8756,
+        "read": 43458305,
+        "ret": 43459027,
+        "rc": 0
+      },
+      "reply": {
+        "t": 43461114,
+        "seq": 875,
+        "read": 43461468,
+        "ret": 43462019,
+        "rc": 0
+      },
+      "reply_word8": "00008418",
+      "request_to_reply_us": 3600,
+      "end": {
+        "t": 43475940,
+        "seq": 13890,
+        "read": 43476812,
+        "ret": 43477491,
+        "rc": 0
+      },
+      "reply_to_end_us": 14826,
+      "ui_recv_before": 43450850,
+      "ui_sp": "7f59798730",
+      "ui_recv_after": 46120619
+    },
+    "last": {
+      "src": "828061d1",
+      "request": {
+        "t": 709960963,
+        "seq": 14830060,
+        "read": 709961838,
+        "ret": 709963258,
+        "rc": 0
+      },
+      "reply": {
+        "t": 710027921,
+        "seq": 111625,
+        "read": 710029054,
+        "ret": 710029530,
+        "rc": 0
+      },
+      "reply_word8": "00008415",
+      "request_to_reply_us": 66958,
+      "end": {
+        "t": 710040313,
+        "seq": 14835194,
+        "read": 710041196,
+        "ret": 710042021,
+        "rc": 0
+      },
+      "reply_to_end_us": 12392,
+      "ui_recv_before": 125564861,
+      "ui_sp": "7f59798730",
+      "ui_recv_after": null
+    },
+    "span_us": 666584507,
+    "max_gap_us": 2858557,
+    "open_tail": {
+      "src": "828061d1",
+      "request": {
+        "t": 710054327,
+        "seq": 14835200,
+        "read": 710055047,
+        "ret": 710055737,
+        "rc": 0
+      },
+      "ui_recv_before": 125564861,
+      "ui_sp": "7f59798730",
+      "ui_recv_after": null,
+      "missing": "7001",
+      "wait_lower_bound_us": 7015
+    }
+  },
+  "sensor": {
+    "counts": {
+      "transfers": 766,
+      "truncated_log_lines": 0,
+      "main_segments": 756,
+      "v_equals_2c6": 383,
+      "predicted_slots": 383,
+      "exp_calls": 383,
+      "gain_calls": 382,
+      "exp_shadow_packer_wire": 383,
+      "gain_shadow_wire": 382,
+      "mode_default_16": 373
+    },
+    "active_setup": [
+      {
+        "cpu": 2,
+        "task": "19d9994",
+        "t": 28162169,
+        "descriptor": "24d506c",
+        "source_v": 2288,
+        "scale": 1,
+        "raw": 1,
+        "flag": 0,
+        "divisor": 2,
+        "computed": 1144,
+        "fields": {
+          "b0": 5568,
+          "b4": 3734,
+          "b8": 0,
+          "bc": 11200,
+          "c2": 1,
+          "c6": 1144,
+          "c8": 1144,
+          "d0": 4270934,
+          "d9": 2,
+          "e4": 1
+        },
+        "matches": true
+      }
+    ],
+    "pending": [],
+    "total_gates": 382,
+    "adc_by_status": {
+      "verified": 381,
+      "no_unique_active_adc": 1
+    },
+    "unique_responses": 27
+  },
+  "limits": [
+    "IDT and later YDET are independent. A late histogram cannot explain an earlier Tv.",
+    "A CP result, its four programmed components and the native table match within one invocation.",
+    "The earliest eligible program is after the decision. Earlier charges are kept visible.",
+    "Device response is linked by wire transaction and gate, not by an invented end-to-end stamp.",
+    "The q16 value, ADC acquisition and response lag are virtual, not real-camera calibration.",
+    "ISO, optical aperture, video and full-system acceptance are separate checks."
+  ]
+}

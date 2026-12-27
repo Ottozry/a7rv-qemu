@@ -1,0 +1,62 @@
+r5_261226_154032_059f87
+
+[power.tsv]
+0.255	slot1 loaded 896ed7402576c39ce41d630d395e91aa185928ea6656549d1d8c7cf40488ecde
+0.280	loaded 88f6d7fc31ec810cd1c16aad4806c666c0e327f143c247aa6ac2bd84c59974b8
+5.927	cp7 RTOS initialized, ARM jobs ready
+42.974	slot1 draining
+54.161	slot1 saved 435600b43d12c1b045d3f0de2a291d02e8792ef95ec9abbdd96133131b9d511e photos=1
+58.103	slot1 saved 435600b43d12c1b045d3f0de2a291d02e8792ef95ec9abbdd96133131b9d511e photos=1
+58.318	slot1 synced
+61.249	saved c390d835ad6322362d6b1173b32c2755ddcea77b44527aa1c7c96375c2dea32b
+
+[events.tsv]
+28.19	open screen: scr0039_boot -> rep_boot
+28.45	open screen: rep_boot -> rep_shooting
+28.70	open screen: rep_shooting -> scr0132_0001
+58.84	open screen: scr0132_0001 -> scr0039_shutdown
+59.86	open screen: scr0039_shutdown -> scr0039_boot
+
+[guest.log]
+R5_SD8 476 RTC read=2 2026-12-26 15:40 zone=480
+R5_SD8 476 RTC read=2 2026-12-26 15:40 zone=480
+R5_SD8 476 RTC read=2 2026-12-26 15:40 zone=480
+R5_SD8 476 RTC read=2 2026-12-26 15:40 zone=480
+R5_SD8 476 Fsys_Mount /nondev/rm3 0x300 drive=0x41 rc=0
+R5_SD8 476 playback select media=0x1000 uid=0x41020001 caller=0x3579f94 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=A:/DCIM/100MSDCF/DSC00001.ARW
+R5_SD8 476 playback select media=0x1000 uid=0x41020001 caller=0x3579f94 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=A:/DCIM/100MSDCF/DSC00001.ARW
+R5_SD8 476 playback ReadStillImage index=0
+[   25.484173] ERROR:pcie_set_link: cuR5_SD8 476 playback select media=0xffffffff uid=0x41020001 caller=0x9796640 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=A:/DCIM/100MSDCF/DSC00001.ARWrrent Link Speed does
+R5_SD8 476 playback read returns 0
+R5_SD8 476 playback select media=0xffffffff uid=0x41020001 caller=0x9798d34 jpg=A:/DCIM/100MSDCF/DSC00001.JPG arw=A:/DCIM/100MSDCF/DSC00001.ARW
+R5_SD8 476 S1 AP state=1
+R5_SD8 476 S2 AP state=1 gate=1 drive=65 pending=0
+R5_SD8 476 AP clock state=0 shutter_inhibit=0
+R5_SD8 476 S2 model 051d=0 jh=0 aspect=0 format=0 raw=0 quality=4 slot1=0
+R5_SD8 476 S2 AP state=0 gate=1 drive=65 pending=1
+R5_SD8 476 S1 AP state=0
+R5_SD8 476 raw seq=1 file=A:/DCIM/100MSDCF/DSC00002.ARW bytes=122644480 verified=1
+R5_SD8 476 ARW view source=A:/DCIM/100MSDCF/DSC00002.ARW offset=10752 bytes=214487 rc=0
+R5_SD8 476 sidb parse rc=0 media=0x1000 slot=0 kind=0 date=2026 dir=0 fn=0
+R5_SD8 476 sidb issue rc=0 uid=0x41020005
+R5_SD8 476 sidb update rc=0
+R5_SD8 476 sidb flush rc=0
+R5_SD8 476 sidb select rc=0 uid=0x41020005 jpg= arw=A:/DCIM/100MSDCF/DSC00002.ARW
+R5_SD8 476 snapshot bytes=250773504 reason=2 rc=0
+R5_SD8 476 capture seq=1 status=0
+R5_SD8 476 snapshot bytes=250773504 reason=1 rc=0
+R5_SD8 476 Fsys_Mount /nondev/rm3 0x300 drive=0 rc=0x80000021
+
+[dial.log]
+AP8 capture_inhibit=1
+AP8 read_still_result=0
+AP8 capture_inhibit=0
+AP8 shutter_inhibit=0
+AP8 capture_inhibit=1
+
+[gpe.log]
+SD8_EXPOSE seq=1 frame=209 640x426 sensor=4266a106 ap=44 av=560 tv=100 iso=160
+LINK_DECLINED n=2057 dst=9004015e src=803061d0 rc=-6
+LINK_DMA_SUM w0=2847 r0=641 r4=1 w5=166 fault=0
+IM_SUM sent=7 ack=7 ap_read=6 fail=0 frames=643 commits=163 params=28 turns=0 drops=0 warnings=0 pending=0
+LINK_SUM accepted=2206 handled=1920 unmodeled=286 done=641 negative=0 bells=2848 irq=2147/0 presents=163 stopped=0

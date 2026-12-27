@@ -1,0 +1,13 @@
+OK   原厂 4.00 5eeab473ef2aa9270034 prior copy on first boot
+OK   Hearts-Ace 4.83 · 上游应用 ff0c3c693a955ee42ea4 empty
+OK   Hearts-Ace 4.83 · 画幅修正 b4ee85606417e3c7d2c7 empty
+OK   Hearts-Ace 4.83 · 原厂资源 78dc2a2063063a7ccaa9 empty
+sd-observer.so 24f17ed896427117a463097dbaf62413346f2523e262ffac80b9a3764072435d
+qemu-r5-v8 dac777f599bb57e4c00b88174bdebc1237cde864af8c8f95781f8fe8276950d2
+qemu-r5-cp7 d7692772be22ed0d3ab0aba45c8e7380f302b8872ef5aa200442354eaa6a46d3
+sd8.cpio bccaec6cc0e7d2447c871c5c03983f2b7261211ede0028a087794175e9eece92
+pixels8.so b289841e02767b2a8951a5c191f1cdfc0f3c71ea8cf44eb0580b7000d136ceb6
+cpapp-b.bin 3269bf62426339791fcfbe8529698cd4accbe6c3d2ea61cd7c368a90ab7ee7c8
+cpImg.dat 3b1ecf5bd0ee8359eb9c592a2802967b8f3427b89e1715fb286c82cb8071b098
+libunicorn.so.2 ddb196ec82b52e502c18e4a34478bf7b9f61c83c2ebaa95c74d8ded45a95da9c
+PASS | ILCE-7RM5 v0.8 | AP + CP 4.00 | 4 profiles | SD / ARW / JPEG / Qt / OpenCV 4.9.0

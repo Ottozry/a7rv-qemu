@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>α7R V　取景与曝光实录　/　v0.9</title>
+<style>
+:root{--bg:#e9eff2;--ink:#142336;--muted:#4d6373;--accent:#00605a;--tint:#d6eeea;--film:#1b2934;--mark:#ffd450}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1420px,94vw);margin:0 auto;padding:26px 0 48px}header,nav,.caption,.line,.head,.stepper,.segments{display:flex;align-items:center;gap:16px}
+a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+header{margin-bottom:20px;justify-content:space-between}header strong{font-size:27px;font-weight:650;letter-spacing:-1px}h1,h2,p,figure{margin:0}h1{font-size:clamp(20px,2.1vw,31px);letter-spacing:-.03em;line-height:1.3}header nav{font-size:14px;gap:20px;flex-wrap:wrap}
+.svg-logo{display:block;width:40px;height:36px;color:var(--accent)}.head{gap:12px}
+.viewer{display:grid;grid-template-columns:minmax(0,1fr) minmax(355px,32%);background:white;box-shadow:0 8px 30px #23435a14}
+figure{background:var(--film);color:white;display:flex;flex-direction:column;justify-content:center;min-width:0;position:relative}
+#original{display:grid;place-items:center;flex:1;background:#10171b;width:100%;min-width:0}#lcd{display:block;width:100%;max-height:72vh;aspect-ratio:1024/682;object-fit:contain}
+.caption{padding:10px 17px;justify-content:space-between;color:#d9e3eb;gap:7px;font-size:13px;flex-wrap:wrap}
+.caption b{color:var(--mark);font-weight:600}.caption span:last-child{font-size:12px}
+article{padding:clamp(18px,2vw,33px);display:flex;flex-direction:column;min-width:0}
+h2{font-size:clamp(21px,1.8vw,27px);line-height:1.4;margin:20px 0 8px}p{font-size:15px;line-height:1.78;color:var(--muted)}.segments{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+button{font:inherit;font-size:14px;color:inherit;background:#eef3f5;cursor:pointer;border:0;min-height:39px;padding:6px 10px;border-radius:4px}button[aria-pressed=true]{background:var(--accent);color:white}button:hover:not([disabled]):not([aria-pressed=true]){background:#d6e5e9}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #147aa2;outline-offset:3px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:15px}.steps button{border:1px solid #c6d4da;background:white;min-width:0;font-weight:600}.steps button[aria-pressed=true]{background:var(--tint);border-color:var(--accent);color:#004a45}
+.desc{min-height:135px}dl{display:grid;grid-template-columns:1fr 1fr;gap:12px 8px;margin:16px 0 20px;padding:13px 0;border-block:1px solid #e1eaed}dt{font-size:12px;color:var(--muted)}dd{font-size:18px;font-weight:600;margin:0;line-height:1.5}
+.stepper{justify-content:space-between;gap:6px;margin-top:auto}.stepper button{padding-inline:13px}#idx{font-size:14px;color:var(--muted)}
+.guide{font-size:13px;color:var(--muted);margin:10px 0 18px}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:3vw;margin-top:18px}.proof h2{font-size:19px;margin:0 0 5px}.proof p{font-size:14px;max-width:68ch}.summary{margin:0 0 14px;color:var(--ink);font-size:15px}
+footer{font-size:14px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:21px 0 0;border-top:1px solid #c7d2d8;margin-top:24px}footer nav{flex-wrap:wrap}
+@media(max-width:1050px){.viewer{grid-template-columns:minmax(0,1fr) 316px}article{padding:18px}dl{margin-block:12px}h2{font-size:21px;margin-top:16px}.desc{min-height:100px}p{font-size:14px}}
+@media(max-width:825px){main{padding-top:18px}header{align-items:flex-start;flex-wrap:wrap;gap:8px}.viewer,.proof{display:block}article{padding:17px}.segments{grid-template-columns:repeat(4,1fr)}.segments button{padding-inline:3px}.steps{grid-template-columns:repeat(auto-fit,minmax(50px,1fr));margin-top:12px}.desc{min-height:0}dl{grid-template-columns:repeat(4,1fr)}dd{font-size:15px}.proof section{margin:16px 0}.caption span:last-child{display:none}.guide{display:none}.head{gap:9px}.svg-logo{width:30px;height:30px}}
+@media(max-width:450px){header nav{gap:12px}.caption{font-size:12px;padding:8px 12px}main{width:100%}header,.summary,.proof,footer{margin-inline:16px}h1{font-size:19px}.summary{font-size:14px}.segments button{font-size:13px}.steps{grid-template-columns:repeat(4,1fr)}dl{gap:4px}dd{font-size:14px}dt{font-size:11px}.head strong{font-size:23px}footer{font-size:13px}}
+</style>
+</head>
+<body><main>
+<header><div class="head"><svg viewBox="0 0 40 36" class="svg-logo" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M2 12V4h9m18 0h9v8m0 12v8h-9M11 32H2v-8"/><circle cx="20" cy="18" r="10"/><path d="M20 12v12m-6-6h12" stroke-width="1.6"/></svg><strong>α7R V</strong><h1>取景与曝光实录</h1></div>
+<nav><span>v0.9　原厂 4.00</span><a href="trace.html">751 次扫描交互图</a><a href="https://github.com/Ottozry/a7rv-qemu/blob/main/R5_lab/phase4/peer/proof/v9c/checkpoint-166/README.md">验收报告</a><a href="https://github.com/Ottozry/a7rv-qemu/blob/main/R5_lab/phase4/peer/proof/v9c/checkpoint-166/REPRODUCE.md">复核方法</a></nav></header>
+<p class="summary">第 166 组单次冷启动通过 L4 取景与曝光验收。以下 20 张图直接取自虚拟 LCD 的输出，按操作顺序选取。</p>
+<div class="viewer">
+<figure><a id="original" href="frames/90.png" target="_blank" rel="noopener" title="打开原始尺寸图片"><img id="lcd" width="1024" height="682" style="height:auto" src="frames/90.png" alt="原厂 M 模式取景"></a>
+<div class="caption"><b id="frame">LCD 90</b><span id="clock">开机后 101.811 秒</span><span>1024 × 682　RGB888</span></div></figure>
+<article>
+<div id="sections" class="segments" role="group" aria-label="按测试项目定位"></div>
+<div class="steps" id="choices" role="group" aria-label="切换本项的 LCD 扫描编号"></div>
+<div class="desc" aria-live="polite"><h2 id="title"></h2><p id="body"></p></div>
+<dl><div><dt>画面来源</dt><dd id="src"></dd></div><div><dt id="st">快门显示</dt><dd id="tv"></dd></div><div><dt>积分行数</dt><dd id="lines"></dd></div><div><dt>场景位移</dt><dd id="pan"></dd></div></dl>
+<div class="stepper"><button id="prev">← 上一张</button><span id="idx"></span><button id="next">下一张 →</button></div>
+</article></div>
+<div class="guide">左右方向键逐张查看，点击画面可打开原图。右侧数字按钮代表 LCD 扫描编号。时间按宿主计，图片间隔不相等。</div>
+<div class="proof">
+<section><h2>用同一位置比较快门效果</h2><p>切换<a href="#93">第 93 张</a>与<a href="#157">第 157 张</a>。两次取景都向侧面移动了 120 列，照明相同。原厂快门改变后，虚拟传感器的积分从 133 行减为 105 行，输出均值从 51.72 降至 40.97。</p></section>
+<section><h2>速度和验证范围</h2><p>连续四核调度记录覆盖 681.184 秒。751 次取景扫描横跨 638.297 宿主秒，虚拟显示时钟前进 25.025 秒。当前为灰度场景，约每秒 1.18 次面板扫描。拍照写卡、独立 ISO 和镜头光圈另行验收。</p></section>
+</div>
+<footer><nav><a href="system/tasks.tsv">任务表</a><a href="proof/exposure.json">曝光时序</a><a href="proof/display.json">显示证据</a><a href="samples.json">采样与摘要</a></nav><span>原始运行　166-stock-tour</span></footer>
+<noscript>请启用本地 JavaScript，或打开 frames 文件夹逐张查看。</noscript>
+</main>
+<script>
+const data=[{"elapsed":50.679,"field":160,"lines":103,"n":32,"pan":0,"rgb":"bebce2833c4b353c4609da50a1e725720ba1c3505906427a3bb69b8b83ec0696","source":78,"tv":"1/320","txt":["照明基准","取景中的快门为 1/320。虚拟光源保持静止，使用本机 ARW 的线性灰度数据。"]},{"elapsed":61.315,"field":184,"lines":102,"n":44,"pan":0,"rgb":"48bdd882040f4539d4792353e72ee69043520c5689b8ee31d6691c2966b4b9f8","source":87,"tv":"1/800","txt":["入射光增至三倍","第 87 次读出保持上次的积分与增益。原厂加权测光由 10,942 增至 28,403，画面已显示 1/800。"]},{"elapsed":67.494,"field":198,"lines":73,"n":51,"pan":0,"rgb":"0f0a3e48815d7240c28147484afac721ce920c37150c2a1cd815ad7324744e15","source":97,"tv":"1/1000","txt":["继续缩短曝光","原厂再次调整至 1/1000。传感器积分随原厂写入的寄存器改变，强光下输出均值开始回落。"]},{"elapsed":74.891,"field":216,"lines":57,"n":60,"pan":0,"rgb":"95c138400cf9786e4eee916ec3926f748d67adcc883428627a12de7cb7daf768","source":105,"tv":"1/320","txt":["恢复原照度","第 103 次读出后原厂计算恢复至 1/320。前面的设置仍在队列中，第 109 次读出起像素逐步回升。"]},{"elapsed":101.811,"field":276,"lines":133,"n":90,"pan":100,"rgb":"9625709c30989decec5234f7f2bc0b8a29b7be48edea6501a533f996b2ab6b4c","source":135,"tv":"1/250","txt":["切到 M 模式","机身模式盘切到 M。下方 1/250 由原厂协处理器绘制。镜头没有接入，光圈显示为 F--。"]},{"elapsed":104.557,"field":282,"lines":133,"n":93,"pan":120,"rgb":"a055c4a7c07bcb304e040f3cccbe4cfdde1812456f45468357e98a8b45f845dd","source":139,"tv":"1/250","txt":["拨轮前的显示值","快门仍为 1/250。与下一张对照，保持第 139 次传感器读出和同一张取景画面。"]},{"elapsed":105.413,"field":284,"lines":133,"n":94,"pan":120,"rgb":"bf65cf338679e638be91c9553aeff36089e294df17ba61cdea5e4f8faecd3a8a","source":139,"tv":"1/320 highlighted","txt":["快门先变为 1/320","拨动后左拨轮一格。同一张源图上，原厂先高亮新的快门值。此时背景仍使用 133 行积分。"]},{"elapsed":108.065,"field":290,"lines":105,"n":97,"pan":140,"rgb":"325a7355a62a3d95dd2e942bc30e64e4dd876fd37ab9544de8efccd6e87936f0","source":143,"tv":"1/320","txt":["新曝光进入画面","第 143 次读出已改用 105 行积分。前后两次读出的主路增益相同，原厂快门已作用到虚拟传感器。"]},{"elapsed":113.593,"field":302,"lines":105,"n":103,"pan":150,"rgb":"06ce21f6e00844df06ca235aacb2d1da4e9df52a469b30c3a1816923a15b6d97","source":149,"tv":"","txt":["进入原厂菜单","主菜单最初还显示旧值 1/250。应用处理器稍后收到协处理器的快门通知。这个延迟在仿真中可见。"]},{"elapsed":116.161,"field":308,"lines":105,"n":106,"pan":140,"rgb":"ad6d151daf1d428e9bb0a6ca34a4cfd427a3010ded26fc2caabb44fccd7ab6e3","source":151,"tv":"","txt":["菜单收到新值","约 2.57 秒后，菜单展开时已显示 1/320。上一张和本张保留了应用界面更新所用的时间。"]},{"elapsed":128.594,"field":338,"lines":105,"n":121,"pan":60,"rgb":"bc74e63c3ff2efbdddd0c80a6d758aef227c01c3b5a652cfc4c68124bbdf0e02","source":167,"tv":"","txt":["默认节电时间","原厂设置菜单第 53/57 页。此前两组会在闲置后进入节电，默认值为 1 分钟。"]},{"elapsed":134.27,"field":352,"lines":105,"n":128,"pan":30,"rgb":"bd0c516b2ac3a5b6eee284303b78926b0ce2871a1daf8733339adcc76e59c558","source":173,"tv":"","txt":["选择 30 分钟","高亮移动到 30 分钟，圆点仍停在原来的 1 分钟。此时操作还没有提交。"]},{"elapsed":136.814,"field":358,"lines":105,"n":131,"pan":10,"rgb":"b674bd9f2f949be6660be0e44a970b8ae0f9d64dd8f48964ae6e8454fb826b33","source":177,"tv":"","txt":["出现耗电提示","相机提示延长节电等待会增加耗电。默认焦点停在否。"]},{"elapsed":137.55,"field":360,"lines":105,"n":132,"pan":10,"rgb":"5e679a4ee9b96553295a16ad11368d42409ee80acb0160cda44237b8144e5ac1","source":177,"tv":"","txt":["确认修改","向上移动焦点后按下确认。模拟器只传递按键，选择和提示均由原厂菜单处理。"]},{"elapsed":139.125,"field":364,"lines":105,"n":134,"pan":0,"rgb":"fb8c0ba74760543647cc027f74c7b2295ff382e84d155fd85d903c6f213b50f4","source":179,"tv":"","txt":["定时器已登记","菜单返回后可见 30 分钟。原厂提交了 1,800 秒定时请求，收到了有效句柄。本次没有等待它到期。"]},{"elapsed":141.779,"field":370,"lines":105,"n":137,"pan":20,"rgb":"f55be48da1ba61d642a48c0d6a1012473b27028397a1d1f7d56d752493d45484","source":183,"tv":"1/320","txt":["退出菜单","取景恢复。遮挡期间仍有传感器读出。退出后没有再发送按键，继续观察了 542.67 秒。"]},{"elapsed":143.494,"field":374,"lines":105,"n":139,"pan":30,"rgb":"f5dc1b4030cc5ed0b94b04f30eb165ad8a0221727c3f2a4bedd57d644d2f04b5","source":185,"tv":"1/320","txt":["下一次请求","取景中的测试图向侧面移动，画面与相应读出的场景、扫描地址和数据指纹相符。"]},{"elapsed":145.139,"field":378,"lines":105,"n":141,"pan":40,"rgb":"4199c8f33e7150aa00407f3cd491fd3c197ef68a239e78148a76749dd1afff79","source":187,"tv":"1/320","txt":["连续刷新","第 137、139、141 次扫描分别呈现三次新采集的画面。右侧的场景位移来自传感器输入记录。"]},{"elapsed":158.578,"field":410,"lines":105,"n":157,"pan":120,"rgb":"561628ef2a4c03c16ad10724b420c6616c062134cd29166f826d5ba9b0c81b45","source":203,"tv":"1/320","txt":["回到同一位置","对照第 93 次扫描，两张图的照度和场景位置相同。积分从 133 降到 105 行，输出均值由 51.72 变为 40.97。"]},{"elapsed":684.449,"field":1650,"lines":105,"n":777,"pan":20,"rgb":"d115f670bcc4f4eacf3175b86e111570660b41d42f4d732c8ff16bc797555d17","source":823,"tv":"1/320","txt":["本次运行的末帧","关停前的最后一张面板扫描。原厂仍在输出图像和显示层，取景快门为 1/320。这张图来自滚动缓冲的最终副本。"]}];
+const groups=[['自动曝光',0,4],['M 快门',4,8],['节电菜单',8,15],['返回取景',15,20]];
+const el=id=>document.getElementById(id);
+const btn=(text,action,parent)=>{let b=document.createElement('button');b.textContent=text;b.onclick=action;el(parent).appendChild(b);return b};
+let index=-1,section=-1;
+const tabs=groups.map(([label,start])=>btn(label,()=>select(start),'sections'));
+function select(i,store=true){
+ if(i<0||i>=data.length)return;
+ const g=groups.findIndex(([name,a,b])=>a<=i&&i<b);
+ if(g!==section){
+   section=g;
+   tabs.forEach((t,k)=>t.setAttribute('aria-pressed',k===g));
+   el('choices').replaceChildren();
+   for(let j=groups[g][1];j<groups[g][2];j++){let x=btn(data[j].n,()=>select(j),'choices');x.setAttribute('aria-label','查看 LCD 第 '+data[j].n+' 次扫描')}
+ }
+ const f=data[i];index=i;
+ Array.from(el('choices').children).forEach((v,k)=>v.setAttribute('aria-pressed',k+groups[g][1]===i));
+ const img=el('lcd');
+ img.src='frames/'+f.n+'.png';img.alt=f.txt[0]+'，第 '+f.n+' 次 LCD 扫描';el('original').href=img.src;
+ el('title').textContent=f.txt[0];el('body').textContent=f.txt[1];
+ el('frame').textContent='LCD '+f.n;el('clock').textContent='开机后 '+f.elapsed.toFixed(3)+' 秒';
+ el('idx').textContent=(i+1)+' / '+data.length;
+ el('src').textContent=g===2?'菜单':'ADC '+f.source;
+ el('st').textContent=g===2?'菜单状态':'快门显示';
+ el('tv').textContent=g===2?['1/250','1/320','1 分钟','选择中','否','是','30 分钟'][i-8]:f.tv.split(' ')[0];
+ el('lines').textContent=g===2?'遮挡':f.lines+' 行';el('pan').textContent=g===2?'遮挡':f.pan+' 列';
+ el('prev').disabled=i===0;el('next').disabled=i===data.length-1;
+ if(store){try{history.replaceState(null,'','#'+f.n)}catch(e){}}
+}
+el('prev').onclick=()=>select(index-1);el('next').onclick=()=>select(index+1);
+addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();select(index+(e.key==='ArrowLeft'?-1:1))}});
+function locate(){const k=data.findIndex(f=>f.n===Number(location.hash.slice(1)));select(k<0?4:k,false)}
+addEventListener('hashchange',locate);document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>document.querySelector('.viewer').scrollIntoView({block:'nearest'})));locate();
+</script>
+</body></html>

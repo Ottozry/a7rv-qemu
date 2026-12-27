@@ -1,0 +1,202 @@
+[
+  {
+    "elapsed": 50.679,
+    "field": 160,
+    "lines": 103,
+    "n": 32,
+    "pan": 0,
+    "rgb": "bebce2833c4b353c4609da50a1e725720ba1c3505906427a3bb69b8b83ec0696",
+    "source": 78,
+    "tv": "1/320"
+  },
+  {
+    "elapsed": 61.315,
+    "field": 184,
+    "lines": 102,
+    "n": 44,
+    "pan": 0,
+    "rgb": "48bdd882040f4539d4792353e72ee69043520c5689b8ee31d6691c2966b4b9f8",
+    "source": 87,
+    "tv": "1/800"
+  },
+  {
+    "elapsed": 67.494,
+    "field": 198,
+    "lines": 73,
+    "n": 51,
+    "pan": 0,
+    "rgb": "0f0a3e48815d7240c28147484afac721ce920c37150c2a1cd815ad7324744e15",
+    "source": 97,
+    "tv": "1/1000"
+  },
+  {
+    "elapsed": 74.891,
+    "field": 216,
+    "lines": 57,
+    "n": 60,
+    "pan": 0,
+    "rgb": "95c138400cf9786e4eee916ec3926f748d67adcc883428627a12de7cb7daf768",
+    "source": 105,
+    "tv": "1/320"
+  },
+  {
+    "elapsed": 101.811,
+    "field": 276,
+    "lines": 133,
+    "n": 90,
+    "pan": 100,
+    "rgb": "9625709c30989decec5234f7f2bc0b8a29b7be48edea6501a533f996b2ab6b4c",
+    "source": 135,
+    "tv": "1/250"
+  },
+  {
+    "elapsed": 104.557,
+    "field": 282,
+    "lines": 133,
+    "n": 93,
+    "pan": 120,
+    "rgb": "a055c4a7c07bcb304e040f3cccbe4cfdde1812456f45468357e98a8b45f845dd",
+    "source": 139,
+    "tv": "1/250"
+  },
+  {
+    "elapsed": 105.413,
+    "field": 284,
+    "lines": 133,
+    "n": 94,
+    "pan": 120,
+    "rgb": "bf65cf338679e638be91c9553aeff36089e294df17ba61cdea5e4f8faecd3a8a",
+    "source": 139,
+    "tv": "1/320 highlighted"
+  },
+  {
+    "elapsed": 108.065,
+    "field": 290,
+    "lines": 105,
+    "n": 97,
+    "pan": 140,
+    "rgb": "325a7355a62a3d95dd2e942bc30e64e4dd876fd37ab9544de8efccd6e87936f0",
+    "source": 143,
+    "tv": "1/320"
+  },
+  {
+    "elapsed": 113.593,
+    "field": 302,
+    "lines": 105,
+    "n": 103,
+    "pan": 150,
+    "rgb": "06ce21f6e00844df06ca235aacb2d1da4e9df52a469b30c3a1816923a15b6d97",
+    "source": 149,
+    "tv": ""
+  },
+  {
+    "elapsed": 116.161,
+    "field": 308,
+    "lines": 105,
+    "n": 106,
+    "pan": 140,
+    "rgb": "ad6d151daf1d428e9bb0a6ca34a4cfd427a3010ded26fc2caabb44fccd7ab6e3",
+    "source": 151,
+    "tv": ""
+  },
+  {
+    "elapsed": 128.594,
+    "field": 338,
+    "lines": 105,
+    "n": 121,
+    "pan": 60,
+    "rgb": "bc74e63c3ff2efbdddd0c80a6d758aef227c01c3b5a652cfc4c68124bbdf0e02",
+    "source": 167,
+    "tv": ""
+  },
+  {
+    "elapsed": 134.27,
+    "field": 352,
+    "lines": 105,
+    "n": 128,
+    "pan": 30,
+    "rgb": "bd0c516b2ac3a5b6eee284303b78926b0ce2871a1daf8733339adcc76e59c558",
+    "source": 173,
+    "tv": ""
+  },
+  {
+    "elapsed": 136.814,
+    "field": 358,
+    "lines": 105,
+    "n": 131,
+    "pan": 10,
+    "rgb": "b674bd9f2f949be6660be0e44a970b8ae0f9d64dd8f48964ae6e8454fb826b33",
+    "source": 177,
+    "tv": ""
+  },
+  {
+    "elapsed": 137.55,
+    "field": 360,
+    "lines": 105,
+    "n": 132,
+    "pan": 10,
+    "rgb": "5e679a4ee9b96553295a16ad11368d42409ee80acb0160cda44237b8144e5ac1",
+    "source": 177,
+    "tv": ""
+  },
+  {
+    "elapsed": 139.125,
+    "field": 364,
+    "lines": 105,
+    "n": 134,
+    "pan": 0,
+    "rgb": "fb8c0ba74760543647cc027f74c7b2295ff382e84d155fd85d903c6f213b50f4",
+    "source": 179,
+    "tv": ""
+  },
+  {
+    "elapsed": 141.779,
+    "field": 370,
+    "lines": 105,
+    "n": 137,
+    "pan": 20,
+    "rgb": "f55be48da1ba61d642a48c0d6a1012473b27028397a1d1f7d56d752493d45484",
+    "source": 183,
+    "tv": "1/320"
+  },
+  {
+    "elapsed": 143.494,
+    "field": 374,
+    "lines": 105,
+    "n": 139,
+    "pan": 30,
+    "rgb": "f5dc1b4030cc5ed0b94b04f30eb165ad8a0221727c3f2a4bedd57d644d2f04b5",
+    "source": 185,
+    "tv": "1/320"
+  },
+  {
+    "elapsed": 145.139,
+    "field": 378,
+    "lines": 105,
+    "n": 141,
+    "pan": 40,
+    "rgb": "4199c8f33e7150aa00407f3cd491fd3c197ef68a239e78148a76749dd1afff79",
+    "source": 187,
+    "tv": "1/320"
+  },
+  {
+    "elapsed": 158.578,
+    "field": 410,
+    "lines": 105,
+    "n": 157,
+    "pan": 120,
+    "rgb": "561628ef2a4c03c16ad10724b420c6616c062134cd29166f826d5ba9b0c81b45",
+    "source": 203,
+    "tv": "1/320"
+  },
+  {
+    "elapsed": 684.449,
+    "field": 1650,
+    "lines": 105,
+    "n": 777,
+    "pan": 20,
+    "rgb": "d115f670bcc4f4eacf3175b86e111570660b41d42f4d732c8ff16bc797555d17",
+    "source": 823,
+    "tv": "1/320"
+  }
+]
